@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-11-22",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "d8fdf8e61401389a49e575682233b97f4d369a38",
+      "commit": "652099d9a530e3a2abab9447016c477dac185146",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d8fdf8e61401389a49e575682233b97f4d369a38/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/652099d9a530e3a2abab9447016c477dac185146/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d8fdf8e61401389a49e575682233b97f4d369a38/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/652099d9a530e3a2abab9447016c477dac185146/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "d8fdf8e61401389a49e575682233b97f4d369a38",
+      "commit": "652099d9a530e3a2abab9447016c477dac185146",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d8fdf8e61401389a49e575682233b97f4d369a38/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/652099d9a530e3a2abab9447016c477dac185146/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d8fdf8e61401389a49e575682233b97f4d369a38/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/652099d9a530e3a2abab9447016c477dac185146/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "d8fdf8e61401389a49e575682233b97f4d369a38",
+      "commit": "652099d9a530e3a2abab9447016c477dac185146",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d8fdf8e61401389a49e575682233b97f4d369a38/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/652099d9a530e3a2abab9447016c477dac185146/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d8fdf8e61401389a49e575682233b97f4d369a38/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/652099d9a530e3a2abab9447016c477dac185146/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -13914,11 +13914,279 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "outputsEn": [
+        "Stop-loss, take-profit and trailing-stop levels with trigger flags",
+        "Scaled take-profit schedule and R:R target prices",
+        "Exit reason labels (e.g., time_stop, rsi_overbought, liquidity_deterioration, buy_volume_decay)",
+        "Position size derived from stop distance and account risk",
+        "Structured exit-plan template with rule priority hierarchy"
+      ],
+      "environmentEn": "Python 3 with pandas and pandas-ta for ATR/EMA/RSI/MACD indicators. The referenced repo files references/stop_loss_methods.md, take_profit_strategies.md, trailing_stops.md and scripts/exit_simulator.py, stop_loss_calculator.py were not supplied with this file. This entry is source-checked only; execution-unverified.",
+      "environment": "Python 3，依赖 pandas 与 pandas-ta 计算ATR/EMA/RSI/MACD等指标；文件内引用的 references/stop_loss_methods.md、take_profit_strategies.md、trailing_stops.md 与 scripts/exit_simulator.py、stop_loss_calculator.py 属仓库内文件但未随本文件提供。本条目仅做源码审阅，未执行验证。",
+      "methodEn": "Method: (1) Stops — fixed percentage, ATR(14)x multiplier (1.5 tight / 2.0 standard / 3.0 wide), support level, absolute max-loss cap; (2) Take-profits — fixed R:R targets (2R/3R/5R) and four 25% tranches (2x, 3-5x, 5-10x risk, remainder trailed), or market-cap milestones for meme tokens ($50k/$100k/$500k, 25% each, 25% moonbag with trail); (3) Trailing stops — percentage trail, chandelier exit (highest high over 22 bars minus ATR x 2.5), EMA trail (3 consecutive closes below EMA-20); (4) Time stops — exit if not profitable after max hold window; (5) Signal exits — RSI above 70, MACD bearish cross; (6) Liquidity exits — 10-bar mean volume below 30% of 50-bar mean; (7) PumpFun rules — evaluate hold/exit above 90% bonding-curve fill (85 SOL), exit below 50% fill after 5 minutes, exit when 1-minute buy volume falls below 30% of normalized 5-minute volume; (8) Combined priority — hard stop > ATR trailing > take profit > time stop, hard stop never widened.",
+      "summary": "为加密货币（含Solana与PumpFun代币）交易提供规则化退出框架：入场前预设三重退出（止损、止盈、追踪止损），覆盖固定百分比与ATR自适应止损、固定R:R与分批止盈、市值里程碑退出、百分比/吊灯/EMA追踪止损、时间止损、信号反转退出与流动性恶化退出，并给出多规则叠加的优先级模板与常见退出错误清单。",
+      "method": "方法：(1) 止损——固定百分比、ATR(14)×乘数（1.5紧/2.0标准/3.0宽）、支撑位与最大亏损上限；(2) 止盈——固定R:R目标（2R/3R/5R）与四批各25%分批退出（2×、3–5×、5–10×风险、余下追踪），meme币改用市值里程碑（5万/10万/50万美元各卖25%，留25% moonbag追踪）；(3) 追踪止损——百分比追踪、吊灯止损（22根K线最高价−ATR×2.5）、EMA追踪（收盘连续3根低于EMA20）；(4) 时间止损——超最大持有周期且未盈利即退出；(5) 信号退出——RSI>70超买、MACD死叉；(6) 流动性退出——近10根均量低于50根均量30%即退出；(7) PumpFun专项——bonding curve填充>90%（85 SOL）评估毕业波动、<50%且超5分钟退出、1分钟买入量低于归一化5分钟量30%退出；(8) 组合优先级——硬止损>ATR追踪>止盈>时间止损，硬止损永不放宽。",
+      "evidenceQuotes": [
+        "Entries are easy, exits are everything.",
+        "The hard stop is always active and never overridden."
+      ],
+      "category": "quant",
+      "tags": [
+        "退出策略",
+        "止损",
+        "止盈",
+        "追踪止损",
+        "加密交易",
+        "风险管理",
+        "量化交易",
+        "Solana",
+        "ATR",
+        "仓位管理"
+      ],
+      "summaryEn": "A rule-based exit framework for crypto trading (including Solana and PumpFun tokens): three exits defined before entry (hard stop, take profit, trailing stop), covering fixed-percentage and ATR-adaptive stops, fixed R:R and scaled take-profits, market-cap milestone exits, percentage/chandelier/EMA trailing stops, time stops, signal-reversal exits, and liquidity-deterioration exits, plus a combined-plan priority template and a list of common exit mistakes.",
+      "nameEn": "Systematic Exit Strategies for Crypto Trading",
+      "outputs": [
+        "止损/止盈/追踪止损价位与触发标志",
+        "分批止盈计划与R:R目标价位",
+        "退出原因标签（如time_stop、rsi_overbought、liquidity_deterioration、buy_volume_decay）",
+        "基于止损距离与账户风险的仓位规模",
+        "含优先级的结构化退出计划模板"
+      ],
+      "dependenciesEn": [
+        "Python 3",
+        "pandas",
+        "pandas_ta (pandas-ta)",
+        "Repo files: references/stop_loss_methods.md, references/take_profit_strategies.md, references/trailing_stops.md, scripts/exit_simulator.py, scripts/stop_loss_calculator.py (not supplied with this file)",
+        "Real-time PumpFun buy-volume and bonding-curve data feed (get_buy_volume; no implementation provided in repo)"
+      ],
+      "notesEn": "Notes: this entry is source-checked and execution-unverified. All numeric parameters (ATR multipliers, R:R multiples, market-cap milestones) are author-set defaults, not profit guarantees; live results depend on market conditions and execution costs such as slippage. The real-time buy-volume and bonding-curve data feed (get_buy_volume) has no implementation in the repository — an explicit data gap, and the PumpFun rules cannot run without it; the referenced references/*.md and scripts/*.py files were not supplied and could not be reviewed. Low-cap token liquidity risk remains; the rules do not guarantee fills at intended prices in extreme conditions.",
+      "dependencies": [
+        "Python 3",
+        "pandas",
+        "pandas_ta (pandas-ta)",
+        "仓库内文件：references/stop_loss_methods.md、references/take_profit_strategies.md、references/trailing_stops.md、scripts/exit_simulator.py、scripts/stop_loss_calculator.py（未随本文件提供）",
+        "PumpFun实时买入量与bonding curve数据接口（get_buy_volume，仓库未提供实现）"
+      ],
+      "tagsEn": [
+        "exit-strategies",
+        "stop-loss",
+        "take-profit",
+        "trailing-stop",
+        "crypto-trading",
+        "risk-management",
+        "quantitative-trading",
+        "solana",
+        "atr",
+        "position-sizing"
+      ],
+      "exampleEn": "Example (public, non-sensitive hypothetical inputs): entry 100, ATR(14)=4, so stop = 100 - 2x4 = 92; risk = 8, targets 116 (2R), 124 (3R), 140 (5R). Sell in four 25% tranches, activate ATR trailing (multiplier 2.5) after the first fill, keep a 25% moonbag; layer a -20% hard stop and a 50-bar time stop, priority: hard stop > ATR trailing > take profit > time stop.",
+      "inputs": [
+        "K线OHLCV价格与成交量序列（pandas DataFrame）",
+        "入场价、止损价、入场以来最高价、入场K线索引",
+        "账户风险参数（账户余额、单笔风险、止损距离）",
+        "指标与规则参数（ATR长度与乘数、EMA周期、RSI/MACD设置、追踪百分比、分批与里程碑阈值）",
+        "PumpFun代币的bonding curve填充量（SOL）与分周期买入量（需外部数据接口，仓库未提供）"
+      ],
+      "name": "加密交易系统化退出策略",
+      "notes": "注意：本条目为源码审阅结果，执行未验证。所有数值参数（ATR乘数、R:R倍数、市值里程碑等）为作者经验性默认值，非收益保证，实盘结果取决于市场状况与滑点等执行成本。PumpFun的实时买入量与bonding curve数据接口（get_buy_volume）在仓库中无实现，属明确数据缺口，相关规则在缺数据时无法运行；被引用的references与scripts文件内容未提供、无法核实。低市值代币流动性风险高，规则不能保证极端行情下按预期价位成交。",
+      "example": "示例（公开/非敏感假设输入）：入场价100，ATR(14)=4，则止损=100−2×4=92；风险=8，2R目标116、3R目标124、5R目标140；按四批各25%分批卖出，首批成交后启用ATR追踪（乘数2.5），留25% moonbag；另设−20%硬止损与50根K线时间止损，优先级为硬止损>ATR追踪>止盈>时间止损。",
+      "inputsEn": [
+        "OHLCV price and volume series (pandas DataFrame)",
+        "Entry price, stop-loss price, highest price since entry, entry bar index",
+        "Account risk parameters (balance, per-trade risk, stop distance)",
+        "Indicator and rule parameters (ATR length and multiplier, EMA period, RSI/MACD settings, trail percentage, tranche and milestone thresholds)",
+        "PumpFun bonding-curve fill in SOL and per-timeframe buy volumes (requires an external data feed not provided in the repo)"
+      ],
+      "id": "skill-72f3ce3aeb2c566c",
+      "author": "agiprolabs",
+      "originalName": "exit-strategies",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/exit-strategies/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/exit-strategies/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "outputsEn": [
+        "Numeric matrix of roughly 40 engineered features with per-feature lookback and stationarity status",
+        "ADF stationarity test results and a non-stationary-to-stationary transformation mapping",
+        "Feature quality reports and selection results ranked by variance, correlation, random-forest importance and mutual information",
+        "Forward-return labels for binary, three-class or regression setups",
+        "Feature files ready to feed downstream model pipelines such as signal classification and regime detection"
+      ],
+      "environmentEn": "Python environment depending on pandas, numpy, scipy (adfuller) and scikit-learn (VarianceThreshold, RandomForestClassifier, mutual_info_classif), with pandas-ta for technical indicators; live OHLCV and trade data via Birdeye API, on-chain holder and whale data via Helius or Solana RPC; bundled scripts offer a synthetic-data demo mode so the pipeline can be exercised without API keys.",
+      "environment": "Python环境,依赖pandas、numpy、scipy(adfuller)与scikit-learn(VarianceThreshold、RandomForestClassifier、mutual_info_classif),技术指标需pandas-ta;实时OHLCV与成交数据经Birdeye API获取,链上持仓与鲸鱼数据需Helius或Solana RPC;脚本支持合成数据的demo模式,便于在无API密钥时验证流程。",
+      "methodEn": "1) Derive price and volume features from OHLCV (log returns, momentum, acceleration, volatility, rolling skew/kurtosis, volume ratio, OBV slope, VWAP deviation, dollar volume); 2) compute technical features via pandas-ta (RSI, MACD histogram, Bollinger position/width, ATR ratio, ADX, stochastic, CCI, MFI, Supertrend direction); 3) compute microstructure features from trade-level data (trade-count ratio, average trade size, large-trade share, unique wallets, buy-count ratio, trade-size entropy) and on-chain features (holder-count change, whale net flow, token velocity, liquidity change); 4) build cross-asset features (rolling SOL correlation, BTC beta, sector momentum) plus sin/cos cyclical encodings of hour and weekday; 5) test stationarity with ADF (p<0.05) and transform trending features into ratios, differences or rates of change; 6) normalize only with rolling-window z-score, min-max or rank statistics, never full-sample mean/std; 7) define targets as forward returns via close.shift(-N) with binary, three-class and regression labels, splitting train/test strictly by time; 8) select features via variance threshold, then correlation >0.9 removal, then random-forest importance, then mutual information; bundled scripts build_features.py (25+ features with stationarity testing and quality reporting) and feature_importance.py (tree-based and permutation importance rankings).",
+      "summary": "面向加密货币/Solana代币交易的机器学习特征工程流程:从OHLCV价格、成交量、技术指标、逐笔微观结构、链上状态与跨资产数据构建约40个特征,并系统覆盖ADF平稳性检验、滚动统计量归一化、防未来函数规则、四步特征筛选与前向收益标签构造。",
+      "method": "1) 从OHLCV构造价格与成交量特征(对数收益、动量、加速、波动率、偏度/峰度、成交量比率、OBV斜率、VWAP偏离、成交额等);2) 经pandas-ta计算RSI、MACD柱、布林带位置/宽度、ATR比率、ADX、随机指标、CCI、MFI、Supertrend方向;3) 由逐笔交易数据计算微观结构特征(成交笔数比率、平均笔额、大额成交占比、独立钱包数、买卖笔数比、笔额熵),由链上数据计算持仓地址变化、鲸鱼净流入、代币流通速度、流动性变化;4) 构建与SOL的滚动相关性、对BTC的beta、板块动量等跨资产特征,并用sin/cos对小时与星期做周期编码;5) 用ADF检验(p<0.05)识别非平稳特征,按比率/差分/变化率规则做平稳化变换;6) 仅用滚动窗口统计量做Z-score、极值或秩归一化,禁用全样本均值/方差以避免未来函数;7) 目标为close.shift(-N)前向收益,标签支持二分类、三分类与回归,训练/测试必须按时间切分;8) 按方差阈值→相关系数>0.9剔除→随机森林重要性→互信息四步筛选;配套脚本build_features.py输出25+特征及平稳性与质量报告,feature_importance.py输出树模型重要性与置换重要性排名。",
+      "evidenceQuotes": [
+        "Feature construction from market data for ML trading models including price, volume, on-chain, and microstructure features",
+        "The most dangerous bug in trading ML is lookahead bias — using future information"
+      ],
+      "category": "quant",
+      "tags": [
+        "量化研究",
+        "特征工程",
+        "机器学习",
+        "加密资产",
+        "Solana链上数据",
+        "平稳性检验",
+        "未来函数防护",
+        "特征筛选",
+        "标签构造"
+      ],
+      "summaryEn": "Feature-engineering workflow for ML trading models targeting crypto/Solana tokens: builds roughly 40 features from OHLCV prices, volume, technical indicators, trade-level microstructure, on-chain state and cross-asset data, and systematically covers ADF stationarity testing, rolling-statistics normalization, anti-lookahead rules, four-step feature selection and forward-return label creation.",
+      "nameEn": "Feature Engineering for Trading ML",
+      "outputs": [
+        "约40个工程化特征的数值矩阵(含每特征回看窗口与平稳性状态说明)",
+        "ADF平稳性检验结果与平稳化变换对照表",
+        "特征质量报告与按方差/相关性/随机森林重要性/互信息排序的筛选结果",
+        "二分类、三分类或回归的前向收益标签",
+        "工程化特征文件,可直接接入信号分类与市场状态检测等下游模型流程"
+      ],
+      "dependenciesEn": [
+        "Python: pandas, numpy, scipy (adfuller test)",
+        "scikit-learn: VarianceThreshold, RandomForestClassifier, mutual_info_classif",
+        "pandas-ta (RSI, MACD, Bollinger Bands, ATR, ADX and other indicators)",
+        "Birdeye API for live OHLCV and trade data (only synthetic demo possible when unavailable)",
+        "Helius or Solana RPC for on-chain holder and liquidity features (these features are uncomputable without the data source)"
+      ],
+      "notesEn": "This entry is a repository-author quantitative research framework, not an investor-endorsed official skill, and is not investment advice or a profit guarantee; claims such as 'simple model on great features beats complex model on raw prices' are the author's heuristics. The content is source-checked but execution-unverified — scripts and API calls were not run. Data gaps must stay explicit: microstructure features require trade-level DEX/on-chain data and on-chain features require Helius or Solana RPC; without access to those feeds the corresponding features cannot be computed, which is unavailable data rather than evidence of no risk or no anomalies; synthetic demo data validates the pipeline only and carries no real-market conclusions.",
+      "dependencies": [
+        "Python:pandas、numpy、scipy(adfuller检验)",
+        "scikit-learn:VarianceThreshold、RandomForestClassifier、mutual_info_classif",
+        "pandas-ta(RSI、MACD、布林带、ATR、ADX等技术指标)",
+        "Birdeye API(实时OHLCV与成交数据;不可用时仅能使用合成数据demo)",
+        "Helius或Solana RPC(链上持仓与流动性特征;数据源缺失时这些特征无法计算)"
+      ],
+      "tagsEn": [
+        "quant-research",
+        "feature-engineering",
+        "machine-learning",
+        "crypto-assets",
+        "solana-onchain",
+        "stationarity-testing",
+        "lookahead-bias-prevention",
+        "feature-selection",
+        "label-construction"
+      ],
+      "exampleEn": "Example (public/non-sensitive inputs): run build_features.py on a public token's hourly OHLCV series (demo mode works on synthetic data) to obtain a 25+ feature matrix with per-feature ADF tests and quality reports; drop features failing the stationarity or variance screens, output a rolling 60-bar z-score-normalized feature table; then use feature_importance.py to rank features by random-forest importance and mutual information, keeping a subset correlated with the forward-return label and pairwise-correlated below 0.9 as classifier inputs.",
+      "inputs": [
+        "目标代币的OHLCV价格与成交量序列(Birdeye API实时数据或合成demo数据)",
+        "逐笔交易/DEX成交数据(微观结构特征所需)",
+        "链上状态数据:独立持仓地址数、前十大持仓净变动、DEX流动性池TVL(Helius或Solana RPC)",
+        "跨资产对比序列:SOL与BTC价格、同板块代币收益",
+        "标签参数:前向持有期N与分类阈值(如1小时1%、4小时3%、日线5%)"
+      ],
+      "name": "交易机器学习特征工程",
+      "notes": "本条目为仓库作者的量化研究框架,非任何投资者官方技能,也不构成投资建议或收益保证;文中'简单模型+好特征优于复杂模型+原始价格'等属作者经验性主张。内容已做来源核对,但执行未经验证——脚本与API调用未实际运行。数据缺口需明确:微观结构特征依赖逐笔DEX/链上交易数据,链上特征依赖Helius或Solana RPC,若无法接入这些数据源,相应特征无法计算,这属于数据不可得,不应被解读为无风险或无异常事件;demo模式的合成数据仅用于流程验证,不代表真实市场结论。",
+      "example": "示例(公开/非敏感输入):对一个公开交易代币的1小时OHLCV序列运行build_features.py(demo模式用合成数据即可),得到25+特征矩阵及各特征的ADF检验与质量报告;剔除p值不达标或方差过低的特征后,输出60期滚动Z-score归一化的特征表;再用feature_importance.py以随机森林重要性与互信息排序,保留与前向收益标签相关且两两相关性低于0.9的子集,作为后续分类模型的输入。",
+      "inputsEn": [
+        "OHLCV price/volume series for the target token (Birdeye API live data or synthetic demo data)",
+        "Trade-level/DEX transaction data required for microstructure features",
+        "On-chain state data: unique holder counts, top-10 holder net flows, DEX liquidity pool TVL via Helius or Solana RPC",
+        "Cross-asset series: SOL and BTC prices, same-sector token returns",
+        "Label parameters: forward holding period N and classification thresholds (e.g., 1% on 1h bars, 3% on 4h bars, 5% on daily bars)"
+      ],
+      "id": "skill-89295b0f82cfcf6b",
+      "author": "agiprolabs",
+      "originalName": "feature-engineering",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/feature-engineering/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/feature-engineering/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "outputsEn": [
+        "Dirty bond price",
+        "Yield to maturity (reported by the script)",
+        "Macaulay and modified duration",
+        "Convexity",
+        "Second-order price change approximation (per documented formula)"
+      ],
+      "environmentEn": "Python 3; the bundled scripts/bond_calculator.py runs on the standard library alone, with demo command python scripts/bond_calculator.py --demo. The numpy/scipy/matplotlib mentioned in the document serve only unimplemented planned features and are not needed by the current calculator.",
+      "environment": "Python 3；自带脚本 scripts/bond_calculator.py 仅依赖标准库，演示命令为 python scripts/bond_calculator.py --demo。文档提及的 numpy/scipy/matplotlib 仅服务于尚未实现的规划功能，当前计算器不需要。",
+      "methodEn": "Prices a bond by discounting cash flows: P = Σ[C/(1+y)^t] + F/(1+y)^n, with periodic coupon C = face × coupon_rate / frequency and periodic yield y = YTM / frequency. Macaulay duration is the cash-flow-weighted average time; modified duration D_mod = D_mac / (1 + y); convexity follows the documented summation formula; price changes use the second-order approximation ΔP/P ≈ -D_mod·Δy + 0.5·Convexity·(Δy)². The document states scripts/bond_calculator.py also computes YTM, duration and convexity; only the bond_price function is shown inline. Yield curve bootstrapping, Nelson-Siegel fitting and DeFi rate fetching are planned items.",
+      "summary": "仓库自标为STUB的固定收益技能：已实现部分为债券计算器（全价、到期收益率、久期、凸性）；收益率曲线构建与DeFi借贷利率分析（Marginfi、Kamino、Solend等）仅为规划能力，尚未实现，不能当作可用功能引用。",
+      "method": "以现金流折现法为债券定价：P = Σ[C/(1+y)^t] + F/(1+y)^n，其中周期票息 C = 面值 × 票息率 / 付息频率，周期收益率 y = YTM / 频率。麦考利久期为现金流加权平均期限，修正久期 D_mod = D_mac / (1 + y)，凸性按文档给出的求和公式计算，价格变动采用二阶近似 ΔP/P ≈ -D_mod·Δy + 0.5·凸性·(Δy)²。文档称 scripts/bond_calculator.py 另含YTM求解；内联代码仅展示 bond_price 定价函数。收益率曲线Bootstrap、Nelson-Siegel拟合、DeFi利率数据抓取均为规划项。",
+      "evidenceQuotes": [
+        "This stub includes a working bond calculator with price, yield-to-maturity, duration, and convexity computations.",
+        "Full implementation is awaiting community contribution."
+      ],
+      "category": "fixedincome",
+      "tags": [
+        "固定收益",
+        "债券定价",
+        "久期与凸性",
+        "到期收益率",
+        "DeFi借贷利率（规划中）"
+      ],
+      "summaryEn": "A fixed income skill explicitly marked STUB in the repository: the implemented part is a bond calculator (dirty price, yield to maturity, duration, convexity). Yield curve construction and DeFi lending rate analysis for Marginfi, Kamino, Solend and others are planned only, not implemented, and must not be treated as available features.",
+      "nameEn": "Fixed Income Bond Calculator",
+      "outputs": [
+        "债券全价（dirty price）",
+        "到期收益率（YTM，脚本报告）",
+        "麦考利久期与修正久期",
+        "凸性",
+        "价格变动二阶近似（按文档公式）"
+      ],
+      "dependenciesEn": [
+        "Python 3 (bundled script uses only the standard library, no third-party packages)"
+      ],
+      "notesEn": "Source-checked (repository file read), execution-unverified. The skill self-labels as STUB: the implemented capability is limited to the bond calculator; yield curve construction, day count conventions, DeFi lending rate time series and cross-protocol comparison are planned items only. The Marginfi/Kamino API fetcher has not been built, which is a data gap and must not be read as an absence of market rates or of risk. Protocols named in the document are planned analysis targets, not endorsements. The skill states it is informational and analytical only, not financial advice; fixed income and DeFi lending involve risk of loss, with no profit guarantee.",
+      "dependencies": [
+        "Python 3（自带脚本仅用标准库，无第三方依赖）"
+      ],
+      "tagsEn": [
+        "fixed income",
+        "bond pricing",
+        "duration and convexity",
+        "yield to maturity",
+        "DeFi lending rates (planned)"
+      ],
+      "exampleEn": "Example with public parameters: face 1000, coupon rate 5%, YTM 4%, semiannual coupons (frequency 2), 20 remaining periods (~10 years). Using the documented formula, the dirty price is about 1081.76 (coupon PV about 408.79 plus face PV about 672.97); the script also reports YTM, duration and convexity.",
+      "inputs": [
+        "面值（face）",
+        "年度票面利率（小数，如0.05）",
+        "到期收益率（年化小数）",
+        "剩余付息期数（periods）",
+        "每年付息频率（freq，2为半年付息）"
+      ],
+      "name": "固定收益债券计算器",
+      "notes": "来源已核对（读取仓库文件），未实际执行验证。该技能自标为STUB：已实现能力仅限债券计算器；收益率曲线构建、计日惯例、DeFi借贷利率时间序列与协议间比较均为规划项，其中Marginfi/Kamino API抓取器尚未构建——这属于数据缺口，不能解读为市场上无相关利率或无风险。文中提及的协议仅为规划分析对象，不构成任何背书。技能声明仅供信息与分析用途，不构成财务建议；固定收益与DeFi借贷存在亏损风险，无任何收益保证。",
+      "example": "示例（公开参数）：面值1000、票面利率5%、到期收益率4%、每年付息2次、剩余20期（约10年）。按文档公式计算全价约1081.76（票息现值约408.79 + 面值现值约672.97），脚本同时输出到期收益率、久期与凸性。",
+      "inputsEn": [
+        "Face value",
+        "Annual coupon rate (decimal, e.g. 0.05)",
+        "Yield to maturity (annual, decimal)",
+        "Number of remaining coupon periods",
+        "Coupon frequency per year (2 = semiannual)"
+      ],
+      "id": "skill-34417caa0ca24921",
+      "author": "agiprolabs",
+      "originalName": "fixed-income",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/fixed-income/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/fixed-income/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 189,
+      "skills": 192,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -14145,7 +14413,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "d8fdf8e61401389a49e575682233b97f4d369a38",
+      "commit": "652099d9a530e3a2abab9447016c477dac185146",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -14167,8 +14435,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--d8fdf8e61401389a49e575682233b97f4d369a38.zip",
-      "archiveSha256": "100991b3d90c547641f519935027e49b09bbe62d1a6d2a0504cb295f1829f11d",
+      "archive": "Jeromelll--finskillhub-catalog--652099d9a530e3a2abab9447016c477dac185146.zip",
+      "archiveSha256": "f517048fecc8db145b24d664a1e67376a6ed2593458cfce257eb190bea6192ca",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
