@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-25",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "652099d9a530e3a2abab9447016c477dac185146",
+      "commit": "1f4659f10d3db24c698ff09c4835d2f2c49fad4b",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/652099d9a530e3a2abab9447016c477dac185146/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1f4659f10d3db24c698ff09c4835d2f2c49fad4b/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/652099d9a530e3a2abab9447016c477dac185146/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1f4659f10d3db24c698ff09c4835d2f2c49fad4b/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "652099d9a530e3a2abab9447016c477dac185146",
+      "commit": "1f4659f10d3db24c698ff09c4835d2f2c49fad4b",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/652099d9a530e3a2abab9447016c477dac185146/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1f4659f10d3db24c698ff09c4835d2f2c49fad4b/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/652099d9a530e3a2abab9447016c477dac185146/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1f4659f10d3db24c698ff09c4835d2f2c49fad4b/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "652099d9a530e3a2abab9447016c477dac185146",
+      "commit": "1f4659f10d3db24c698ff09c4835d2f2c49fad4b",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/652099d9a530e3a2abab9447016c477dac185146/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1f4659f10d3db24c698ff09c4835d2f2c49fad4b/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/652099d9a530e3a2abab9447016c477dac185146/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1f4659f10d3db24c698ff09c4835d2f2c49fad4b/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -14182,11 +14182,269 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "dependenciesEn": [
+        "Helius API key",
+        "Python with httpx",
+        "python-dotenv"
+      ],
+      "inputs": [
+        "Helius API 密钥",
+        "钱包地址(ownerAddress)",
+        "资产 ID / 铸造地址",
+        "交易签名",
+        "Webhook 回调 URL、交易类型与监控地址列表"
+      ],
+      "nameEn": "Helius Solana On-Chain Data API",
+      "environmentEn": "Python environment with httpx and python-dotenv installed (uv pip install in the examples); requires a Helius API key (free tier 1M credits/month, no card required) provided via the HELIUS_API_KEY environment variable; coverage is Solana mainnet only; credits and rate limits vary by plan (free tier: RPC 10 req/s, DAS 2 req/s).",
+      "tags": [
+        "Solana",
+        "链上数据",
+        "钱包分析",
+        "代币元数据",
+        "交易监控",
+        "加密资产",
+        "RPC"
+      ],
+      "notesEn": "This entry is source-checked against the repository file but execution-unverified. Without a valid API key no on-chain data can be fetched, which is a data gap and must not be read as 'no risk/no events'. Credit costs: standard RPC=1, DAS=10, enhanced transactions=100, webhooks=1/event, extra credits $5/million; priority fee levels are estimates only, with unsafeMax flagged for emergency use. The file references references/das_api.md, references/enhanced_transactions.md, references/webhooks.md, references/error_handling.md, and scripts/wallet_analysis.py, scripts/token_lookup.py, whose contents are not included in the supplied file.",
+      "dependencies": [
+        "Helius API 密钥",
+        "Python 与 httpx",
+        "python-dotenv"
+      ],
+      "name": "Helius Solana 链上数据 API 技能",
+      "environment": "Python 环境需安装 httpx 与 python-dotenv(示例用 uv pip install);需要 Helius API 密钥(free tier 每月 1M credits,无需绑卡),通过环境变量 HELIUS_API_KEY 提供;数据覆盖仅限 Solana 主网;额度与限速随套餐变化(free tier:RPC 10 req/s、DAS 2 req/s)。",
+      "methodEn": "Set HELIUS_API_KEY and build two base URLs (RPC/DAS/priority fees via JSON-RPC 2.0 at mainnet.helius-rpc.com; enhanced transactions and webhooks via REST at api-mainnet.helius-rpc.com); use DAS methods getAsset/getAssetsByOwner/searchAssets for single-asset metadata, full wallet assets, and multi-criteria filtering; use the Enhanced Transactions API to parse raw transactions into structured data (types such as SWAP/TRANSFER/ADD_LIQUIDITY, sources such as JUPITER/RAYDIUM, tokenTransfers and nativeTransfers details, readable descriptions) and retrieve parsed wallet transaction history; optionally create/manage webhooks for real-time events on chosen addresses and transaction types; call getPriorityFeeEstimate for priority fees across min/low/medium/high/veryHigh/unsafeMax percentile levels (microlamports/CU).",
+      "exampleEn": "Using the public wSOL mint address (So11111111111111111111111111111111111111112) as input, POST getAsset with showFungible=True and read asset.content.metadata.name and asset.token_info.decimals; or pass a public wallet address as ownerAddress to getAssetsByOwner (displayOptions including showFungible/showNativeBalance) to list its fungible assets and native balance.",
+      "summary": "通过 Helius 增强 RPC 获取 Solana 链上数据:DAS API 查询资产元数据与钱包持仓,Enhanced Transactions API 获取解析后的交易历史,并可配置 Webhook 实时事件与估算交易优先费,适用于钱包分析、代币元数据与交易监控等加密资产研究流程。",
+      "notes": "本条目基于仓库文件内容做来源核对,未经实际执行验证。缺少有效 API 密钥时无法取得任何链上数据,这属于数据缺口,不得解读为'无风险/无事件'。credit 成本:标准 RPC=1、DAS=10、增强交易=100、Webhook=1/事件,额外 credits $5/百万;优先费档位仅为估计,unsafeMax 标注为仅紧急使用。文件引用了 references/das_api.md、references/enhanced_transactions.md、references/webhooks.md、references/error_handling.md 及 scripts/wallet_analysis.py、scripts/token_lookup.py,其内容未包含在所提供的文件中。",
+      "outputsEn": [
+        "Asset metadata (name, decimals, token_info, etc.)",
+        "Wallet holdings list (fungible/NFT, native balance)",
+        "Parsed transactions (type, source, token/native transfer details, readable description)",
+        "Parsed wallet transaction history (filterable by type)",
+        "Priority fee estimate (recommended value and min/low/medium/high/veryHigh/unsafeMax levels)",
+        "Webhook real-time event stream"
+      ],
+      "method": "先以环境变量 HELIUS_API_KEY 构造两个基础 URL(RPC/DAS/优先费走 JSON-RPC 2.0 的 mainnet.helius-rpc.com,增强交易与 Webhook 走 REST 的 api-mainnet.helius-rpc.com);用 DAS 方法 getAsset/getAssetsByOwner/searchAssets 查询单个资产元数据、钱包全部资产与多条件筛选;用 Enhanced Transactions API 将原始交易解析为结构化数据(类型如 SWAP/TRANSFER/ADD_LIQUIDITY、来源如 JUPITER/RAYDIUM、tokenTransfers 与 nativeTransfers 明细、可读描述),并按钱包获取解析后交易历史;可创建/管理 Webhook 订阅指定地址与交易类型的实时事件;调用 getPriorityFeeEstimate 按 min/low/medium/high/veryHigh/unsafeMax 分位档位估算优先费(微 lamports/CU)。",
+      "summaryEn": "Fetches Solana on-chain data via Helius enhanced RPC: DAS API for asset metadata and wallet holdings, Enhanced Transactions API for parsed transaction history, plus webhooks for real-time events and priority fee estimation, supporting wallet analysis, token metadata, and transaction monitoring for crypto research.",
+      "evidenceQuotes": [
+        "Helius extends standard Solana RPC with parsed transaction history, a unified Digital Asset Standard (DAS) API, webhooks, and priority fee estimation.",
+        "Transforms raw Solana transactions into human-readable structured data with categorized types and sources."
+      ],
+      "category": "data",
+      "outputs": [
+        "资产元数据(名称、精度、token_info 等)",
+        "钱包持仓列表(fungible/NFT、原生余额)",
+        "解析后的交易(类型、来源、代币/原生转账明细、可读描述)",
+        "钱包解析交易历史(可按类型过滤)",
+        "优先费估计(推荐值与 min/low/medium/high/veryHigh/unsafeMax 档位)",
+        "Webhook 实时事件流"
+      ],
+      "tagsEn": [
+        "Solana",
+        "on-chain data",
+        "wallet analysis",
+        "token metadata",
+        "transaction monitoring",
+        "crypto assets",
+        "RPC"
+      ],
+      "inputsEn": [
+        "Helius API key",
+        "Wallet address (ownerAddress)",
+        "Asset ID / mint address",
+        "Transaction signature",
+        "Webhook callback URL, transaction types, and monitored address list"
+      ],
+      "example": "以公开铸造地址 wSOL(So11111111111111111111111111111111111111112)为输入,POST getAsset 并设置 showFungible=True,读取 asset.content.metadata.name 与 asset.token_info.decimals 等元数据;或将公开钱包地址作为 ownerAddress 调用 getAssetsByOwner(displayOptions 含 showFungible/showNativeBalance),获取其 fungible 资产与原生余额列表。",
+      "id": "skill-78c72f773efe0f33",
+      "author": "agiprolabs",
+      "originalName": "helius-api",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/helius-api/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/helius-api/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "dependenciesEn": [
+        "Python",
+        "numpy",
+        "bundled scripts il_calculator.py and il_scenario_modeler.py (execution unverified)"
+      ],
+      "inputs": [
+        "当前价格与初始价格(价格比 r)",
+        "CLMM区间上下界 P_lower、P_upper",
+        "日波动率 σ(对数收益率标准差)",
+        "存款金额、池TVL、日交易量、费率",
+        "历史OHLCV价格数据(历史回溯分析;数据来源未指明)"
+      ],
+      "nameEn": "Impermanent Loss Calculation, Modeling & Breakeven Analysis",
+      "environmentEn": "Python with numpy (explicitly imported in the code); ships with scripts/il_calculator.py and scripts/il_scenario_modeler.py plus references/il_formulas.md and references/breakeven_analysis.md (only the main SKILL.md was supplied for review).",
+      "tags": [
+        "无常损失",
+        "AMM做市",
+        "集中流动性",
+        "DeFi收益",
+        "蒙特卡洛模拟",
+        "盈亏平衡",
+        "量化建模"
+      ],
+      "notesEn": "Source-checked and execution-unverified: the bundled scripts were not run. Data gaps: the OHLCV market data source for historical backtesting is not specified in the file, and the full CLMM formula resides in references/il_formulas.md, which was not supplied; the small-move approximation must not be extrapolated to large moves or range boundaries. This is breakeven analysis and does not guarantee profit; caveats on out-of-range exposure, low-volume/high-volatility pools, and trending markets are retained as stated.",
+      "dependencies": [
+        "Python",
+        "numpy",
+        "随附脚本 il_calculator.py 与 il_scenario_modeler.py(本次未执行验证)"
+      ],
+      "name": "无常损失计算、建模与盈亏平衡分析",
+      "environment": "Python(代码显式依赖numpy);随附脚本 scripts/il_calculator.py 与 scripts/il_scenario_modeler.py,参考文件 references/il_formulas.md 与 references/breakeven_analysis.md(本次审核仅提供SKILL.md主文件)。",
+      "methodEn": "Compute constant-product IL from the price ratio r = P_new/P_initial via IL = 2*sqrt(r)/(1+r)-1 (direction-symmetric and independent of absolute price); amplify for CLMM using concentration_factor = 1/(1-sqrt(P_lower/P_upper)), treating out-of-range prices as holding 100% of the losing asset (the linear amplification approximation holds only for small moves); estimate expected daily IL as sigma^2/8 to derive the breakeven daily fee rate, with daily fee income = (deposit/TVL) x daily volume x fee rate; compute IL and cumulative fees per timestep across N GBM-simulated paths and analyze the outcome distribution; alternatively backtest on historical OHLCV data.",
+      "exampleEn": "Example (public, non-sensitive inputs): asset priced at $150 with an LP range of +/-20% ($120-$180). If price rises to $200, constant-product IL is about -1.03% while the CLMM position exits range and becomes 100% of that asset; at 5% daily volatility, expected daily IL is about 0.031%, so a daily fee rate below 0.031% does not cover IL; at 20% daily volatility the breakeven fee rate rises to 0.500%.",
+      "summary": "面向AMM流动性提供的无常损失(IL)量化分析:覆盖恒定乘积池与集中流动性(CLMM)池的IL计算、手续费收入与IL的盈亏平衡框架,以及基于几何布朗运动的价格路径蒙特卡洛模拟,并给出LP适配与规避情形的判断标准。",
+      "notes": "该条目经来源核对,未做执行验证(随附脚本未运行)。数据缺口:历史回溯分析所需的OHLCV行情来源未在文件中指明,属于数据缺口而非无数据;CLMM完整公式位于未随附的 references/il_formulas.md,小幅变动近似不可外推至大幅变动或区间边界附近。文件为盈亏平衡分析,不构成盈利保证;区间出界持仓、低量高波动、趋势行情等风险提示均按原文保留。",
+      "outputsEn": [
+        "IL tables across price changes (constant-product vs CLMM comparison)",
+        "Minimum daily fee rate needed to break even",
+        "Distribution of LP net outcomes from Monte Carlo simulation",
+        "Position composition and maximum IL when price exits the range"
+      ],
+      "method": "以价格比 r = P_new/P_initial 为核心变量,用 IL = 2*sqrt(r)/(1+r)-1 计算恒定乘积池IL(方向与绝对价格无关,具有对称性);CLMM按 concentration_factor = 1/(1-sqrt(P_lower/P_upper)) 放大IL,价格出界时按100%持有劣化资产处理(线性放大近似仅适用于小幅变动);按 expected_IL ≈ σ²/8 估计日预期IL并推导保本最低日费率,日费收入 = (存款/TVL)×日交易量×费率;对每条GBM随机路径逐时点计算IL与累计手续费,N次模拟后分析结果分布;亦可基于历史OHLCV做回溯测算。",
+      "summaryEn": "Quantitative impermanent loss (IL) analysis for AMM liquidity provision: covers constant-product and concentrated liquidity (CLMM) pool IL calculation, a fee-vs-IL breakeven framework, Monte Carlo simulation of price paths using geometric Brownian motion, and criteria for when liquidity provision is acceptable or should be avoided.",
+      "evidenceQuotes": [
+        "IL = 2 * sqrt(r) / (1 + r) - 1",
+        "Simulate many random price paths using geometric Brownian motion (GBM):"
+      ],
+      "category": "quant",
+      "outputs": [
+        "各价格变动下的IL表(恒定乘积与CLMM对比)",
+        "保本最低日费率",
+        "蒙特卡洛模拟的LP净值结果分布",
+        "价格出界情形下的持仓构成与最大IL"
+      ],
+      "tagsEn": [
+        "impermanent loss",
+        "AMM liquidity provision",
+        "concentrated liquidity",
+        "DeFi yield",
+        "Monte Carlo simulation",
+        "breakeven analysis",
+        "quantitative modeling"
+      ],
+      "inputsEn": [
+        "Current and initial prices (price ratio r)",
+        "CLMM range bounds P_lower and P_upper",
+        "Daily volatility sigma (standard deviation of log returns)",
+        "Deposit size, pool TVL, daily volume, and fee rate",
+        "Historical OHLCV price data for backtesting (data source unspecified)"
+      ],
+      "example": "例(公开非敏感输入):资产现价150美元,LP区间±20%(120–180美元)。价格升至200美元时恒定乘积池IL约-1.03%,CLMM区间出界后持仓变为100%该资产;若日波动率5%,日预期IL约0.031%,日费率低于0.031%即无法覆盖IL;日波动率20%时保本费率升至0.500%。",
+      "id": "skill-e54ddf8677fd727d",
+      "author": "agiprolabs",
+      "originalName": "impermanent-loss",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/impermanent-loss/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/impermanent-loss/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "dependenciesEn": [
+        "Python 3 with httpx and solders libraries",
+        "Jito block engine JSON-RPC API (mainnet endpoints, HTTPS 443)",
+        "Solana RPC (getLatestBlockhash, simulateTransaction)",
+        "Funded SOL wallet and network connectivity for real submission"
+      ],
+      "inputs": [
+        "1-5 笔已签名、base58 编码的 Solana 交易",
+        "tip 金额（lamports）与紧急度乘数、近期 tip 中位数",
+        "Jito block engine 端点选择（区域）",
+        "最新 blockhash（confirmed/finalized commitment）",
+        "付款方公钥与本地签名密钥对（真实提交时还需有 SOL 余额的钱包）"
+      ],
+      "nameEn": "Jito Bundle Submission (Solana MEV Protection)",
+      "environmentEn": "Python (httpx, solders), JSON-RPC over HTTPS (port 443) to Jito block engines (New York/Amsterdam/Frankfurt/Tokyo) and Solana RPC; requires a local signing keypair and, for real submission, a funded SOL wallet; scripts offer --demo/devnet modes for dry runs without real funds.",
+      "tags": [
+        "Solana",
+        "MEV",
+        "交易执行",
+        "捆绑包",
+        "小费策略",
+        "加密市场微观结构"
+      ],
+      "notesEn": "Source-checked but execution-unverified: code snippets are illustrative (e.g., build_protected_swap_bundle references a keypair not defined in its parameters) and were not run in a live environment. The tip ranges and the ~85% validator share are author-provided figures, not guarantees; actual tip markets and landing rates fluctuate with network conditions. Submitting bundles spends real SOL tips, so test on devnet/--demo first and set a tip cap. The referenced files (references/bundle_api.md, tip_strategies.md, best_practices.md, scripts/*.py) are not supplied with this file and remain an unverified data gap. This is a repository-author framework, not an officially endorsed Jito skill.",
+      "dependencies": [
+        "Python 3 与 httpx、solders 库",
+        "Jito block engine JSON-RPC API（mainnet 端点，HTTPS 443）",
+        "Solana RPC（getLatestBlockhash、simulateTransaction）",
+        "有 SOL 余额的钱包与网络连接（真实提交）"
+      ],
+      "name": "Jito 捆绑包提交（Solana MEV 保护）",
+      "environment": "Python（httpx、solders 库），JSON-RPC over HTTPS（端口 443）访问 Jito block engine（纽约/阿姆斯特丹/法兰克福/东京端点）与 Solana RPC；需本地签名密钥对，真实提交时需有 SOL 余额的钱包；脚本提供 --demo/devnet 模式用于不花真实资金的演练。",
+      "methodEn": "Method: 1) fetch a fresh blockhash via getLatestBlockhash and the 8 tip accounts via getTipAccounts; 2) compile swap/arbitrage/liquidation instructions into signed transactions with the tip appended as the last instruction of the last transaction, assembling a 1-5 transaction bundle; 3) submit over HTTPS JSON-RPC sendBundle to the nearest or multiple regional block engines; 4) track Invalid/Pending/Failed/Landed states via getBundleStatuses and getInflightBundleStatuses; 5) size tips dynamically from recent median tip levels times an urgency multiplier, capped at 0.01 SOL; 6) on non-landing, rebuild with a fresh blockhash, retry across endpoints with backoff, and never resubmit the same blockhash.",
+      "exampleEn": "Example (public, non-sensitive inputs): in --demo mode, build a single-transaction bundle around a simulated 0.05 SOL-to-USDC swap instruction, pick a random tip account from the getTipAccounts list, attach a 10,000-50,000 lamport tip per the normal-swap tier capped at 0.01 SOL, then query getBundleStatuses with a mock bundle_id; no real funds are submitted.",
+      "summary": "面向 Solana 的 Jito 捆绑包（bundle）提交工作流：覆盖 1-5 笔交易的原子捆绑包构建、tip 账户获取与 tip 定价策略、block engine 区域端点选择、状态查询、常见错误修复与落地率优化，用于抗三明治攻击与多步原子执行。属仓库作者整理的框架，非 Jito 官方技能。",
+      "notes": "本条目仅经来源核对，执行未验证：代码为示意（如 build_protected_swap_bundle 引用了未在函数参数中定义的 keypair），未在真实环境运行。文中 tip 区间与约 85% 验证者占比为作者给定数字，非保证值；实际 tip 市场与落地率随网络状况波动。提交捆绑包会花费真实 SOL tip，须先经 devnet/--demo 测试并设 tip 上限。引用的 references/bundle_api.md、tip_strategies.md、best_practices.md 与 scripts/*.py 未随本文件提供，内容未经核验，属数据缺口。此为仓库作者框架，不代表 Jito 官方认可。",
+      "outputsEn": [
+        "bundle_id (UUID string) for status tracking",
+        "Bundle statuses: Invalid/Pending/Failed/Landed with slot and transaction signatures",
+        "List of 8 Jito tip accounts (base58 pubkeys)",
+        "In-flight bundle statuses (Pending/Failed/Landed)",
+        "Landing-rate optimization decisions: endpoint rotation, fresh-blockhash retries, tip caps"
+      ],
+      "method": "方法：1) 用 getLatestBlockhash 取新 blockhash，用 getTipAccounts 动态取 8 个 tip 账户；2) 将交换/套利/清算等指令编译为签名交易，tip 指令作为最后一笔交易的最后一条指令，组装 1-5 笔交易的捆绑包；3) 经 HTTPS JSON-RPC sendBundle 提交至就近或多区域 block engine；4) 用 getBundleStatuses 与 getInflightBundleStatuses 跟踪 Invalid/Pending/Failed/Landed 状态；5) tip 依据近期中位数乘以紧急度乘数动态计算，并设 0.01 SOL 上限；6) 未落地时以新 blockhash 重建、多端点并行重试并退避，不重复提交同一 blockhash。",
+      "summaryEn": "A Jito bundle submission workflow for Solana covering atomic bundle construction of up to 5 transactions, tip account fetching and tip sizing strategies, block engine endpoint selection, status tracking, common error fixes, and landing-rate optimization for sandwich-resistant, atomic multi-step execution. A repository-author framework, not an official Jito skill.",
+      "evidenceQuotes": [
+        "Approximately 85%+ of Solana validators run the Jito-modified client, making bundles the standard for reliable, front-run-resistant execution.",
+        "Submitting bundles spends real SOL on tips. Always test with `--demo` mode first. Never submit bundles with real funds without explicit confirmation."
+      ],
+      "category": "quant",
+      "outputs": [
+        "bundle_id（UUID 字符串），用于状态跟踪",
+        "捆绑包状态：Invalid/Pending/Failed/Landed 及所在 slot 与交易签名",
+        "8 个 Jito tip 账户（base58 公钥）列表",
+        "在途捆绑包状态（Pending/Failed/Landed）",
+        "落地率优化决策：端点轮换、新 blockhash 重试与 tip 上限"
+      ],
+      "tagsEn": [
+        "Solana",
+        "MEV",
+        "trade-execution",
+        "bundles",
+        "tip-strategy",
+        "crypto-market-microstructure"
+      ],
+      "inputsEn": [
+        "1-5 signed, base58-encoded Solana transactions",
+        "Tip amount in lamports with urgency multiplier and recent median tip level",
+        "Choice of Jito block engine endpoint (region)",
+        "Fresh blockhash (confirmed/finalized commitment)",
+        "Payer pubkey and local signing keypair (plus a funded SOL wallet for real submission)"
+      ],
+      "example": "示例（公开、非敏感输入）：在 --demo 模式下，以 0.05 SOL 换 USDC 的模拟交换指令构建单笔交易捆绑包，从 getTipAccounts 返回列表中随机选一个 tip 账户，按常规交换档位附加 10,000-50,000 lamports tip 并设 0.01 SOL 上限，随后用模拟 bundle_id 调 getBundleStatuses 查询状态；全程不提交真实资金。",
+      "id": "skill-f4be87bc462c8857",
+      "author": "agiprolabs",
+      "originalName": "jito-bundles",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/jito-bundles/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/jito-bundles/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 192,
+      "skills": 195,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -14413,7 +14671,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "652099d9a530e3a2abab9447016c477dac185146",
+      "commit": "1f4659f10d3db24c698ff09c4835d2f2c49fad4b",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -14435,8 +14693,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--652099d9a530e3a2abab9447016c477dac185146.zip",
-      "archiveSha256": "f517048fecc8db145b24d664a1e67376a6ed2593458cfce257eb190bea6192ca",
+      "archive": "Jeromelll--finskillhub-catalog--1f4659f10d3db24c698ff09c4835d2f2c49fad4b.zip",
+      "archiveSha256": "9a72baa720165f4786b8a87e28152ec4cc8e4685b841056d0b4bdec4925e58b0",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
