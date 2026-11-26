@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-11-26",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "1f4659f10d3db24c698ff09c4835d2f2c49fad4b",
+      "commit": "d118167b031375efb9e052c21151e6152bd39761",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1f4659f10d3db24c698ff09c4835d2f2c49fad4b/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d118167b031375efb9e052c21151e6152bd39761/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1f4659f10d3db24c698ff09c4835d2f2c49fad4b/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d118167b031375efb9e052c21151e6152bd39761/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "1f4659f10d3db24c698ff09c4835d2f2c49fad4b",
+      "commit": "d118167b031375efb9e052c21151e6152bd39761",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1f4659f10d3db24c698ff09c4835d2f2c49fad4b/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d118167b031375efb9e052c21151e6152bd39761/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1f4659f10d3db24c698ff09c4835d2f2c49fad4b/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d118167b031375efb9e052c21151e6152bd39761/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "1f4659f10d3db24c698ff09c4835d2f2c49fad4b",
+      "commit": "d118167b031375efb9e052c21151e6152bd39761",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1f4659f10d3db24c698ff09c4835d2f2c49fad4b/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d118167b031375efb9e052c21151e6152bd39761/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1f4659f10d3db24c698ff09c4835d2f2c49fad4b/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d118167b031375efb9e052c21151e6152bd39761/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -14440,11 +14440,273 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "environmentEn": "Python 3; pip packages httpx and cryptography; Kalshi dashboard-generated API key and RSA private key supplied via environment variables or a secrets manager (never hard-coded); network access to production https://api.elections.kalshi.com/trade-api/v2 (there are no public unauthenticated endpoints; the demo environment has a near-empty book, so use production even for read-only pulls); the bundled offline script scripts/kalshi_orderbook.py is pure stdlib, key-free and runs offline.",
+      "notesEn": "Source-checked but execution-unverified. The source stresses that the Kalshi API has broken backward compatibility before (host migrated from trading-api.kalshi.com; order schema moved from integer cents to dollar strings), so signing and order bodies must be smoke-tested against docs.kalshi.com before shipping. The demo environment has a near-empty book and does not represent real liquidity; failed access or empty pulls must not be read as no material events or no risk — distinguish unavailable data from a genuinely quiet market. Order lifecycle, fees and strike_type details live in its references files; settlement rules are covered by the kalshi-weather-markets and kalshi-crypto-index-markets skills, and strategy/sizing/backtesting by prediction-market-strategy. Live order placement involves real funds; this directory offers no profit guarantees.",
+      "example": "公开数据示例：将 KALSHI_KEY_ID 与私钥路径放入环境变量后，对 GET /markets?series_ticker=KXHIGHNY&status=open 发起签名请求，获取纽约最高气温系列的开放市场；再对某一 ticker 以 period_interval=60 拉取分钟级 OHLC（返回为美元字符串，如 close=0.42），用 p_yes_mid 汇总市场隐含 YES 概率并用 overround 检查价差；全程只读，不提交真实订单。",
+      "evidenceQuotes": [
+        "The Kalshi API has broken backward compatibility before: the host changed (old `trading-api.kalshi.com` → dead), and the order schema changed (integer cents → dollar strings).",
+        "the demo environment (`demo-api.kalshi.co`) has a near-empty book; use production even for read-only pulls"
+      ],
+      "outputsEn": [
+        "Signed REST/WebSocket request headers (KALSHI-ACCESS-KEY/TIMESTAMP/SIGNATURE)",
+        "Market lists, orderbook ladders, OHLC candles (dollar strings) and trade prints",
+        "Implied-probability metrics: no_ask, yes_ask, p_yes_mid, overround, kalshi_fee",
+        "Order status responses from place/cancel/amend/batch order endpoints"
+      ],
+      "nameEn": "Kalshi Event Contracts API Shared Interface Layer",
+      "outputs": [
+        "签名后的 REST/WebSocket 请求头（KALSHI-ACCESS-KEY/TIMESTAMP/SIGNATURE）",
+        "市场列表、订单簿阶梯、OHLC K 线（美元字符串）与成交记录",
+        "隐含概率指标：no_ask、yes_ask、p_yes_mid、overround、kalshi_fee",
+        "下单/撤单/改单/批量接口返回的订单状态响应"
+      ],
+      "summaryEn": "Shared REST/WebSocket interface layer for Kalshi, a CFTC-regulated US event exchange: RSA-PSS signing on every request, fixed-point dollar-string order schema, YES/NO bid-ladder conversion, plus candlestick and orderbook retrieval — a common data foundation for event-market research such as weather and crypto-index series.",
+      "notes": "本条目经来源核验但未执行验证（source-checked, execution-unverified）。源文件强调 Kalshi API 曾破坏向后兼容：主机由 trading-api.kalshi.com 更换、订单模式由整数美分改为美元字符串，编码前须对照 docs.kalshi.com 实测签名与订单体。demo 环境订单簿近乎空盘，其数据不能代表真实流动性；接口访问失败或拉取为空不等于市场无事件或无风险，须区分数据不可得与真实无事件。订单生命周期、费率与 strike_type 细节见其 references 文档；结算规则在 kalshi-weather-markets 与 kalshi-crypto-index-markets 技能中，策略/仓位/回测在 prediction-market-strategy 技能中。真实下单涉及资金风险，本目录不提供任何盈利保证。",
+      "environment": "Python 3；pip 安装 httpx 与 cryptography；Kalshi 仪表盘生成的 API 密钥与 RSA 私钥（经环境变量或密钥管理器提供，不得写入代码）；可访问生产环境 https://api.elections.kalshi.com/trade-api/v2（API 无公开未认证端点；demo 环境订单簿近乎空盘，只读拉取也建议使用生产环境）；配套离线脚本 scripts/kalshi_orderbook.py 仅用标准库、无需密钥、可离线运行。",
+      "methodEn": "1) Sign every request with the dashboard-generated KALSHI_KEY_ID and RSA private key: string-to-sign is {timestamp_ms}{METHOD}{path}, RSA-PSS with MGF1-SHA256 and salt = PSS.DIGEST_LENGTH; the signed path includes the /trade-api/v2 prefix and excludes the query string; results go into KALSHI-ACCESS-KEY/TIMESTAMP/SIGNATURE headers. 2) Pull markets, orderbooks, OHLC candles and trades via GET /markets, GET /markets/{ticker}/orderbook, GET /series/{series}/markets/{ticker}/candlesticks (period_interval in 1/60/1440 minutes) and GET /markets/trades. 3) Normalize the orderbook: yes and no are both resting bid ladders, so no_ask = 1 - best_yes_bid, yes_ask = 1 - best_no_bid, and P(YES) mid = (best_yes_bid + (1 - best_no_bid)) / 2; any price value above 1.0 is integer cents and must be divided by 100. 4) Place orders via POST /portfolio/orders using fixed-point dollar strings (count_fp, {side}_price_dollars), a required time_in_force, a client_order_id restricted to [A-Za-z0-9-] (never copy tickers containing dots directly), and no type field.",
+      "exampleEn": "Public-data example: put KALSHI_KEY_ID and the private key path in environment variables, then send a signed GET /markets?series_ticker=KXHIGHNY&status=open request to list open markets in the New York high-temperature series; for one ticker pull minute-level OHLC with period_interval=60 (dollar strings such as close=0.42), aggregate market-implied YES probability with p_yes_mid and check spreads with overround; read-only throughout, no live orders submitted.",
+      "tags": [
+        "事件市场",
+        "预测市场",
+        "API接入",
+        "市场数据",
+        "订单簿口径",
+        "RSA-PSS认证",
+        "替代数据"
+      ],
+      "dependencies": [
+        "Python 3 及 pip 包 httpx、cryptography",
+        "Kalshi 账户 API 密钥（KALSHI_KEY_ID）与 RSA 私钥 PEM",
+        "网络访问 https://api.elections.kalshi.com/trade-api/v2（无公开未认证端点）",
+        "参考文档 https://docs.kalshi.com 与官方 kalshi-starter-code-python 仓库"
+      ],
+      "inputsEn": [
+        "KALSHI_KEY_ID and RSA private key supplied via environment variables or a secrets manager",
+        "series_ticker and market ticker (e.g. KXHIGHNY and its contract codes)",
+        "start_ts/end_ts timestamps and period_interval (1/60/1440 minutes)",
+        "Order parameters: ticker, action, side, count_fp, {side}_price_dollars, time_in_force, client_order_id"
+      ],
+      "method": "1) 用仪表盘生成的 KALSHI_KEY_ID 与 RSA 私钥对每个请求签名：待签字符串为 {毫秒时间戳}{METHOD}{path}，RSA-PSS/MGF1-SHA256、salt=DIGEST_LENGTH，签名路径含 /trade-api/v2 前缀且不含查询串，结果放入 KALSHI-ACCESS-KEY/TIMESTAMP/SIGNATURE 三个请求头。2) 经 GET /markets、GET /markets/{ticker}/orderbook、GET /series/{series}/markets/{ticker}/candlesticks（period_interval 取 1/60/1440 分钟）、GET /markets/trades 拉取市场、订单簿、OHLC 与成交。3) 订单簿归一化：yes 与 no 均为买盘阶梯，no_ask=1-best_yes_bid，yes_ask=1-best_no_bid，P(YES) mid=(best_yes_bid+(1-best_no_bid))/2；价格值若大于 1.0 按整数美分除以 100。4) 下单走 POST /portfolio/orders，字段用定点美元字符串（count_fp、{side}_price_dollars），time_in_force 必填，client_order_id 仅限 [A-Za-z0-9-]（不得直接复制含点的 ticker），不发送 type 字段。",
+      "summary": "CFTC 监管的美国事件交易所 Kalshi 的 REST/WebSocket 接口共享层：RSA-PSS 全请求签名认证、定点美元字符串订单模式、YES/NO 双向买盘阶梯口径换算、K 线与订单簿数据获取，为天气、加密指数等事件市场数据研究提供统一基础层。",
+      "tagsEn": [
+        "event-markets",
+        "prediction-markets",
+        "api-integration",
+        "market-data",
+        "orderbook-convention",
+        "rsa-pss-auth",
+        "alternative-data"
+      ],
+      "inputs": [
+        "KALSHI_KEY_ID 与 RSA 私钥（环境变量或密钥管理器提供）",
+        "series_ticker 与 market ticker（如 KXHIGHNY 及其合约代码）",
+        "start_ts/end_ts 时间戳与 period_interval（1/60/1440 分钟）",
+        "订单参数：ticker、action、side、count_fp、{side}_price_dollars、time_in_force、client_order_id"
+      ],
+      "category": "data",
+      "dependenciesEn": [
+        "Python 3 with pip packages httpx and cryptography",
+        "Kalshi account API key (KALSHI_KEY_ID) and RSA private key PEM",
+        "Network access to https://api.elections.kalshi.com/trade-api/v2 (no public unauthenticated endpoints)",
+        "Reference docs at https://docs.kalshi.com and the official kalshi-starter-code-python repository"
+      ],
+      "name": "Kalshi 事件合约 API 接入共享层",
+      "id": "skill-f904fbe26faee611",
+      "author": "agiprolabs",
+      "originalName": "kalshi-api",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/kalshi-api/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/kalshi-api/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "environmentEn": "Python (normal CDF required, e.g., scipy); Kalshi API for market lists, order book, and settlement results (in-repo kalshi-api skill); underlying price and volatility data: SPX/NDX index option IV, CME/Deribit crypto option IV, or realized volatility series; Kalshi per-market rulebooks to confirm the settlement reference price. In-repo cross-references: prediction-market-strategy, kalshi-weather-markets, and references/brackets-and-settlement.md.",
+      "notesEn": "This entry is source-checked and execution-unverified: the repository file was reviewed, but no code was run and no backtest reproduced. Preserve the evidence bounds: the author-reported ~50 index trades (~+1.7% taker, ~+9% maker) are self-declared with wide confidence intervals and should be treated as a hypothesis to validate, not a confirmed edge; crypto daily and hourly samples are too sparse and marked inconclusive by the author. The exact settlement reference price was not pinned for every series during development; before trading, read each market's rulebook for settlement source, time, and boundary inclusivity — backtesting against a feed differing from the settlement source manufactures fake edge. Keep data gaps explicit: missing IV or realized volatility makes sigma a gap, and unavailable order-book/price feeds must not be read as no risk or no events. Retail connections face a latency disadvantage versus HFT on hourly markets; maker fills on tail brackets may be scarcest when the edge is largest, and hourly crypto books are thin with wide spreads.",
+      "example": "公开数据演示：设某 BTC 日度档 floor=60000、cap=61000，IV 折算的结算分布 mu=60400、sigma=800，则内部档 P(YES)=Φ(0.75)−Φ(−0.5)≈0.773−0.309≈0.464；对全档盘口 YES 价求和得 overround，若两开尾档合计隐含概率显著高于模型值且扣除每腿 taker 费用后期望仍为正，再按簿深评估可成交规模。仅为方法演示，非投资建议。",
+      "evidenceQuotes": [
+        "~50 trades is not a stable estimate; confidence intervals are wide.",
+        "Backtesting against a price feed that differs from the true settlement source is the primary way to manufacture fake edge in these markets."
+      ],
+      "outputsEn": [
+        "Model P(YES) per price bracket (interior bands plus both open tails)",
+        "Overround (Σ P_yes) and tail-overpricing signal",
+        "Decision timestamps at a fixed pre-settlement offset (default 120 minutes)",
+        "Fee-adjusted longshot-sell expected-value assessment with explicit sample-size evidence bounds"
+      ],
+      "nameEn": "Kalshi Crypto & Index Range Markets",
+      "outputs": [
+        "每个价格档的模型 P(YES)（内部区间与上下开尾）",
+        "Overround（Σ P_yes）与尾部高估信号",
+        "结算前固定偏移（默认 120 分钟）的决策时点时间戳",
+        "扣除手续费后的 longshot-sell 期望值评估及样本量-证据边界标注"
+      ],
+      "summaryEn": "Covers Kalshi daily (plus hourly for crypto) range-bracket markets on BTC, ETH, S&P 500, and Nasdaq-100: Gaussian P(YES) pricing of mutually exclusive price brackets driven by realized/implied volatility, overround-based detection of overpriced tails and longshot-sell evaluation, fixed pre-settlement decision timing, and settlement rulebook verification. Author-reported evidence: ~50 index trades, directionally positive but wide confidence intervals; crypto daily/hourly samples too sparse, inconclusive.",
+      "notes": "本条目为来源核对（source-checked）、未做执行验证（execution-unverified）：仅核阅仓库文件，未运行代码或复现回测。证据边界须保留：仓库自述指数市场约 50 笔交易（taker 约 +1.7%、maker 约 +9%）为作者声明且置信区间宽，应视为待验证假设而非已确认优势；加密日度与小时市场样本过稀、作者标注为不确定。结算参考价细则在开发期间未对所有系列固定，交易前必须逐市场查规则书确认结算来源、时间与边界开闭；用与结算源不一致的价格序列回测会制造虚假优势。数据缺口保持显式：缺 IV 或已实现波动率时 σ 即为缺口，缺盘口/行情数据不等于无风险或无事件。零售连接在小时市场上对 HFT 延迟处于劣势，尾部档 maker 成交可能在优势最大时最稀缺；小时加密账簿薄、价差宽。",
+      "environment": "Python（需正态 CDF 计算，如 scipy）；Kalshi API 获取市场列表、盘口与结算结果（仓库另含 kalshi-api 技能）；标的行情与波动率数据：SPX/NDX 指数期权 IV、CME/Deribit 加密期权 IV 或已实现波动率序列；Kalshi 各市场规则书用于确认结算参考价。仓库交叉引用 prediction-market-strategy、kalshi-weather-markets 与 references/brackets-and-settlement.md。",
+      "methodEn": "Partition the settlement-time price into mutually exclusive, collectively exhaustive brackets (interior floor-cap bands plus two open tails) and price each against a forecast distribution N(mu, sigma) with the standard normal CDF: interior P(YES)=Φ((cap−mu)/sigma)−Φ((floor−mu)/sigma), greater-than tail P(YES)=1−Φ((cap−mu)/sigma), less-than tail P(YES)=Φ((floor−mu)/sigma). Sigma comes from rolling 5/20-day realized volatility scaled to the horizon (annualized/√252 for daily index, annualized/√365 for crypto) or ATM implied volatility (prefer IV for hourly crypto); brackets settle on a continuous price, so no ±0.5 correction. Read the book at a fixed pre-settlement offset (default 120 minutes). Use overround=Σ P_yes as the aggregate-premium signal; when tails are overpriced, evaluate a longshot-sell net of ~7 cents per $1 per-leg taker fees, considering maker rebates and depth-realistic fills. Settlement follows Kalshi's own result field, never re-derived from an external feed.",
+      "exampleEn": "Public-data illustration: for a BTC daily bracket floor=60000, cap=61000 with IV-derived settlement distribution mu=60400, sigma=800, the interior bracket P(YES)=Φ(0.75)−Φ(−0.5)≈0.773−0.309≈0.464; sum order-book YES prices across the partition for overround, and if the two open tails' aggregate implied probability clearly exceeds the model value with positive expectation after per-leg taker fees, size against depth-realistic fills. Illustrative only, not investment advice.",
+      "tags": [
+        "预测市场",
+        "Kalshi",
+        "区间档市场",
+        "高斯定价",
+        "隐含波动率",
+        "已实现波动率",
+        "长彩票偏差",
+        "盘口微观结构",
+        "加密货币",
+        "股指"
+      ],
+      "dependencies": [
+        "Kalshi API（市场数据、盘口、结算结果；仓库内 kalshi-api 技能）",
+        "Python 统计计算环境（正态 CDF，如 scipy）",
+        "标的行情与波动率数据源：SPX/NDX 期权 IV、CME/Deribit 加密期权 IV 或已实现波动率",
+        "Kalshi 各市场规则书（结算参考价确认）",
+        "仓库交叉引用：prediction-market-strategy、kalshi-weather-markets、references/brackets-and-settlement.md"
+      ],
+      "inputsEn": [
+        "Price forecast distribution parameters mu and sigma (from forecast models and realized/implied volatility)",
+        "Kalshi market lists per series (KXINX, KXNASDAQ100, KXBTC, KXETH) with bracket floor/cap per market",
+        "Kalshi order-book YES prices (for overround and edge evaluation)",
+        "ATM implied volatility from SPX/NDX or CME/Deribit options, or 5/20-day realized volatility",
+        "Kalshi rulebook settlement reference price, timing, and boundary inclusivity definitions"
+      ],
+      "method": "将标的在结算时刻的价格划分为互斥且完备的区间档（内部区间 floor-cap 加上下两个开尾档），对价格预测分布 N(mu, sigma) 用标准正态 CDF 定价：内部档 P(YES)=Φ((cap−mu)/sigma)−Φ((floor−mu)/sigma)，大于尾 P(YES)=1−Φ((cap−mu)/sigma)，小于尾 P(YES)=Φ((floor−mu)/sigma)。σ 来源：滚动 5/20 日已实现波动率按期限缩放（指数日度按年化/√252，加密按年化/√365 折算）或 ATM 隐含波动率（小时加密市场优先 IV）；价格连续结算，不加 ±0.5 修正。决策时点取结算收盘前固定偏移（默认 120 分钟）读取盘口。以 overround=Σ P_yes 度量整体溢价，尾部高估时评估 longshot-sell，扣除每腿约 7 美分/1 美元的 taker 费用并考虑 maker 返佣与簿深成交假设；结算以 Kalshi result 字段为准，不以外部级数据源重推。",
+      "summary": "面向 Kalshi 上 BTC、ETH、标普 500、纳斯达克 100 的日度（加密另有小时）区间档市场：以已实现/隐含波动率驱动的 Gaussian P(YES) 对互斥完备价格档定价，用 overround 识别尾部高估并评估 longshot-sell，含结算前固定偏移的决策时点与结算规则书核对。作者自述指数市场约 50 笔样本方向性为正但置信区间宽；加密日度/小时样本过稀、结论不确定。",
+      "tagsEn": [
+        "prediction markets",
+        "Kalshi",
+        "bracket markets",
+        "Gaussian pricing",
+        "implied volatility",
+        "realized volatility",
+        "favorite-longshot bias",
+        "order-book microstructure",
+        "crypto",
+        "equity indices"
+      ],
+      "inputs": [
+        "标的价格预测分布参数 mu 与 sigma（来自预测模型与已实现/隐含波动率）",
+        "Kalshi 各系列（KXINX、KXNASDAQ100、KXBTC、KXETH）市场列表与各档 floor/cap",
+        "Kalshi 盘口 YES 价格（用于 overround 与边际评估）",
+        "SPX/NDX 或 CME/Deribit 的 ATM 隐含波动率，或 5/20 日已实现波动率",
+        "Kalshi 各市场规则书的结算参考价、时间与边界定义"
+      ],
+      "category": "quant",
+      "dependenciesEn": [
+        "Kalshi API (market data, order book, settlement results; in-repo kalshi-api skill)",
+        "Python statistical environment (normal CDF, e.g., scipy)",
+        "Price and volatility data sources: SPX/NDX option IV, CME/Deribit crypto option IV, or realized volatility data",
+        "Kalshi per-market rulebooks (settlement reference confirmation)",
+        "In-repo cross-references: prediction-market-strategy, kalshi-weather-markets, references/brackets-and-settlement.md"
+      ],
+      "name": "Kalshi 加密货币与股指区间市场高斯定价",
+      "id": "skill-7be33cd9b6aea431",
+      "author": "agiprolabs",
+      "originalName": "kalshi-crypto-index-markets",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/kalshi-crypto-index-markets/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/kalshi-crypto-index-markets/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "environmentEn": "Python 3, stdlib only (Phi via math.erf; no scipy needed); scripts/weather_brackets.py runs offline. Market data requires Kalshi API access (host/auth/order book, documented in the repository's separate kalshi-api skill) and a forecast source providing ensemble quantiles; settlement verification uses public web sources (NWS CLI, IEM ASOS; optionally Weather Underground / UMA docs).",
+      "notesEn": "Source-checked, execution-unverified: formulas, settlement rules and the pitfall list are quoted from this SKILL.md; the scripts were not run and no live order book was checked. Reported performance figures (OOS Brier 0.07-0.14, bracket accuracy 65-85%) are repository-author reference numbers, not independently reproduced; the file itself states that forecast skill does not equal trading edge, that markets already incorporate NWP, and it guarantees no profit. API host/auth details live in the repository's separate kalshi-api skill, and the referenced files (references/brackets-and-settlement.md, references/forecasting.md, scripts/weather_brackets.py) were not supplied here — these remain explicit data gaps. The constraint that strike_type must be read from the API and is not inferable from the ticker is preserved as stated.",
+      "example": "示例(公开数据,方法演示):对KXHIGHNY-26JUN21-B74.5,取集合预报p50=76、p10=73、p90=79,则sigma_raw=(79−73)/2.56≈2.34;对覆盖整数{74,75}的bracket,P(YES)=Φ((75.5−76)/2.34)−Φ((73.5−76)/2.34)≈0.27。将各bracket的P(YES)与订单簿YES价对比,累加全区间YES价检查overround,并按ticker内嵌日期(而非next-day UTC的close_time)对齐结算日。",
+      "evidenceQuotes": [
+        "A bracket ticker `B<center>` is a **2°F-wide, both-ends-inclusive** window.",
+        "A calibrated model that beats climatology by 0.05 Brier does not guarantee positive EV at market prices — the market already incorporates NWP."
+      ],
+      "outputsEn": [
+        "P(YES) per bracket/threshold contract",
+        "Settlement temperature resolution (bracket/threshold classification)",
+        "(mu, sigma) distribution parameters derived from quantiles",
+        "Overround diagnostic and cross-venue settlement divergence comparison"
+      ],
+      "nameEn": "Kalshi Weather Markets — Daily Temperature High/Low",
+      "outputs": [
+        "各bracket/阈值合约的P(YES)概率",
+        "结算温度归属判定(bracket/threshold resolution)",
+        "由分位数推导的(μ,σ)分布参数",
+        "overround诊断与跨市场结算分歧对照"
+      ],
+      "summaryEn": "For Kalshi daily high/low temperature binary contracts across ~20 US cities: bracket/threshold contract structure, forecast-to-P(YES) mapping, settlement rules (NWS CLI, LST window), cross-venue divergence between Kalshi and Polymarket, and ten operational pitfalls — a prediction-market pricing and calibration workflow.",
+      "notes": "本条目为来源核对、执行未验证:公式、结算规则与陷阱清单均取自该SKILL.md原文,未实际运行脚本或核对实时订单簿。文中性能数字(OOS Brier 0.07–0.14、bracket分类准确率65–85%)为仓库作者自报参考值,未经独立复现;文件本身明确'预报技巧≠交易优势'、市场已纳入NWP信息、不构成任何盈利保证。API主机/鉴权等细节存于仓库另一技能kalshi-api,references/brackets-and-settlement.md、references/forecasting.md与scripts/weather_brackets.py等引用文件均未随本文件提供,属明确数据缺口;strike_type不可由ticker推断、须从API读取的限制亦按原文保留。",
+      "environment": "Python 3,仅标准库(Φ经math.erf实现,无需scipy);scripts/weather_brackets.py可离线运行。行情侧需访问Kalshi API(主机/鉴权/订单簿,详见仓库另一技能kalshi-api)及提供集合预报分位数的预报数据源;结算核对使用公开网页(NWS CLI、IEM ASOS,可选Weather Underground/UMA文档)。",
+      "methodEn": "Build a forecast distribution N(mu, sigma) for the day's temperature extreme, then: (1) apply the mandatory half-integer continuity correction — bracket P(YES) = Phi((cap + 0.5 - mu)/sigma) - Phi((floor - 0.5 - mu)/sigma); for thresholds, strike_type ('greater'/'less') must be read from the API field, giving 1 - Phi((T + 0.5 - mu)/sigma) or Phi((T - 0.5 - mu)/sigma); (2) derive sigma from ensemble quantiles, sigma_raw = (p90 - p10)/2.56, with a hard floor against degeneracy; (3) fit per-city, per-season bias between CLI settlement values and raw METAR extremes and shift mu into CLI space; (4) on same-day paths, clamp mu toward the intraday observation (HIGH: [obs, obs + drift * hours_remaining]; LOW: [obs - drift * hours_remaining, obs]) and shrink sigma by sqrt(hours_remaining/24) with a floor; (5) settle strictly on each venue's own rules (Kalshi: NWS CLI, midnight-to-midnight LST window, integer F, both-ends-inclusive brackets); cross-venue comparisons must settle each leg on its own source, station and DST window; (6) diagnose mispricing with the overround (sum of YES prices across a full bracket set).",
+      "exampleEn": "Illustrative with public inputs: for KXHIGHNY-26JUN21-B74.5 with ensemble quantiles p50=76, p10=73, p90=79, sigma_raw = (79 - 73)/2.56 ≈ 2.34; for the bracket covering integers {74,75}, P(YES) = Phi((75.5 - 76)/2.34) - Phi((73.5 - 76)/2.34) ≈ 0.27. Compare per-bracket P(YES) against book YES prices, sum YES prices across the event to check overround, and align settlement dates using the date embedded in the ticker rather than close_time (next-day UTC). Method demonstration only, not investment advice.",
+      "tags": [
+        "预测市场",
+        "天气衍生品",
+        "概率校准",
+        "连续性修正",
+        "结算规则",
+        "Kalshi"
+      ],
+      "dependencies": [
+        "Python 3(仅标准库,无需scipy)",
+        "Kalshi API访问(主机/鉴权/订单簿,详见仓库kalshi-api技能)",
+        "公开结算数据网页:NWS CLI、IEM ASOS",
+        "提供集合预报分位数的天气数据源",
+        "可选:Weather Underground/Polymarket用于跨市场对照"
+      ],
+      "inputsEn": [
+        "Ensemble forecast quantiles (p10/p50/p90) or NWP prior",
+        "Kalshi contract tickers and API fields (strike_type, order book prices, close_time)",
+        "Intraday METAR/ASOS observations for nowcast blending",
+        "Per-market settlement rules and sources (NWS CLI / IEM ASOS / Weather Underground)"
+      ],
+      "method": "以每日温度极值的预报分布N(μ,σ)为核心:1) 对2°F含两端bracket合约施加强制的半整数连续性修正,P(YES)=Φ((cap+0.5−μ)/σ)−Φ((floor−0.5−μ)/σ);阈值合约的strike_type(greater/less)必须从API字段读取,分别按1−Φ((T+0.5−μ)/σ)或Φ((T−0.5−μ)/σ)计算;2) 由集合预报分位数推导σ_raw=(p90−p10)/2.56并设硬下限防退化,μ取p50或nowcast混合值;3) 按城市×季节拟合CLI结算值与原始METAR极值的偏差,将μ平移到CLI空间;4) 日内有观测后将μ夹紧至观测约束区间(HIGH:[obs, obs+drift·剩余小时];LOW:[obs−drift·剩余小时, obs]),σ按√(剩余小时/24)收缩并设下限;5) 结算判定严格采用各市场自身规则(Kalshi:NWS CLI、LST全天窗口、整数°F、bracket两端含),跨市场比较须各按其来源/站点/DST窗口分别结算;6) 以全bracket集合YES价之和(overround)诊断异常定价。",
+      "summary": "面向Kalshi约20个美国城市的每日最高/最低气温二元合约,系统讲解2°F含两端bracket与阈值合约结构、预报分布到P(YES)的映射、结算规则(NWS CLI/LST窗口)、跨市场(Kalshi vs Polymarket)结算源分歧与十条操作性陷阱,用于预测市场定价与校准研究。",
+      "tagsEn": [
+        "prediction-markets",
+        "weather-derivatives",
+        "probability-calibration",
+        "continuity-correction",
+        "settlement-rules",
+        "Kalshi"
+      ],
+      "inputs": [
+        "集合预报分位数(p10/p50/p90)或NWP先验",
+        "Kalshi合约ticker与API字段(strike_type、订单簿价格、close_time)",
+        "日内METAR/ASOS观测(nowcast混合用)",
+        "各市场结算规则与数据源(NWS CLI/IEM ASOS/Weather Underground)"
+      ],
+      "category": "quant",
+      "dependenciesEn": [
+        "Python 3 (stdlib only; no scipy required)",
+        "Kalshi API access (host/auth/order book; see the repository's kalshi-api skill)",
+        "Public settlement sources: NWS CLI and IEM ASOS web pages",
+        "Weather data source providing ensemble forecast quantiles",
+        "Optional: Weather Underground / Polymarket for cross-venue comparison"
+      ],
+      "name": "Kalshi每日气温市场合约分析",
+      "id": "skill-c4ecf5fb418aa6c1",
+      "author": "agiprolabs",
+      "originalName": "kalshi-weather-markets",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/kalshi-weather-markets/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/kalshi-weather-markets/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 195,
+      "skills": 198,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -14671,7 +14933,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "1f4659f10d3db24c698ff09c4835d2f2c49fad4b",
+      "commit": "d118167b031375efb9e052c21151e6152bd39761",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -14693,8 +14955,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--1f4659f10d3db24c698ff09c4835d2f2c49fad4b.zip",
-      "archiveSha256": "9a72baa720165f4786b8a87e28152ec4cc8e4685b841056d0b4bdec4925e58b0",
+      "archive": "Jeromelll--finskillhub-catalog--d118167b031375efb9e052c21151e6152bd39761.zip",
+      "archiveSha256": "b073d27cf2a3df315f7d804ff9a83516f9345095698619201505afc00e1f8a14",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
