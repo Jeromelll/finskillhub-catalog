@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-27",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "d118167b031375efb9e052c21151e6152bd39761",
+      "commit": "a94f39b4a6ec0beca1cc042cf5651265e3305873",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d118167b031375efb9e052c21151e6152bd39761/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/a94f39b4a6ec0beca1cc042cf5651265e3305873/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d118167b031375efb9e052c21151e6152bd39761/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/a94f39b4a6ec0beca1cc042cf5651265e3305873/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "d118167b031375efb9e052c21151e6152bd39761",
+      "commit": "a94f39b4a6ec0beca1cc042cf5651265e3305873",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d118167b031375efb9e052c21151e6152bd39761/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/a94f39b4a6ec0beca1cc042cf5651265e3305873/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d118167b031375efb9e052c21151e6152bd39761/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/a94f39b4a6ec0beca1cc042cf5651265e3305873/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "d118167b031375efb9e052c21151e6152bd39761",
+      "commit": "a94f39b4a6ec0beca1cc042cf5651265e3305873",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d118167b031375efb9e052c21151e6152bd39761/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/a94f39b4a6ec0beca1cc042cf5651265e3305873/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d118167b031375efb9e052c21151e6152bd39761/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/a94f39b4a6ec0beca1cc042cf5651265e3305873/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -14702,11 +14702,283 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "method": "二元结果下以 f* = (p·b − q)/b 计算全凯利比例(p 为胜率,q = 1−p,b 为平均盈利/平均亏损),优势 edge = p·b − q,edge ≤ 0 时不交易;胜率用 Wilson 95% 置信区间下界做保守估计;按样本量选分数凯利(<30 笔 0.10x、30–100 笔 0.25x、100+ 笔 0.50x,不建议 1.0x);多仓时各仓凯利比例之和不超过 1.0(实践上限 0.6–0.8),并按平均相关性以有效独立仓位数缩减;meme 类代币降至 0.1x–0.25x、单仓 2–5% 硬上限并每周重估优势;连续收益改用 f* = (μ − r)/σ²,并在计算前从优势中扣除费用与滑点。",
+      "environment": "Python 3 本地运行;scripts/kelly_calculator.py 无第三方依赖,scripts/kelly_from_trades.py 依赖 numpy;参考文件 references/kelly_derivation.md 与 references/practical_kelly.md 随技能提供(本次核对未打开其内容)。技能不含行情或数据源,全部计算基于用户提供的交易数据,无需联网。",
+      "notesEn": "Compiled from the repository source file and source-checked but execution-unverified; the scripts have not been run. The file itself states the limits: edges are noisy estimates, and correlated positions, continuous P&L distributions, non-stationary edges, fees/slippage/MEV, and minimum position sizes all violate Kelly assumptions; trading must stop when edge is negative, and no profit is guaranteed. The skill ships no market data feed; with fewer than 50 trades this is an explicit data gap meaning sizing cannot be reliably estimated, not an absence of risk. Repository-author framework, not an investor-endorsed official skill; meme-token content is illustrative method, not investment advice.",
+      "summaryEn": "Kelly criterion position sizing for trading (crypto and meme-token scenarios included): estimate win rate and payoff ratio from trade history, compute the optimal betting fraction, and apply fractional Kelly, Wilson-interval conservative estimation, correlation scaling, and portfolio hard caps to handle estimation error, correlated positions, and non-stationary edges.",
+      "tagsEn": [
+        "position sizing",
+        "Kelly criterion",
+        "risk management",
+        "quantitative trading",
+        "crypto",
+        "statistical estimation"
+      ],
+      "dependenciesEn": [
+        "Python 3 runtime",
+        "numpy (scripts/kelly_from_trades.py only)",
+        "User-supplied trade history (no bundled market data feed)"
+      ],
+      "outputs": [
+        "全凯利与分数凯利(0.1x–0.5x)建议下注比例及敏感性分析",
+        "优势值与边缘强度分类(负优势时不交易)",
+        "Wilson 95% 置信区间下界的保守胜率",
+        "多仓相关性调整后比例与组合上限检查",
+        "连续收益形式的凯利比例 f* = (μ − r)/σ²"
+      ],
+      "inputs": [
+        "历史交易盈亏序列(至少 50 笔,建议 100+)",
+        "胜率 p 与盈亏比 b(或由盈亏序列计算)",
+        "账户规模 / 组合总市值",
+        "头寸间平均相关性估计(多仓情形)",
+        "费用与滑点估计(用于从优势中扣除)"
+      ],
+      "tags": [
+        "仓位管理",
+        "凯利准则",
+        "风险控制",
+        "量化交易",
+        "加密货币",
+        "统计估计"
+      ],
+      "name": "凯利准则最优仓位规模",
+      "category": "portfolio",
+      "environmentEn": "Local Python 3 runtime; scripts/kelly_calculator.py has no third-party dependencies, while scripts/kelly_from_trades.py requires numpy; reference files references/kelly_derivation.md and references/practical_kelly.md ship with the skill (their contents were not opened in this check). No bundled market data source: all computation runs on user-supplied trade data and no network access is required.",
+      "evidenceQuotes": [
+        "Kelly only makes sense when edge > 0. If edge is zero or negative, the optimal bet is zero — do not trade.",
+        "Full Kelly assumes you know `p` and `b` exactly. You never do. Here is why fractional Kelly is essential:"
+      ],
+      "exampleEn": "Non-sensitive example: 120 historical trades with 66 winners (55% win rate) and payoff ratio 1.5 give full Kelly f* = (0.55*1.5 - 0.45)/1.5 = 0.25; at 0.5x fractional Kelly the suggested per-trade fraction is about 12.5% of the account; if three other independent positions carry Kelly fractions of 0.15, 0.10 and 0.12, the 0.37 sum passes the 1.0 portfolio cap before correlation scaling.",
+      "dependencies": [
+        "Python 3 运行环境",
+        "numpy(仅 scripts/kelly_from_trades.py)",
+        "用户自备交易历史数据(技能不含行情数据源)"
+      ],
+      "notes": "本条目依据仓库源文件核对整理,属来源核对、执行未经运行验证(脚本未实际执行)。文件自身列明局限:优势为噪声估计,头寸相关、连续损益分布、非平稳优势、费用/滑点/MEV 与最小仓位单位均会破坏凯利假设;优势为负时应停止交易,收益无任何保证。技能不含行情数据源,若交易样本不足 50 笔属明确数据缺口,应视为无法可靠估计仓位,而非无风险。此为仓库作者框架,非任何投资者官方认证技能;meme 代币相关内容为方法示例,不构成投资建议。",
+      "methodEn": "For binary outcomes compute full Kelly as f* = (p*b - q)/b, where p is win rate, q = 1-p and b is average win / average loss; edge = p*b - q, and no trading when edge is zero or negative. Estimate win rate conservatively with the Wilson 95% lower bound; choose a fractional multiplier by sample size (0.10x under 30 trades, 0.25x for 30-100, 0.50x for 100+; 1.0x never recommended); cap the sum of simultaneous Kelly fractions at 1.0 (practical max 0.6-0.8) and scale by average correlation via the effective number of independent bets; for meme tokens use 0.1x-0.25x with a 2-5% per-position hard cap and weekly edge recalculation; for continuous returns use f* = (mu - r)/sigma^2 and subtract fees and slippage from edge before sizing.",
+      "example": "非敏感示例:120 笔历史交易中 66 笔盈利,胜率 55%,平均盈利/平均亏损 = 1.5,则全凯利 f* = (0.55×1.5 − 0.45)/1.5 = 0.25;采用 0.5x 分数凯利,单笔建议约 12.5% 资金;若另有三笔独立头寸的凯利比例分别为 0.15、0.10、0.12,合计 0.37 < 1.0,通过组合上限检查后再做相关性调整。",
+      "nameEn": "Kelly Criterion Optimal Bet Sizing",
+      "summary": "面向交易(含加密货币与 meme 代币场景)的凯利准则仓位规模方法:从交易历史估计胜率与盈亏比,计算最优下注比例,并以分数凯利、Wilson 区间下界、相关性缩减与组合硬上限应对估计误差、相关头寸与非平稳优势。",
+      "outputsEn": [
+        "Full and fractional (0.1x-0.5x) Kelly bet fractions with sensitivity analysis",
+        "Edge value with edge-strength classification (no trading when edge is negative)",
+        "Conservative win rate from the Wilson 95% lower bound",
+        "Correlation-adjusted fractions across simultaneous positions with portfolio cap check",
+        "Continuous-return Kelly fraction f* = (mu - r)/sigma^2"
+      ],
+      "inputsEn": [
+        "Historical trade P&L series (minimum 50 trades, 100+ preferred)",
+        "Win rate p and payoff ratio b, or computed from the P&L series",
+        "Account size / total portfolio value",
+        "Average inter-position correlation estimate for multi-position cases",
+        "Fee and slippage estimates to subtract from edge"
+      ],
+      "id": "skill-06bef1196a0ef885",
+      "author": "agiprolabs",
+      "originalName": "kelly-criterion",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/kelly-criterion/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/kelly-criterion/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "method": "五步流程：(1) 通过DexScreener按代币铸造地址拉取全部交易池并过滤零流动性池；(2) 提取各池的DEX、美元流动性、24小时成交量、池龄与池地址；(3) 以多个SOL规模查询Jupiter报价API构建经验滑点曲线，以最小测试规模价格为基准计算slippage_bps；(4) 区分CLMM与CPMM池，当CLMM流动性占比超过80%时判定集中度风险为高；(5) 加权计算0-100流动性评分（深度40%、池多样性15%、集中度15%、池龄15%、滑点15%），并检测单一池、总TVL低于1万美元、池龄不足2小时、LP未锁定、成交量/TVL错配（疑似刷量）、跨池价差大于5%、CLMM集中等风险标记；最后按交易类型（scalp/swing/position）以TVL比例法并结合滑点容忍度估算最大仓位。",
+      "environment": "Python 3环境（使用httpx库发起同步/异步HTTP请求）；需访问DexScreener API与Jupiter Quote API（均无需鉴权）；Birdeye详细池数据需API密钥且免费档限速；LP锁定状态与精确储备等链上核查需Solana RPC端点及相应程序知识。",
+      "notesEn": "This entry is source-checked against the repository file only; no code was executed and no API was called, so capabilities are as described in the file and execution remains unverified. Data gaps must be stated explicitly: DexScreener lacks on-chain pool details, so LP lock status cannot be confirmed from it and requires separate Solana RPC checks; Birdeye is rate limited on the free tier; Jupiter quotes aggregate across pools rather than reflecting single-pool depth. Where an API key or RPC access is unavailable, the affected step is a data gap and must not be read as evidence of low liquidity risk.",
+      "summaryEn": "DEX liquidity depth assessment for Solana tokens: aggregates DexScreener, Jupiter, and on-chain data to identify pools, measure depth and empirical slippage curves, assess CLMM concentration risk, and produce a 0-100 composite liquidity score with risk flags, plus a liquidity-bounded maximum position size.",
+      "tagsEn": [
+        "liquidity-analysis",
+        "DEX",
+        "Solana",
+        "slippage-estimation",
+        "CLMM-concentration",
+        "risk-flags",
+        "position-sizing",
+        "DeFi"
+      ],
+      "dependenciesEn": [
+        "DexScreener API (no auth required)",
+        "Jupiter Quote API (no auth required)",
+        "Birdeye API (requires API key; rate limited on free tier)",
+        "Solana RPC endpoint (for LP lock status and exact reserves; requires program knowledge)",
+        "Python httpx library",
+        "In-repo references and scripts: references/slippage_curves.md, references/pool_types.md, references/data_sources.md, scripts/analyze_liquidity.py, scripts/pool_comparison.py"
+      ],
+      "outputs": [
+        "0-100复合流动性评分",
+        "风险标记列表（单一池、流动性过薄、新池、LP未锁定、成交量错配、跨池价差、CLMM集中）",
+        "经验滑点曲线（各测试规模下的slippage_bps）",
+        "CLMM/CPMM流动性占比与集中度风险评估",
+        "按TVL比例法估算的最大仓位（美元）"
+      ],
+      "inputs": [
+        "代币铸造地址（token mint）",
+        "测试用SOL交易规模列表（如0.1/0.5/1/5/10）",
+        "DexScreener返回的交易池数据（美元流动性、24小时成交量、创建时间、价格）",
+        "Jupiter报价响应中的outAmount",
+        "最大可接受滑点百分比与交易类型（scalp/swing/position）"
+      ],
+      "tags": [
+        "流动性分析",
+        "DEX",
+        "Solana",
+        "滑点估算",
+        "CLMM集中度",
+        "风险标记",
+        "仓位管理",
+        "DeFi"
+      ],
+      "name": "流动性分析——Solana代币DEX深度评估",
+      "category": "quant",
+      "environmentEn": "Python 3 environment using the httpx library for synchronous/asynchronous HTTP requests; network access to DexScreener API and Jupiter Quote API (both unauthenticated); Birdeye detailed pool data requires an API key and is rate limited on the free tier; on-chain checks such as LP lock status and exact reserves require a Solana RPC endpoint and program knowledge.",
+      "evidenceQuotes": [
+        "Liquidity analysis answers three critical questions before every trade: **Can I get in at a reasonable price?** **Can I get out when I need to?** and **Is this pool safe?**",
+        "Rule of thumb: keep trade size under 2% of pool depth to limit slippage below 1%."
+      ],
+      "exampleEn": "Using the public BONK mint DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263: fetch all of its qualifying pools from DexScreener, aggregate total liquidity and the largest-pool share; run detect_risk_flags to print warnings; score the token with compute_liquidity_score; then call max_position_from_liquidity for a swing trade with 1% slippage tolerance to get the position cap and print each warning.",
+      "dependencies": [
+        "DexScreener API（无需鉴权）",
+        "Jupiter Quote API（无需鉴权）",
+        "Birdeye API（需API密钥，免费档限速）",
+        "Solana RPC端点（核查LP锁定状态与精确储备，需程序知识）",
+        "Python httpx库",
+        "仓库内参考与脚本：references/slippage_curves.md、references/pool_types.md、references/data_sources.md、scripts/analyze_liquidity.py、scripts/pool_comparison.py"
+      ],
+      "notes": "本条目仅基于仓库文件内容做来源核对，未实际执行代码或调用任何API，能力以文件描述为准、执行效果未经验证。数据缺口须明示：DexScreener不含链上池详情，LP锁定状态无法由该API判断，需另行通过Solana RPC核查；Birdeye免费档限速；Jupiter报价为跨池聚合结果，非单池深度。当API密钥或RPC不可用时，相应环节属于数据缺口，不应被解读为流动性无风险。",
+      "methodEn": "Five-step pipeline: (1) fetch all pools for a token mint from DexScreener and filter out zero-liquidity pairs; (2) extract per-pool DEX, USD liquidity, 24h volume, pool age, and pair address; (3) query the Jupiter Quote API at multiple SOL sizes to build an empirical slippage curve, measuring slippage_bps against the smallest tested size; (4) separate CLMM vs CPMM pools and flag concentration risk as high when the CLMM liquidity share exceeds 80%; (5) compute a weighted 0-100 liquidity score (depth 40%, pool diversity 15%, concentration 15%, age 15%, slippage 15%) and detect risk flags — single pool, total TVL under $10,000, pools younger than 2 hours, unlocked LP, volume/TVL mismatch (possible wash trading), cross-pool price deviation above 5%, and concentrated CLMM; finally estimate a maximum position as a TVL fraction adjusted by trade type (scalp/swing/position) and slippage tolerance.",
+      "example": "以公开的BONK铸造地址DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263为例：从DexScreener拉取其全部有效交易池，汇总总流动性并计算最大池占比；运行detect_risk_flags输出风险警告；以compute_liquidity_score计算评分；再以swing交易类型、1%滑点容忍度调用max_position_from_liquidity得到仓位上限，并逐条打印警告。",
+      "nameEn": "Liquidity Analysis — DEX Depth Assessment for Solana Tokens",
+      "summary": "面向Solana代币的DEX流动性深度评估技能：聚合DexScreener、Jupiter与链上数据，识别交易池、测算深度与经验滑点曲线、评估CLMM集中度风险、输出0-100复合流动性评分与风险标记，并据此推导流动性约束下的最大仓位。",
+      "outputsEn": [
+        "Composite 0-100 liquidity score",
+        "Risk flag list (single pool, thin liquidity, new pool, unlocked LP, volume mismatch, cross-pool price deviation, concentrated CLMM)",
+        "Empirical slippage curve (slippage_bps at each tested size)",
+        "CLMM/CPMM liquidity shares and concentration risk assessment",
+        "Maximum position size in USD from the TVL-fraction rule"
+      ],
+      "inputsEn": [
+        "Token mint address",
+        "List of test trade sizes in SOL (e.g., 0.1/0.5/1/5/10)",
+        "DexScreener pool data (USD liquidity, 24h volume, creation time, price)",
+        "outAmount field from Jupiter quote responses",
+        "Maximum acceptable slippage percentage and trade type (scalp/swing/position)"
+      ],
+      "id": "skill-67308ebbdf71e0e7",
+      "author": "agiprolabs",
+      "originalName": "liquidity-analysis",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/liquidity-analysis/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/liquidity-analysis/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "method": "核心方法：(1) 恒定乘积不变式 x*y=k 推导交易输出 Δy = y*Δx/(x+Δx)、含费净输出、有效价格与价格冲击 Δx/(x+Δx)，多跳冲击按各腿复合；(2) 集中流动性以 L=sqrt(x*y) 与 1.0001^tick 定价，计算区间资本效率倍数以及价格在区间内/区间下方/区间上方三种情形的仓位价值；(3) LP份额按 sqrt(x*y)（首次存款）与 min(Δx/x, Δy/y)*总份额（后续存款）铸造，赎回按份额比例获得两种代币；(4) 费用APR=(日费用*365)/TVL，CLMM费用按个人流动性占活跃区间流动性的比例分摊；(5) 决策框架：净收益=费用APR−无常损失并与持有对比，附区间选择矩阵与单池仓位上限（≤20%，按波动率下调）。",
+      "environment": "Python伪代码片段（无需第三方库即可复算文中示例）；文件引用 references/amm_formulas.md、references/pool_mechanics.md 与 scripts/amm_calculator.py、scripts/clmm_calculator.py，但其内容未包含在所提供文件中；语境为Solana协议（Raydium V4/CLMM、Orca Whirlpool、Meteora DLMM）。",
+      "notesEn": "Source-checked but execution-unverified: formulas and example numbers are recorded as written, not run or independently validated. Impermanent-loss computation lives in a separate impermanent-loss skill not supplied with this file, so IL values are an explicit data gap here; the referenced reference files and scripts are also not provided. Solana pool parameters such as fee tiers and tick spacing may change with protocol versions and should be verified against current protocol documentation. Educational mathematics only; not investment advice and no guaranteed returns.",
+      "summaryEn": "AMM mathematics for liquidity provision decisions on Solana DEXes: constant-product and concentrated-liquidity formulas for trade output, price impact, capital efficiency, LP shares, and fee APR, with a fee-APR-minus-impermanent-loss framework for comparing LPing to holding.",
+      "tagsEn": [
+        "AMM",
+        "liquidity provision",
+        "constant product",
+        "concentrated liquidity",
+        "price impact",
+        "impermanent loss",
+        "fee APR",
+        "Solana DeFi",
+        "quantitative"
+      ],
+      "dependenciesEn": [
+        "Python (snippets are Python-style code)",
+        "Referenced but not supplied files: references/amm_formulas.md, references/pool_mechanics.md, scripts/amm_calculator.py, scripts/clmm_calculator.py",
+        "Solana DEX mechanics knowledge (Raydium V4/CLMM, Orca Whirlpool, Meteora DLMM)"
+      ],
+      "outputs": [
+        "交易净输出金额与有效成交价",
+        "单腿与多跳价格冲击百分比",
+        "CLMM区间资本效率倍数与三种价格情形下的仓位价值",
+        "LP份额铸造量、赎回所得与份额价值",
+        "费用APR及按流动性占比对应的费用分成",
+        "做市决策建议：池型/区间选择与单池仓位上限（≤20%）"
+      ],
+      "inputs": [
+        "池子两种代币储备量 x、y 及常数 k",
+        "交易数量与方向（买入/卖出）",
+        "池费率（如0.25%、0.3%）",
+        "CLMM价格区间 [P_lower, P_upper] 与流动性 L",
+        "日交易量与池TVL（费用APR估算）",
+        "LP份额数量与池总份额"
+      ],
+      "tags": [
+        "AMM",
+        "流动性做市",
+        "恒定乘积",
+        "集中流动性",
+        "价格冲击",
+        "无常损失",
+        "费用APR",
+        "Solana DeFi",
+        "量化"
+      ],
+      "name": "AMM流动性提供数学（LP Math）",
+      "category": "quant",
+      "environmentEn": "Python pseudocode snippets (no third-party libraries needed to reproduce the examples); the file references references/amm_formulas.md, references/pool_mechanics.md, and scripts amm_calculator.py / clmm_calculator.py whose contents are not included in the supplied file. Context is Solana protocols (Raydium V4/CLMM, Orca Whirlpool, Meteora DLMM).",
+      "evidenceQuotes": [
+        "Automated Market Makers (AMMs) replace traditional orderbooks with liquidity pools. Instead of matching buyers and sellers, a mathematical formula determines prices based on reserve ratios.",
+        "Never LP more than you can afford to lose to IL"
+      ],
+      "exampleEn": "Worked example from the file: a 100 SOL / 10,000 USDC pool (k=1,000,000, 0.3% fee) buying 5 SOL gives gross output 476.19 USDC, a 1.43 USDC fee, net output 474.76 USDC, effective price 94.95 USDC/SOL, and 5.05% price impact; a ±5% concentrated range yields ~20.5x capital efficiency but goes 100% into one asset out of range; fee APR example: 500k daily volume at 0.3% fee on a 2M TVL ≈ 27.4%.",
+      "dependencies": [
+        "Python（代码示例为Python片段）",
+        "引用但未随附的文件：references/amm_formulas.md、references/pool_mechanics.md、scripts/amm_calculator.py、scripts/clmm_calculator.py",
+        "Solana DEX机制知识（Raydium V4/CLMM、Orca Whirlpool、Meteora DLMM）"
+      ],
+      "notes": "本条目经来源核查但未经执行验证：公式与示例数字按原文记录，未独立复核或运行。无常损失计算位于单独的 impermanent-loss 技能（未随附），故IL数值在本文件中是显式数据缺口；所引用的参考文件与脚本内容同样未提供。文件中的Solana池费率、tick spacing等参数可能随协议版本变化，使用前需核对最新协议文档。定位为教育性数学工具，不构成投资建议，亦无任何收益保证。",
+      "methodEn": "Method: (1) constant-product invariant x*y=k derives trade output dy = y*dx/(x+dx), net output after fee, effective price, and price impact dx/(x+dx), with multi-hop impact compounded across route legs; (2) concentrated liquidity uses L=sqrt(x*y) and 1.0001^tick pricing to compute range capital-efficiency multiples and position value for below-range, in-range, and above-range regimes; (3) LP shares minted as sqrt(x*y) on first deposit and min(dx/x, dy/y)*total thereafter, with pro-rata withdrawals; (4) fee APR = (daily_fees*365)/TVL, with CLMM fees allocated by share of active in-range liquidity; (5) decision framework: net return = fee APR minus impermanent loss versus holding, plus a range-selection matrix and a 20% single-pool allocation cap scaled down by volatility.",
+      "example": "文件内示例：100 SOL / 10,000 USDC池（k=1,000,000，费率0.3%）买入5 SOL：毛输出476.19 USDC，手续费1.43 USDC，净输出474.76 USDC，有效价94.95 USDC/SOL，价格冲击5.05%；集中流动性±5%区间资本效率约20.5倍但出区间即单边持仓；费用APR示例：日交易量50万美元×0.3%费率、TVL 200万美元 → 约27.4%。",
+      "nameEn": "LP Math — AMM Liquidity Provision Mathematics",
+      "summary": "面向Solana DEX做市决策的AMM数学技能：以恒定乘积与集中流动性公式计算交易输出、价格冲击、资本效率、LP份额与费用APR，并用「费用APR减无常损失」的净收益框架评估做市是否优于单纯持有资产。",
+      "outputsEn": [
+        "Net trade output and effective execution price",
+        "Single-hop and multi-hop price impact percentages",
+        "CLMM range capital-efficiency multiple and position value across three price regimes",
+        "LP shares minted, withdrawal proceeds, and share value",
+        "Fee APR and fee share based on liquidity fraction",
+        "LP decision guidance: pool type / range selection and a 20% single-pool allocation cap"
+      ],
+      "inputsEn": [
+        "Pool reserves of both tokens (x, y) and constant k",
+        "Trade size and direction",
+        "Pool fee rate (e.g., 0.25%, 0.3%)",
+        "CLMM price range [P_lower, P_upper] and liquidity L",
+        "Daily volume and pool TVL for fee APR estimation",
+        "LP share count and total pool shares"
+      ],
+      "id": "skill-70d61d449d94e0a2",
+      "author": "agiprolabs",
+      "originalName": "lp-math",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/lp-math/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/lp-math/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 198,
+      "skills": 201,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -14933,7 +15205,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "d118167b031375efb9e052c21151e6152bd39761",
+      "commit": "a94f39b4a6ec0beca1cc042cf5651265e3305873",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -14955,8 +15227,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--d118167b031375efb9e052c21151e6152bd39761.zip",
-      "archiveSha256": "b073d27cf2a3df315f7d804ff9a83516f9345095698619201505afc00e1f8a14",
+      "archive": "Jeromelll--finskillhub-catalog--a94f39b4a6ec0beca1cc042cf5651265e3305873.zip",
+      "archiveSha256": "104591a61f56b5040da35e38c0681961616cdbe0fe91306ccbafd254c5a568cb",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
