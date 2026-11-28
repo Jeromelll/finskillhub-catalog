@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-28",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "a94f39b4a6ec0beca1cc042cf5651265e3305873",
+      "commit": "07da8ce96ddbcdaa0f525cf97cd8793581e04410",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/a94f39b4a6ec0beca1cc042cf5651265e3305873/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/07da8ce96ddbcdaa0f525cf97cd8793581e04410/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/a94f39b4a6ec0beca1cc042cf5651265e3305873/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/07da8ce96ddbcdaa0f525cf97cd8793581e04410/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "a94f39b4a6ec0beca1cc042cf5651265e3305873",
+      "commit": "07da8ce96ddbcdaa0f525cf97cd8793581e04410",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/a94f39b4a6ec0beca1cc042cf5651265e3305873/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/07da8ce96ddbcdaa0f525cf97cd8793581e04410/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/a94f39b4a6ec0beca1cc042cf5651265e3305873/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/07da8ce96ddbcdaa0f525cf97cd8793581e04410/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "a94f39b4a6ec0beca1cc042cf5651265e3305873",
+      "commit": "07da8ce96ddbcdaa0f525cf97cd8793581e04410",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/a94f39b4a6ec0beca1cc042cf5651265e3305873/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/07da8ce96ddbcdaa0f525cf97cd8793581e04410/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/a94f39b4a6ec0beca1cc042cf5651265e3305873/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/07da8ce96ddbcdaa0f525cf97cd8793581e04410/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -14974,11 +14974,325 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "tagsEn": [
+        "market microstructure",
+        "execution quality",
+        "market making",
+        "price impact",
+        "Kyle lambda",
+        "order book imbalance",
+        "spread decomposition",
+        "VWAP",
+        "implementation shortfall",
+        "Hawkes process",
+        "CEX vs DEX",
+        "crypto markets"
+      ],
+      "category": "quant",
+      "nameEn": "Traditional Market Microstructure and Execution Analysis",
+      "tags": [
+        "市场微观结构",
+        "执行质量",
+        "做市",
+        "价格冲击",
+        "Kyle Lambda",
+        "订单簿失衡",
+        "价差分解",
+        "VWAP",
+        "执行缺口",
+        "Hawkes过程",
+        "CEX与DEX对比",
+        "加密市场"
+      ],
+      "environment": "Python环境;依赖numpy、pandas、scipy、matplotlib(经uv pip install安装)。仓库另列出脚本scripts/spread_analysis.py与scripts/market_maker_sim.py(均含--demo合成数据模式)及参考文档references/price_formation.md、references/execution_quality.md、references/cex_vs_dex.md;这些文件未包含在本次提供的源文本中,内容未经验证。",
+      "dependenciesEn": [
+        "Python 3",
+        "numpy",
+        "pandas",
+        "scipy",
+        "matplotlib",
+        "uv package manager",
+        "Repository scripts scripts/spread_analysis.py and scripts/market_maker_sim.py (names listed in source, contents not provided)",
+        "Repository references references/price_formation.md, references/execution_quality.md and references/cex_vs_dex.md (not included in provided source, contents unverified)"
+      ],
+      "inputsEn": [
+        "Tick-level trade data: trade price, volume, trade sign (+1/-1)",
+        "Midprice at trade time and midprice N seconds after",
+        "Order book depth snapshots: best bid/ask and levels 1-5 bid/ask quantities",
+        "Average daily volume and daily volatility (for impact estimation)",
+        "Execution details: decision price, average fill price, order slices and timestamps",
+        "(Optional) CEX fee tier (maker/taker)"
+      ],
+      "methodEn": "Method: (1) Spread decomposition — quoted spread from best bid/ask, effective spread from trade price vs midprice at trade time, realized spread from trade price vs midprice N seconds later; the effective-minus-realized gap measures adverse selection. (2) Price impact — estimate Kyle's lambda by least-squares regression of midprice changes on signed volume; split temporary vs permanent impact (Almgren-Chriss), with impact empirically scaling as the square root of order size over daily volume. (3) Order book imbalance — (bid_qty - ask_qty)/(bid_qty + ask_qty) in [-1,1], levels 1-5 as a short-horizon directional signal. (4) Trade arrival — Poisson baseline and Hawkes self-exciting intensity formula, with branching ratio alpha/beta for reactive flow. (5) Market-maker economics — Avellaneda-Stoikov reservation price and optimal spread skewed by inventory q; maker P&L per round trip from captured spread, maker fees/rebates and adverse selection. (6) Execution quality — VWAP slippage and implementation shortfall decomposed into delay, market impact, timing and opportunity cost. (7) Structure comparison — CEX-LOB vs DEX-AMM differences in price discovery, depth, adverse selection, latency and MEV, with venue selection trade-offs.",
+      "notes": "说明:本条目为源文件核对结果,未经执行验证——文内公式与代码片段未实际运行;数值参数(冲击系数0.05-0.20、Hawkes分支比0.5-0.8、费率层级表)为经验性示意,非收益保证。实现价差需要成交后N秒的中间价,Kyle λ与Hawkes估计需要逐笔带符号成交量序列,缺少此类数据即为明确的数据缺口。源文件仅以名称引用references/*.md与scripts/*.py,其内容未随源提供,属未验证部分;将传统微观结构移植到crypto语境,样本内经验参数未必外推有效。目录中的相关条目market-microstructure(链上DEX方向)与本条为不同条目,不构成重复。",
+      "method": "方法:1) 价差分解——由最优买卖价计算报价价差,由成交价与成交时中间价计算有效价差,由成交价与N秒后中间价计算实现价差,有效与实现价差之差度量逆向选择;2) 价格冲击——将中间价变化对带符号成交量做最小二乘回归估计Kyle λ;按Almgren-Chriss区分永久与临时冲击,冲击经验上随订单量/日均量的平方根缩放;3) 订单簿失衡——(买量-卖量)/(买量+卖量)∈[-1,1],前1-5档失衡作为短线方向信号;4) 成交流——Poisson基线与Hawkes自激发强度公式,分支比α/β衡量反应性交易占比;5) 做市经济——Avellaneda-Stoikov保留价与最优价差按库存q偏移报价;按maker费率、捕获价差与逆向选择计算每回合净P&L;6) 执行质量——VWAP基准滑点与执行缺口分解(延迟/冲击/时机/机会成本);7) 结构对比——CEX-LOB与DEX-AMM在价格发现、深度、逆向选择、延迟与MEV维度的差异及使用场景取舍。",
+      "outputsEn": [
+        "Quoted/effective/realized spreads (bps) and the effective-minus-realized gap (adverse-selection measure)",
+        "Kyle lambda estimate (permanent price impact per unit signed volume)",
+        "Temporary/permanent impact split and square-root impact estimate (fraction)",
+        "Order book imbalance value (in [-1,1])",
+        "VWAP slippage (bps) and implementation shortfall with delay/impact/timing/opportunity-cost decomposition",
+        "Avellaneda-Stoikov reservation price and optimal quote spread",
+        "Market-maker net P&L per round trip (bps)",
+        "Hawkes intensity parameters and branching ratio as a formula framework (source gives formulas, not a complete estimation routine)"
+      ],
+      "exampleEn": "Example (public, non-sensitive inputs): take one day of trade prints for a major crypto pair (trade price, direction, size) plus top-five-level order book snapshots (synthetic or anonymized data). Compute quoted/effective/realized spreads in bps and the effective-minus-realized gap as an adverse-selection measure; regress midprice changes on signed volume to estimate Kyle's lambda; use daily volume and daily volatility in the square-root impact formula to estimate expected impact for an order equal to 5% of daily volume; compute the imbalance value from top-five bid/ask quantities; finally benchmark average fill price against the day's VWAP in bps slippage and attribute delay/impact/timing components.",
+      "outputs": [
+        "报价/有效/实现价差(bps)及有效-实现差(逆向选择度量)",
+        "Kyle λ估计值(每单位带符号成交量的永久价格冲击)",
+        "临时/永久冲击分解与平方根冲击估计(占比)",
+        "订单簿失衡值(∈[-1,1])",
+        "VWAP基准滑点(bps)与执行缺口及其延迟/冲击/时机/机会成本分解",
+        "Avellaneda-Stoikov保留价与最优报价价差",
+        "做市商每回合净P&L(bps)",
+        "Hawkes强度参数与分支比的公式框架(源文件提供公式而非完整估计代码)"
+      ],
+      "summary": "面向加密集中交易市场(CEX订单簿)的传统微观结构方法论:将买卖价差分解为逆向选择、库存与订单处理成本,用Kyle λ与平方根冲击定律估计价格冲击,计算订单簿失衡、Avellaneda-Stoikov做市报价与VWAP/执行缺口指标,并对比CEX-LOB与DEX-AMM的结构差异与路由取舍。",
+      "environmentEn": "Python environment; depends on numpy, pandas, scipy and matplotlib (installed via uv pip). The repository also lists scripts scripts/spread_analysis.py and scripts/market_maker_sim.py (each with a --demo synthetic-data mode) and reference documents references/price_formation.md, references/execution_quality.md and references/cex_vs_dex.md; these files are not included in the provided source text and their contents are unverified.",
+      "notesEn": "Note: this entry is source-checked but execution-unverified — the formulas and code snippets have not been run, and numeric parameters (impact coefficient 0.05-0.20, Hawkes branching ratio 0.5-0.8, the fee-tier table) are empirical illustrations, not profit guarantees. Realized spread requires midprice N seconds after each trade, and Kyle-lambda/Hawkes estimation requires tick-level signed volume series; missing such data is an explicit data gap. The source references references/*.md and scripts/*.py by name only; their contents were not supplied and remain unverified. Applying traditional microstructure to crypto is a methodological transplant whose in-sample empirical parameters may not extrapolate. The related market-microstructure skill (on-chain DEX) is a separate directory entry, not a duplicate.",
+      "evidenceQuotes": [
+        "measures permanent price impact per unit of signed volume.",
+        "Empirically, price impact scales as the square root of order size relative"
+      ],
+      "name": "传统市场微观结构与执行分析",
+      "summaryEn": "Traditional market microstructure methodology applied to crypto CEX order books: decomposing bid-ask spreads into adverse selection, inventory and order-processing components; estimating price impact via Kyle's lambda and the square-root impact law; computing order book imbalance, Avellaneda-Stoikov market-maker quotes and VWAP/implementation-shortfall metrics; and comparing CEX-LOB vs DEX-AMM structures and venue routing.",
+      "inputs": [
+        "逐笔成交数据:成交价、成交量、成交方向(+1/-1)",
+        "成交时点中间价与N秒后中间价",
+        "订单簿深度快照:最优买卖价及前1-5档买卖量",
+        "日均成交量与日波动率(冲击估计)",
+        "执行明细:决策价、平均成交价、成交切片与时间戳",
+        "(可选)CEX费率层级(maker/taker)"
+      ],
+      "dependencies": [
+        "Python 3",
+        "numpy",
+        "pandas",
+        "scipy",
+        "matplotlib",
+        "uv 包管理器",
+        "仓库脚本 scripts/spread_analysis.py、scripts/market_maker_sim.py(源文件仅列出文件名,内容未提供)",
+        "仓库参考文档 references/price_formation.md、references/execution_quality.md、references/cex_vs_dex.md(未随源提供,内容未验证)"
+      ],
+      "example": "示例(公开、非敏感输入):取某主流币对当日逐笔成交(成交价、方向、成交量)与订单簿前五档快照(合成或脱敏数据):先计算报价/有效/实现价差(bps)及有效-实现差以度量逆向选择;再将中间价变化对带符号成交量回归得到Kyle λ;用日成交量与日波动率经平方根冲击公式估计一笔占日量5%订单的预期冲击比例;由前五档买卖量计算失衡值;最后以当日VWAP为基准计算平均成交价滑点(bps),并标注延迟/冲击/时机成本的归属。",
+      "id": "skill-c80a52e08f38eb14",
+      "author": "agiprolabs",
+      "originalName": "market-microstructure-traditional",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/market-microstructure-traditional/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/market-microstructure-traditional/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "tagsEn": [
+        "market microstructure",
+        "DEX orderflow",
+        "trade classification",
+        "buyer seller pressure",
+        "wash trading detection",
+        "whale monitoring",
+        "Solana"
+      ],
+      "category": "quant",
+      "nameEn": "Market Microstructure — Solana DEX Orderflow Analysis",
+      "tags": [
+        "市场微观结构",
+        "DEX订单流",
+        "交易分类",
+        "买卖压力",
+        "洗售交易识别",
+        "鲸鱼监测",
+        "Solana"
+      ],
+      "environment": "Python 3（示例代码仅用标准库 statistics）；需可访问 Birdeye API（/defi/txs/token、/defi/ohlcv、/defi/price/volume，需 API key）、DexScreener API（免鉴权）与 Helius API（解析交易用于钱包归因）；仓库另引用 birdeye-api、helius-api、liquidity-analysis、whale-tracking、token-holder-analysis、position-sizing、regime-detection 等配套技能及 references/ 与 scripts/ 文件，这些内容未随本次来源提供。",
+      "dependenciesEn": [
+        "Python 3 (standard-library statistics)",
+        "Birdeye API (/defi/txs/token, /defi/ohlcv, /defi/price/volume; API key required)",
+        "DexScreener API (no auth)",
+        "Helius API (transaction parsing and wallet attribution)",
+        "Repository companion skills: birdeye-api, helius-api, liquidity-analysis, whale-tracking, token-holder-analysis, position-sizing, regime-detection (content not supplied with this source)",
+        "In-repo references/trade_classification.md, references/flow_signals.md, references/wash_trading.md and scripts/trade_flow_analysis.py, scripts/volume_profile.py (not supplied with this source)"
+      ],
+      "inputsEn": [
+        "Solana token trade/swap records (direction, input/output tokens, amounts, timestamps) from Birdeye /defi/txs/token, DexScreener pair endpoints, or Helius parsed transactions",
+        "Target token mint address or pair address",
+        "Hourly OHLCV and aggregated volume (Birdeye /defi/ohlcv, /defi/price/volume)",
+        "Circulating supply (for token velocity; must be sourced separately, absence is an explicit data gap)",
+        "Pool TVL (for the volume/TVL anomaly check; must be sourced separately, absence is an explicit data gap)"
+      ],
+      "methodEn": "Classify buys/sells by swap direction (SOL/USDC→target token = buy, reverse = sell; token-to-token judged relative to the analyzed token); aggregate hourly buy/sell volume into time profiles and bucket trade sizes in SOL (<0.1, 0.1–1, 1–10, 10–50, 50+) to separate retail from whales; compute buy_sell_ratio, buy_volume_pct, net_flow_usd and trade_count_ratio with a threshold table (buy share >60% bullish, <40% bearish); measure size-distribution skew as mean/median and whale_pct as the share of >$5,000 trades; compute volume acceleration as current/previous volume and buy momentum as the change in buy ratio; compute token velocity as daily volume / circulating supply (>0.20 flags possible wash trading); detect wash trading via unique-trader ratio <0.3, daily volume/TVL >10, low-entropy trade sizes, self-trading and same-source funding clusters; finally weight buy ratio (±40), volume acceleration (±20), whale direction (±25) and unique-trader trend (±15) into a -100 to +100 composite momentum score.",
+      "notes": "本条目为来源核对、未经执行验证：仓库文档与公式已逐字核对，但未实际调用任何 API 或运行任何脚本。所有阈值（买占比 60%、加速 2.0、换手 >0.20、成交量/TVL>10 等）为仓库作者的经验性启发，非保证盈利的方法。数据缺口须如实标注：Birdeye 需要 API key；若 API 访问失败或成交记录缺失，应记为\"数据不可用\"，不得据此判定\"无资金流\"或\"中性信号\"；流通盘与池 TVL 需另行获取，缺省时换手速度与成交量/TVL 检查无法计算。引用的 references/*.md、scripts/*.py 及配套技能未随来源提供，内容未验证。该技能为仓库作者框架，非任何投资机构官方技能，无任何背书。",
+      "method": "依据 swap 的输入/输出代币方向做买卖分类（SOL/USDC→目标代币记为买入，反向记为卖出，Token A→Token B 按所分析代币判定）；按小时聚合买卖成交量形成时间画像，并按 SOL 金额分桶（<0.1、0.1–1、1–10、10–50、50+）区分散户与鲸鱼；计算 buy_sell_ratio、buy_volume_pct、net_flow_usd、trade_count_ratio 并按阈值表解读（如买占比>60% 为偏多、<40% 为偏空）；以均值/中位数之比衡量规模分布偏度、以 >5000 美元成交占比衡量 whale_pct；以当期/前期成交量比计算加速、以买占比差计算买压动量；以日成交量/流通盘计算换手速度（>0.20 提示可能的洗售）；洗售检测采用独立地址比<0.3、日成交量/TVL>10、规模分布低熵、自成交与同源资金簇等信号；最后将买占比（±40）、量能加速（±20）、鲸鱼方向（±25）、独立地址趋势（±15）加权合成为 -100~+100 综合动量分。",
+      "outputsEn": [
+        "Buy/sell-classified trade flow (direction and amounts)",
+        "Hourly volume profiles with anomaly flags (>3x rolling average)",
+        "Buyer/seller pressure metrics: buy_sell_ratio, buy_volume_pct, net_flow_usd, trade_count_ratio",
+        "Trade size distribution stats: mean, median, skew indicator, max trade, whale_pct",
+        "Flow momentum signals: volume acceleration, buy-pressure momentum",
+        "Token velocity with interpretation bands",
+        "Wash-trading red-flag list (unique-trader ratio, volume/TVL, size entropy, self-trading, same-source funding clusters)",
+        "Composite momentum score from -100 to +100 with range interpretation"
+      ],
+      "exampleEn": "Input: the mint address of a public Solana token (any public mainnet token address in the example; no sensitive data). Flow: pull pair trades via the free DexScreener endpoint /latest/dex/tokens/{address} and classify buys/sells by direction; for the last hour compute buy_volume_pct, net_flow_usd and the trade-count ratio — a buy share >60% with volume acceleration >2.0 reads as strengthening buy pressure per the documented thresholds; also output size-bucket shares, token velocity and a wash-trading red-flag list, then produce a composite momentum score (e.g., +45 reads as \"moderate buying — cautious accumulation\" per the range table).",
+      "outputs": [
+        "买卖分类后的成交流（含方向与金额）",
+        "小时级成交量画像与异常放量标记（超过 3 倍滚动均值）",
+        "买卖压力指标：buy_sell_ratio、buy_volume_pct、net_flow_usd、trade_count_ratio",
+        "成交规模分布统计：均值、中位数、偏度指示、最大单笔、whale_pct",
+        "流量动量信号：成交量加速、买压动量",
+        "代币换手速度及解读区间",
+        "洗售红旗清单（独立地址比、成交量/TVL、规模熵、自成交、同源资金簇）",
+        "-100~+100 综合动量分及区间解读"
+      ],
+      "summary": "面向 Solana AMM 市场的订单流分析方法：将每笔 swap 按方向分类为买/卖，构建时间与规模维度的成交量画像，计算买卖压力比率、净流入、成交规模分布与鲸鱼占比，生成成交量加速与买压动量信号，并以 -100~+100 综合动量分汇总；同时给出代币换手速度区间与洗售交易识别阈值。",
+      "environmentEn": "Python 3 (sample code uses only the standard-library statistics module); requires access to Birdeye API (/defi/txs/token, /defi/ohlcv, /defi/price/volume; API key required), DexScreener API (no auth) and Helius API (parsed transactions for wallet attribution); the repository references companion skills (birdeye-api, helius-api, liquidity-analysis, whale-tracking, token-holder-analysis, position-sizing, regime-detection) plus references/ and scripts/ files whose content was not supplied with this source.",
+      "notesEn": "Source-checked and execution-unverified: the repository text and formulas were matched verbatim, but no API was called and no script was run. All thresholds (60% buy share, 2.0 acceleration, velocity >0.20, volume/TVL >10) are repository-author heuristics, not a guaranteed-profit method. Data gaps must be labeled honestly: Birdeye requires an API key; if API access fails or trade records are absent, record it as \"data unavailable\" — never infer \"no flow\" or a neutral signal from failed access; circulating supply and pool TVL must be sourced separately, and without them velocity and the volume/TVL check cannot be computed. The referenced references/*.md, scripts/*.py and companion skills were not supplied with this source and remain unverified. This is a repository-author framework, not an official skill of any investor, with no endorsement.",
+      "evidenceQuotes": [
+        "Wash trading inflates volume to make a token appear more active than it truly is.",
+        "These signals feed into entry/exit timing, position sizing, and token quality scoring."
+      ],
+      "name": "市场微观结构：Solana DEX 订单流分析",
+      "summaryEn": "Orderflow analytics methodology for Solana AMM markets: classify each swap as buy/sell, build time- and size-based volume profiles, compute buyer/seller pressure ratios, net flow, trade size distribution and whale share, generate volume-acceleration and buy-pressure momentum signals, and aggregate into a -100 to +100 composite score; includes token velocity bands and wash-trading detection heuristics.",
+      "inputs": [
+        "Solana 代币成交/swap 记录（方向、输入输出代币、金额、时间戳），来自 Birdeye /defi/txs/token、DexScreener 交易对端点或 Helius 解析交易",
+        "目标代币铸造地址或交易对地址",
+        "小时级 OHLCV 与聚合成交量（Birdeye /defi/ohlcv、/defi/price/volume）",
+        "流通盘数据（用于换手速度，需另行获取，缺省即为数据缺口）",
+        "流动性池 TVL（用于成交量/TVL 异常检查，需另行获取，缺省即为数据缺口）"
+      ],
+      "dependencies": [
+        "Python 3（标准库 statistics）",
+        "Birdeye API（/defi/txs/token、/defi/ohlcv、/defi/price/volume，需 API key）",
+        "DexScreener API（免鉴权）",
+        "Helius API（交易解析与钱包归因）",
+        "仓库配套技能：birdeye-api、helius-api、liquidity-analysis、whale-tracking、token-holder-analysis、position-sizing、regime-detection（本次来源未提供其内容）",
+        "仓库内 references/trade_classification.md、references/flow_signals.md、references/wash_trading.md 与 scripts/trade_flow_analysis.py、scripts/volume_profile.py（本次来源未提供）"
+      ],
+      "example": "输入：某公开 Solana 代币的铸造地址（示例中使用任一公开主网代币地址，不含敏感信息）。流程：先经 DexScreener 免鉴权端点 /latest/dex/tokens/{address} 拉取交易对成交并按方向分类买卖；对最近 1 小时成交计算 buy_volume_pct、net_flow_usd 与成交笔数比，若买占比>60% 且成交量加速>2.0，按文档阈值读作买压增强信号；同时输出规模分桶占比、换手速度与洗售红旗清单，最后给出综合动量分（如 +45 按区间表读作\"温和买入——谨慎累积\"）。",
+      "id": "skill-89a12a02da62c3bf",
+      "author": "agiprolabs",
+      "originalName": "market-microstructure",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/market-microstructure/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/market-microstructure/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "tagsEn": [
+        "MEV",
+        "sandwich attacks",
+        "Solana",
+        "DEX",
+        "trade execution",
+        "Jito",
+        "slippage",
+        "risk management"
+      ],
+      "category": "quant",
+      "nameEn": "MEV Analysis for Solana DEX Trading",
+      "tags": [
+        "MEV",
+        "三明治攻击",
+        "Solana",
+        "DEX",
+        "交易执行",
+        "Jito",
+        "滑点",
+        "风险管理"
+      ],
+      "environment": "Python 3（类型注解、httpx 异步客户端）；需 Solana RPC 节点访问、Jito 区块引擎端点与 Jupiter v6 swap API（Helius API 可选）。源文件引用的 references/ 与 scripts/ 文件未随附；示例中 SOL 价格为硬编码近似值 150，生产环境需接入实时价格源。",
+      "dependenciesEn": [
+        "Python 3 with httpx (async HTTP client)",
+        "Solana RPC node access",
+        "Jito block engine endpoint (https://mainnet.block-engine.jito.wtf)",
+        "Jupiter v6 swap API (dynamic slippage and priority fee parameters)",
+        "Optional: Helius API for transaction parsing and historical analysis",
+        "Not included with this file: scripts/sandwich_detector.py, scripts/mev_risk_estimator.py, references/solana_mev_mechanics.md, references/protection_strategies.md"
+      ],
+      "inputsEn": [
+        "Planned trade size in SOL",
+        "Target pool liquidity in USD",
+        "Slippage tolerance (slippageBps)",
+        "Token daily trading volume in USD",
+        "SOL price (live feed required in production; example uses hardcoded approximation 150)",
+        "For post-trade detection: transaction signature plus same-slot same-token transaction data"
+      ],
+      "methodEn": "Uses a simplified constant-product AMM model (price impact ≈ trade size / pool liquidity) to compute impact in bps, estimates net sandwich profit from slippage headroom (attacker profit minus Jito tip and transaction fees, $0.10 threshold), and outputs LOW/MEDIUM/HIGH risk levels with protection recommendations. Post-trade detection scans same-slot same-token transactions for a front-buy / victim swap / back-sell pattern with identical signers and estimates the execution-price loss. Protection covers tightening slippageBps by liquidity tier, submitting tip-carrying bundles to the Jito block engine, private/protected RPCs, splitting trades above 1% of pool liquidity into slices of ≤0.5%, and Jupiter dynamic slippage with auto priority fees.",
+      "notes": "本条目仅对源文件内容核对（source-checked），未运行脚本或调用任何 API（execution-unverified）。技能引用的 scripts/sandwich_detector.py、scripts/mev_risk_estimator.py 及 references/ 两份文档未包含在所提供文件中，属明确数据缺口；SOL 价格为硬编码近似值，需实时价格源。MEV 模型为简化估算（固定乘积近似、0.5 系数、$0.10 阈值），不构成盈利保证；Jito 验证者占比与小费水平等参数随时间变化，使用前需重新核实。RPC 或 bundle 端点访问失败不得被解读为不存在 MEV 风险。",
+      "method": "采用简化固定乘积 AMM 模型（价格冲击 ≈ 交易规模 / 池子流动性）计算价格冲击（bps），以滑点余量估算三明治净收益（攻击收益 − Jito 小费 − 交易费，$0.10 阈值），输出 LOW/MEDIUM/HIGH 风险分级与防护建议；事后检测按槽位抓取同代币交易，匹配“前置买入—用户交易—后置卖出且签名人相同”模式并估算执行价差；防护手段包括按池子流动性分级收紧 slippageBps、向 Jito 区块引擎提交带小费 bundle、使用私有/受保护 RPC、对超过池子 1% 的交易按每笔 ≤0.5% 拆单、启用 Jupiter 动态滑点与自动优先费。",
+      "outputsEn": [
+        "Risk level (LOW/MEDIUM/HIGH)",
+        "Trade as percentage of pool liquidity",
+        "Estimated price impact and slippage headroom (bps)",
+        "Estimated sandwich cost / net attacker profit (USD)",
+        "Boolean flag for whether the trade is profitable to sandwich",
+        "Protection recommendation list (Jito tip ranges, private RPC, split count and delay, slippage reduction, Jupiter dynamic slippage)",
+        "Trade splitting plan (SOL amount and delay per trade)",
+        "Bundle ID returned by Jito bundle submission"
+      ],
+      "exampleEn": "Public example inputs: trade_size_sol=10, pool_liquidity_usd=2,000,000, slippage_bps=100, token_daily_volume_usd=5,000,000. At SOL=$150 the trade is $1,500, about 0.08% of the pool, price impact ~7bps, slippage headroom ~93bps, estimated net sandwich profit ~$6.82 (above the $0.10 threshold), risk level MEDIUM, recommending Jupiter dynamic slippage / MEV protection.",
+      "outputs": [
+        "风险分级（LOW/MEDIUM/HIGH）",
+        "交易占池子流动性百分比",
+        "估算价格冲击与滑点余量（bps）",
+        "估算三明治成本/攻击净收益（USD）",
+        "是否值得被三明治的布尔判定",
+        "防护建议清单（Jito 小费区间、私有 RPC、拆单数量与间隔、滑点调整、Jupiter 动态滑点）",
+        "拆单执行计划（每笔 SOL 数量与延迟秒数）",
+        "Jito bundle 提交返回的 bundle ID"
+      ],
+      "summary": "面向 Solana DEX 交易的 MEV（最大可提取价值）敞口评估工作流：基于池子流动性、交易规模与滑点设置估算三明治攻击盈利性与风险分级，提供事后三明治检测流程，并给出收紧滑点、Jito bundle、私有 RPC、拆单与 Jupiter 动态滑点等防护策略。",
+      "environmentEn": "Python 3 with type hints and an httpx async client; requires Solana RPC node access, the Jito block engine endpoint, and the Jupiter v6 swap API (Helius API optional). The references/ and scripts/ files cited in the source are not included with this file; the SOL price in the example is a hardcoded approximation (150) and a live price feed is required in production.",
+      "notesEn": "This entry is source-checked only; scripts and APIs were not executed or called (execution-unverified). The referenced scripts/sandwich_detector.py, scripts/mev_risk_estimator.py and the two references/ documents are not included in the supplied file — an explicit data gap. The SOL price is a hardcoded approximation (150) and needs a live feed. The MEV model is a simplified estimate (constant-product approximation, 0.5 coefficient, $0.10 threshold) with no profit guarantee; Jito validator share and tip levels drift over time and should be re-verified before use. Failed access to RPC or bundle endpoints must never be read as an absence of MEV risk.",
+      "evidenceQuotes": [
+        "Maximal Extractable Value (MEV) is the profit that validators and searchers can extract by reordering, inserting, or censoring transactions within a block.",
+        "Sandwich profit is bounded by your slippage tolerance."
+      ],
+      "name": "MEV 敞口分析（Solana DEX）",
+      "summaryEn": "A MEV (Maximal Extractable Value) exposure assessment workflow for Solana DEX trading: estimates sandwich-attack profitability and risk level from pool liquidity, trade size, and slippage settings, outlines a post-trade sandwich detection procedure, and details protection strategies including tight slippage, Jito bundles, private RPCs, trade splitting, and Jupiter dynamic slippage.",
+      "inputs": [
+        "计划交易规模（SOL）",
+        "目标池子流动性（USD）",
+        "滑点容忍度（slippageBps）",
+        "代币日交易量（USD）",
+        "SOL 价格（生产环境需实时价格；示例为硬编码近似值 150）",
+        "事后检测：交易签名及该槽位同代币交易数据"
+      ],
+      "dependencies": [
+        "Python 3 与 httpx（异步 HTTP 客户端）",
+        "Solana RPC 节点访问",
+        "Jito 区块引擎端点（https://mainnet.block-engine.jito.wtf）",
+        "Jupiter v6 swap API（动态滑点、优先费参数）",
+        "可选：Helius API（交易解析与历史分析）",
+        "未随附文件：scripts/sandwich_detector.py、scripts/mev_risk_estimator.py、references/solana_mev_mechanics.md、references/protection_strategies.md"
+      ],
+      "example": "公开示例输入：trade_size_sol=10、pool_liquidity_usd=2,000,000、slippage_bps=100、token_daily_volume_usd=5,000,000。按 SOL=150 计算，交易额 $1,500，约占池子 0.08%，价格冲击约 7bps，滑点余量约 93bps，估算三明治净收益约 $6.82（超过 $0.10 阈值），风险分级 MEDIUM，建议启用 Jupiter 动态滑点/MEV 保护。",
+      "id": "skill-8d585ad31aea87e8",
+      "author": "agiprolabs",
+      "originalName": "mev-analysis",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/mev-analysis/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/mev-analysis/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 201,
+      "skills": 204,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -15205,7 +15519,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "a94f39b4a6ec0beca1cc042cf5651265e3305873",
+      "commit": "07da8ce96ddbcdaa0f525cf97cd8793581e04410",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -15227,8 +15541,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--a94f39b4a6ec0beca1cc042cf5651265e3305873.zip",
-      "archiveSha256": "104591a61f56b5040da35e38c0681961616cdbe0fe91306ccbafd254c5a568cb",
+      "archive": "Jeromelll--finskillhub-catalog--07da8ce96ddbcdaa0f525cf97cd8793581e04410.zip",
+      "archiveSha256": "d6dab9b92bae94c8b211b07bc21b48765630d7f702cc12fcf3ec71e160f8abfa",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
