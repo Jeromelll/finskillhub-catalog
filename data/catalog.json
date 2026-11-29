@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "07da8ce96ddbcdaa0f525cf97cd8793581e04410",
+      "commit": "b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/07da8ce96ddbcdaa0f525cf97cd8793581e04410/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/07da8ce96ddbcdaa0f525cf97cd8793581e04410/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "07da8ce96ddbcdaa0f525cf97cd8793581e04410",
+      "commit": "b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/07da8ce96ddbcdaa0f525cf97cd8793581e04410/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/07da8ce96ddbcdaa0f525cf97cd8793581e04410/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "07da8ce96ddbcdaa0f525cf97cd8793581e04410",
+      "commit": "b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/07da8ce96ddbcdaa0f525cf97cd8793581e04410/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/07da8ce96ddbcdaa0f525cf97cd8793581e04410/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -15288,11 +15288,273 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "nameEn": "OHLCV Processing — Market Data Preparation",
+      "inputs": [
+        "原始OHLCV时间序列（DataFrame，可来自多个数据源）",
+        "预期K线频率（如1min）与目标重采样频率",
+        "缺口填充参数：method（ffill/interpolate）与max_gap",
+        "异常检测参数：滚动窗口、尖峰阈值、最小成交量",
+        "多源合并容差（如30s）与主/次数据源顺序"
+      ],
+      "summaryEn": "Market data preparation pipeline for OHLCV series: column standardization and structural validation, gap detection and forward-fill, anomaly flagging (price spikes, zero volume, impossible candles), resampling to a standard timeframe ladder, cumulative VWAP, returns/log/min-max/z-score normalization, volume-preferred multi-source merging, and a data quality report, framed around crypto's 24/7, multi-aggregator data quirks.",
+      "environment": "Python环境；依赖经 `uv pip install pandas numpy httpx` 安装。仓库另附参考文档 references/data_quality.md、references/resampling_guide.md 及脚本 scripts/process_ohlcv.py、scripts/merge_sources.py（均标注可用 --demo 合成数据运行）；本次提供的源文件未包含这些附件的具体内容。",
+      "methodEn": "Method: standardize to a UTC DatetimeIndex with lowercase open/high/low/close/volume, sorted and deduplicated; detect impossible candles via OHLC constraint checks (high<low, negative prices/volume); rebuild the expected-frequency index to find gaps and fill via forward-fill (limit max_gap bars, flag is_filled, zero volume) or time interpolation; flag spikes where |return| > threshold x rolling std, plus zero-volume bars; resample with open=first/high=max/low=min/close=last/volume=sum and build a 1min-to-1D ladder; compute cumulative VWAP from typical price x volume; merge two sources with merge_asof under a time tolerance, preferring the higher-volume source per bar; produce a quality report (missing values, zero-volume bars, duplicates, completeness %).",
+      "name": "OHLCV行情数据处理流水线",
+      "dependencies": [
+        "Python + uv pip",
+        "pandas",
+        "numpy",
+        "httpx（安装清单所列）",
+        "仓库参考文档 references/data_quality.md 与 references/resampling_guide.md",
+        "仓库脚本 scripts/process_ohlcv.py 与 scripts/merge_sources.py"
+      ],
+      "example": "示例（合成/公开数据）：构造3根1分钟合成K线（如源文件演示中的1.10/1.12/1.11开盘价DataFrame），依次执行 standardize_columns→validate_ohlcv→handle_gaps(ffill, max_gap=5)→flag_anomalies；再用 resample_ohlcv 聚合到1小时并调用 compute_vwap；或直接运行 `python scripts/process_ohlcv.py --demo` 与 `python scripts/merge_sources.py --demo`，在合成数据上查看异常标记与多源合并报告。",
+      "notesEn": "This entry is a source review of the repository file: source-checked but execution-unverified. Explicit data gaps: references/data_quality.md, references/resampling_guide.md, scripts/process_ohlcv.py, and scripts/merge_sources.py are referenced but their contents are not included in the supplied file, so the anomaly taxonomy and resampling details rest on the inline code shown; the inline code calls no market-data API — users must supply their own OHLCV data, and failed access or missing feeds must be treated as a data gap, never as a quiet market or absence of risk. Forward-filled bars are flat candles (is_filled=True); spike thresholds are heuristic and need calibration; nothing here constitutes a guarantee of profit.",
+      "inputsEn": [
+        "Raw OHLCV time series (DataFrame; multiple sources mergeable)",
+        "Expected bar frequency (e.g., 1min) and target resampling frequency",
+        "Gap-fill parameters: method (ffill/interpolate) and max_gap",
+        "Anomaly detection parameters: rolling window, spike threshold, minimum volume",
+        "Multi-source merge tolerance (e.g., 30s) and primary/secondary source ordering"
+      ],
+      "tags": [
+        "OHLCV",
+        "行情数据清洗",
+        "重采样",
+        "异常检测",
+        "VWAP",
+        "多源合并",
+        "加密货币",
+        "量化数据管道"
+      ],
+      "environmentEn": "Python environment; dependencies installed via `uv pip install pandas numpy httpx`. The repository also ships references/data_quality.md, references/resampling_guide.md, and scripts process_ohlcv.py / merge_sources.py (both noted as runnable with --demo synthetic data); the contents of these attachments are not included in the supplied source file.",
+      "evidenceQuotes": [
+        "Clean, consistent OHLCV data is the foundation of every trading analysis. Garbage in, garbage out — a single anomalous candle can trigger false signals, corrupt indicator calculations, and produce misleading backtest results.",
+        "Crypto OHLCV data is messier than traditional markets. 24/7 trading means no official close, DEX aggregators disagree on prices, low-liquidity tokens produce impossible candles, and API outages create gaps."
+      ],
+      "tagsEn": [
+        "OHLCV",
+        "market data cleaning",
+        "resampling",
+        "anomaly detection",
+        "VWAP",
+        "multi-source merging",
+        "crypto",
+        "quant data pipeline"
+      ],
+      "exampleEn": "Example (synthetic/public data): build a small 1-minute synthetic OHLCV DataFrame (e.g., the demo prices 1.10/1.12/1.11), run standardize_columns -> validate_ohlcv -> handle_gaps(ffill, max_gap=5) -> flag_anomalies; then resample to 1h via resample_ohlcv and call compute_vwap; alternatively run `python scripts/process_ohlcv.py --demo` and `python scripts/merge_sources.py --demo` to view anomaly flags and multi-source merge reports on synthetic data.",
+      "outputsEn": [
+        "Cleaned, validated UTC OHLCV DataFrame with is_filled and anomaly_* flag columns",
+        "Lists of impossible candles and missing timestamps",
+        "Dict of resampled frames across the 1min-to-1D timeframe ladder",
+        "Cumulative VWAP series and normalized return columns",
+        "Data quality report dict (missing values, zero-volume bars, duplicate timestamps, completeness)",
+        "Merged multi-source DataFrame with a source column"
+      ],
+      "notes": "本条目为对仓库文件的源码审阅，属于source-checked、execution-unverified（已核查来源、未实际执行验证）。数据缺口须明确：源文件仅引用而未提供 references/data_quality.md、references/resampling_guide.md、scripts/process_ohlcv.py、scripts/merge_sources.py 的内容，异常分类与重采样细节以文中内联代码为准；内联代码亦未调用任何行情API，需用户自行提供OHLCV数据——取数失败或数据缺失应视为数据缺口，不得当作市场无事件或无风险处理。前向填充产生的是平盘K线（is_filled=True）；尖峰阈值为启发式参数，需自行校准；本技能不构成任何盈利保证。",
+      "category": "data",
+      "summary": "面向加密货币等多源行情的OHLCV数据准备流水线：列标准化与结构校验、缺失时间戳检测与前向填充、价格尖峰/零成交量/不可能K线等异常打标、按标准时间阶梯重采样、累计VWAP计算、收益率/对数收益/极值/Z-score归一化，以及按成交量择优的多源合并与数据质量报告。",
+      "dependenciesEn": [
+        "Python with uv pip",
+        "pandas",
+        "numpy",
+        "httpx (listed in install command)",
+        "Repo references references/data_quality.md and references/resampling_guide.md",
+        "Repo scripts scripts/process_ohlcv.py and scripts/merge_sources.py"
+      ],
+      "outputs": [
+        "清洗校验后的UTC OHLCV DataFrame（含is_filled与anomaly_*标志列）",
+        "不可能K线与缺失时间戳清单",
+        "标准时间阶梯（1min至1D）的重采样结果字典",
+        "累计VWAP序列与归一化收益列",
+        "数据质量报告字典（缺失值、零成交量根数、重复时间戳、完整度等）",
+        "带source列的多源合并DataFrame"
+      ],
+      "method": "方法：将原始K线统一为UTC DatetimeIndex、小写open/high/low/close/volume列并排序去重；用OHLC约束检验（high<low、负价格、负成交量等）定位不可能K线；按预期频率重建索引检测缺口，采用前向填充（限制max_gap根、标记is_filled、成交量补0）或时间插值；以收益绝对值>阈值×滚动标准差标记尖峰，零成交量单独打标；按open=first/high=max/low=min/close=last/volume=sum重采样并生成1min至1D的阶梯；用累计典型价×成交量计算VWAP；merge_asof按容差对齐两源并逐根选取成交量更高一方；最后输出质量摘要（缺失值、零量根数、重复时间戳、完整度百分比等）。",
+      "id": "skill-f35c486888b674c8",
+      "author": "agiprolabs",
+      "originalName": "ohlcv-processing",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/ohlcv-processing/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/ohlcv-processing/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "nameEn": "options-pricing",
+      "inputs": [
+        "标的现价 S（手工输入，无实时行情源）",
+        "行权价 K",
+        "到期时间 T（以年计）",
+        "年化无风险利率 r",
+        "年化波动率 σ，或用于反解 IV 的期权市价",
+        "期权类型（欧式看涨/看跌）"
+      ],
+      "summaryEn": "Self-described STUB crypto options pricing skill: currently only a Black-Scholes European option pricer, Greeks (delta/gamma/theta/vega/rho) computation, and one basic implied volatility solver (scripts/black_scholes.py) are implemented. Binomial trees, Monte Carlo, Black-76, IV surface and term structure analysis, structured product analysis, and Deribit live options chain integration are listed in the file as planned features and are not implemented. Suitable for informational pricing, hedge ratio calculation, and implied-vs-realized volatility comparison on BTC/ETH style options; not investment advice.",
+      "environment": "Python 3 命令行（示例命令：python scripts/black_scholes.py --demo）。文件正文称该脚本仅用标准库 math、零依赖运行，但文内代码片段 import 了 scipy.stats.norm，两处说法矛盾，实际依赖须以仓库脚本为准；完整实现的前置依赖为 numpy/scipy，matplotlib 为可选可视化依赖。",
+      "methodEn": "Closed-form Black-Scholes: d1=[ln(S/K)+(r+sigma^2/2)T]/(sigma*sqrt(T)), d2=d1-sigma*sqrt(T); call price C=S*N(d1)-K*e^(-rT)*N(d2), put price via put-call parity P=K*e^(-rT)*N(-d2)-S*N(-d1). Sensitivity Greeks to price, time, volatility, and rates are computed within the same framework, and a basic solver back-solves implied volatility from a given option price for implied-vs-realized volatility comparison. Binomial trees, Monte Carlo, and IV surface construction appear in the file only as planned methods without implementation.",
+      "name": "期权定价",
+      "dependencies": [
+        "Python 3",
+        "标准库 math（文件声称脚本零第三方依赖）",
+        "scipy.stats.norm（文件所示代码片段实际引用，与零依赖说法矛盾）",
+        "numpy、scipy（完整实现列明的前置依赖）",
+        "matplotlib（可选，可视化）"
+      ],
+      "example": "构造性演示（公开参数）：S=60000、K=65000、T=0.25 年、r=5%、σ=65%，调用 --demo 计算一个 BTC 风格欧式看涨期权的理论价格与 Delta/Vega 等 Greeks；再假设市价 2300，用 IV 求解器反解该价格对应的隐含波动率，并与已实现波动率对比，仅作分析演示。",
+      "notesEn": "Source-checked, execution-unverified: this entry is based on the repository file text; the script was not actually run. The skill explicitly self-describes as a STUB awaiting community contribution; apart from Black-Scholes pricing, Greeks, and a basic IV solver, all other capabilities (American-style binomial trees, Monte Carlo, IV surface construction, structured products, Deribit API live options chain integration, portfolio-level Greeks aggregation) are unimplemented and must not be treated as available. There is no live market or options chain data source: all inputs must be supplied by the user — an explicit data gap, not evidence of a quiet market or absence of risk. The file's zero-dependency claim contradicts its scipy-importing code snippet. The file states it is informational and analytical only, not financial advice, and options trading involves substantial risk of loss; it is a repository-author framework, not an investor-endorsed official skill.",
+      "inputsEn": [
+        "Underlying spot price S (manual input, no live market feed)",
+        "Strike price K",
+        "Time to expiration T (in years)",
+        "Annualized risk-free rate r",
+        "Annualized volatility sigma, or an option market price for IV back-solve",
+        "Option type (European call/put)"
+      ],
+      "tags": [
+        "期权定价",
+        "Black-Scholes",
+        "Greeks",
+        "隐含波动率",
+        "加密期权",
+        "量化",
+        "风险对冲"
+      ],
+      "environmentEn": "Python 3 command line (demo command: python scripts/black_scholes.py --demo). The file text claims the script uses only the standard library math module and runs without dependencies, yet the code snippet shown imports scipy.stats.norm — the two claims conflict, so actual dependencies must be confirmed against the repository script; numpy/scipy are listed as prerequisites for the full implementation, and matplotlib is an optional visualization dependency.",
+      "evidenceQuotes": [
+        "This skill provides a basic Black-Scholes implementation and an overview of planned capabilities. Full implementation is awaiting community contribution.",
+        "This stub includes a working Black-Scholes calculator with Greeks computation and a basic implied volatility solver."
+      ],
+      "tagsEn": [
+        "options-pricing",
+        "Black-Scholes",
+        "Greeks",
+        "implied-volatility",
+        "crypto-options",
+        "quant",
+        "hedging"
+      ],
+      "exampleEn": "Illustrative run with public inputs: S=60000, K=65000, T=0.25 years, r=5%, sigma=65%; run the --demo mode to price a BTC-style European call and report delta/vega and other Greeks; then supply a hypothetical market price of 2300 to back-solve the implied volatility and compare it with realized volatility, for analytical demonstration only.",
+      "outputsEn": [
+        "Theoretical European call/put price",
+        "Greeks: delta, gamma, theta, vega, rho",
+        "Implied volatility estimate back-solved from a given price"
+      ],
+      "notes": "来源已核对、执行未验证：本条目基于仓库文件文本，未实际运行脚本。技能明确自述为 STUB、等待社区贡献，除 Black-Scholes 定价、Greeks 与基础 IV 求解外，其余能力（美式期权二叉树、蒙特卡洛、IV 曲面构建、结构化产品、Deribit API 实时数据接入、组合级 Greeks 聚合）均未实现，不得视为可用功能。无实时行情或期权链数据源：所有输入须由用户提供，这是明确的数据缺口，不等于市场无事件或无风险。文档关于脚本零依赖的说法与代码片段使用 scipy 相互矛盾。文件自述仅为信息与分析用途，不构成财务建议，期权交易有重大亏损风险；属仓库作者框架，非任何投资者官方技能或背书。",
+      "category": "quant",
+      "summary": "自述为 STUB 的加密期权定价技能：当前已实现的只有 Black-Scholes 欧式期权定价、Greeks（Delta/Gamma/Theta/Vega/Rho）计算和一个基础隐含波动率求解器（scripts/black_scholes.py）。二叉树、蒙特卡洛、Black-76、IV 曲面与期限结构、结构化产品分析、Deribit 实时期权链数据接入等均为文件中列明的计划功能，尚未实现。可用于 BTC/ETH 等加密期权的信息性定价、对冲比率计算与隐含-已实现波动率比较，不构成投资建议。",
+      "dependenciesEn": [
+        "Python 3",
+        "Standard library math (file claims the script runs without third-party dependencies)",
+        "scipy.stats.norm (actually imported in the file's code snippet, contradicting the zero-dependency claim)",
+        "numpy and scipy (listed prerequisites for the full implementation)",
+        "matplotlib (optional, for visualization)"
+      ],
+      "outputs": [
+        "欧式看涨/看跌期权理论价格",
+        "Greeks：Delta、Gamma、Theta、Vega、Rho",
+        "由给定价格反解的隐含波动率估计"
+      ],
+      "method": "Black-Scholes 闭式解：d1=[ln(S/K)+(r+σ²/2)T]/(σ√T)，d2=d1−σ√T；看涨 C=S·N(d1)−K·e^(−rT)·N(d2)，看跌由 put-call parity 给出 P=K·e^(−rT)·N(−d2)−S·N(−d1)。在同一框架下计算对价格、时间、波动率与利率的敏感度 Greeks，并用基础求解器从给定期权价格反解隐含波动率，用于隐含波动率与已实现波动率的比较。文件中的二叉树、蒙特卡洛、IV 曲面构建等方法仅列为计划，未提供实现。",
+      "id": "skill-60a879c902c5d74a",
+      "author": "agiprolabs",
+      "originalName": "options-pricing",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/options-pricing/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/options-pricing/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "nameEn": "pandas-ta Technical Indicator Computation for Crypto Markets",
+      "inputs": [
+        "带 open/high/low/close/volume 小写列名的 OHLCV DataFrame",
+        "DatetimeIndex 时间索引（VWAP 等时间感知指标必需）",
+        "指标参数（RSI/MACD/BBands 周期与标准差倍数等）"
+      ],
+      "summaryEn": "Compute 130+ technical indicators (trend, momentum, volatility, volume categories) on OHLCV DataFrames via the pandas-ta library, and run multi-indicator bundles through ta.Strategy to produce indicator series and signal summaries for crypto markets.",
+      "environment": "Python 环境，按文档需安装 pandas-ta、pandas、httpx（示例使用 uv pip install）；配套 references/indicator_guide.md、strategy_patterns.md、common_pitfalls.md 及 scripts/compute_indicators.py、scripts/multi_indicator_scan.py。",
+      "methodEn": "Prepare market data as a DataFrame with lowercase OHLCV columns (open/high/low/close/volume) and a DatetimeIndex; clean gaps (dropna, ffill limited to 1-2 bars, drop zero-volume rows); compute indicators individually via df.ta (RSI, ATR, MACD, BBands, SuperTrend, ADX, OBV, VWAP, etc.) or in batches via ta.Strategy; combine them into boolean signals under trend-following, mean-reversion, momentum-confirmation and Bollinger-band-squeeze rules; tune parameters for 24/7 crypto markets, high volatility and low-liquidity tokens (e.g., BB std 2.5-3x, SuperTrend multiplier 3-4), avoiding volume indicators that are unreliable on thin order books.",
+      "name": "pandas-ta 技术分析指标计算（加密市场）",
+      "dependencies": [
+        "pandas-ta",
+        "pandas",
+        "httpx（安装清单中的获取依赖）"
+      ],
+      "example": "示例（公开数据）：给定某加密资产的 OHLCV DataFrame，运行 df.ta.rsi(length=14)、df.ta.atr(length=14) 及包含 RSI/MACD/BBands 的 ta.Strategy；再套用文件中动量确认规则（MACD 柱 >0 且 RSI>50 且 OBV 上升）输出布尔信号序列；波动率突破示例用 BB 宽度低于 120 期 10% 分位叠加成交量 >2 倍 20 期均值判定 squeeze。仅使用公开行情输入。",
+      "notesEn": "Note: this entry is source-checked but execution-unverified. Indicator interpretations (e.g., RSI overbought/oversold thresholds) are repository-author frameworks, not investment advice and not any profit guarantee. The file explicitly warns that volume indicators are unreliable with thin order books and that wash trading inflates volume, recommending cross-checks with on-chain data. The skill bundles no market data source; fetching depends on separate integrations (e.g., birdeye-api), so missing data remains an explicit gap and must not be read as an absence of risk.",
+      "inputsEn": [
+        "OHLCV DataFrame with lowercase open/high/low/close/volume columns",
+        "DatetimeIndex (required for time-aware indicators such as VWAP)",
+        "Indicator parameters (RSI/MACD/BBands lengths, std multipliers, etc.)"
+      ],
+      "tags": [
+        "技术分析",
+        "加密市场",
+        "量化指标",
+        "OHLCV",
+        "信号生成",
+        "Python"
+      ],
+      "environmentEn": "Python environment; the documented install line is pandas-ta, pandas and httpx via uv pip install. Bundled references (indicator_guide.md, strategy_patterns.md, common_pitfalls.md) and scripts (compute_indicators.py, multi_indicator_scan.py) accompany the skill.",
+      "evidenceQuotes": [
+        "pandas-ta is a Python library that extends pandas DataFrames with 130+ technical analysis indicators accessible via `df.ta`.",
+        "Volume indicators (OBV, CMF, MFI) are unreliable with thin order books"
+      ],
+      "tagsEn": [
+        "technical-analysis",
+        "crypto-markets",
+        "quantitative-indicators",
+        "OHLCV",
+        "signal-generation",
+        "Python"
+      ],
+      "exampleEn": "Example with public data: given an OHLCV DataFrame for a crypto asset, run df.ta.rsi(length=14), df.ta.atr(length=14) and a ta.Strategy bundle containing RSI/MACD/BBands; then apply the file's momentum-confirmation rule (MACD histogram >0, RSI >50, OBV rising) to emit a boolean signal series; the volatility-breakout example flags a squeeze when BB width falls under its 120-bar 10% quantile alongside volume above 2x its 20-bar mean. Public market data only; no sensitive inputs.",
+      "outputsEn": [
+        "Per-indicator series (RSI, ATR, MACD, BBands bands, SuperTrend direction column, etc.)",
+        "Indicator column sets generated in batch via ta.Strategy",
+        "Composite boolean signals (trend-following, mean-reversion, momentum-confirmation, volatility-breakout)",
+        "Multi-strategy signal alignment scoring via scripts/multi_indicator_scan.py"
+      ],
+      "notes": "说明：本条目为来源核查、未经验证的执行（source-checked, execution-unverified）。指标解读（如 RSI 超买超卖阈值）为仓库作者框架，非投资建议，亦不构成任何收益保证。文件明确提示薄订单簿下成交量指标不可靠、刷量会虚增成交量并建议与链上数据交叉验证；技能本身不含行情数据源，数据获取依赖其他集成（如 birdeye-api），数据缺失仍为明确缺口，不能将获取失败视为无风险。",
+      "category": "quant",
+      "summary": "基于 pandas-ta 库在 OHLCV DataFrame 上计算 130+ 技术指标（趋势、动量、波动率、成交量等类别），并通过 ta.Strategy 批量运行多指标组合，生成加密市场的指标序列与信号汇总。",
+      "dependenciesEn": [
+        "pandas-ta",
+        "pandas",
+        "httpx (listed in the documented install line)"
+      ],
+      "outputs": [
+        "单指标序列（RSI、ATR、MACD、BBands 上下轨、SuperTrend 方向列等）",
+        "ta.Strategy 批量生成的指标列集合",
+        "组合布尔信号（趋势跟随、均值回归、动量确认、波动率突破）",
+        "多策略信号一致性评分（scripts/multi_indicator_scan.py）"
+      ],
+      "method": "将行情数据整理为小写列名（open/high/low/close/volume）且索引为 DatetimeIndex 的 DataFrame；清洗缺失值（dropna、最多 1-2 根K线的 ffill、剔除零成交量）；用 df.ta 单指标调用（RSI、ATR、MACD、BBands、SuperTrend、ADX、OBV、VWAP 等）或 ta.Strategy 批量计算；按趋势跟随、均值回归、动量确认、布林带挤压等组合规则合成布尔信号；针对加密 7×24 市场、高波动与低流动性代币调整参数（如 BB 标准差 2.5-3 倍、SuperTrend 乘数 3-4），并规避薄订单簿下不可靠的成交量指标。",
+      "id": "skill-0cb532b937cbcd0b",
+      "author": "agiprolabs",
+      "originalName": "pandas-ta",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/pandas-ta/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/pandas-ta/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 204,
+      "skills": 207,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -15519,7 +15781,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "07da8ce96ddbcdaa0f525cf97cd8793581e04410",
+      "commit": "b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -15541,8 +15803,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--07da8ce96ddbcdaa0f525cf97cd8793581e04410.zip",
-      "archiveSha256": "d6dab9b92bae94c8b211b07bc21b48765630d7f702cc12fcf3ec71e160f8abfa",
+      "archive": "Jeromelll--finskillhub-catalog--b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5.zip",
+      "archiveSha256": "d85ec7ecc0e8e241a29c9e4e5fb37cd3b87af256f4d794be04889f7bd9ef4ee7",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
