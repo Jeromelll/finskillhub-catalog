@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5",
+      "commit": "97f115c37086f5054ddad3fa5ed9123ebd82cd9d",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/97f115c37086f5054ddad3fa5ed9123ebd82cd9d/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/97f115c37086f5054ddad3fa5ed9123ebd82cd9d/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5",
+      "commit": "97f115c37086f5054ddad3fa5ed9123ebd82cd9d",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/97f115c37086f5054ddad3fa5ed9123ebd82cd9d/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/97f115c37086f5054ddad3fa5ed9123ebd82cd9d/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5",
+      "commit": "97f115c37086f5054ddad3fa5ed9123ebd82cd9d",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/97f115c37086f5054ddad3fa5ed9123ebd82cd9d/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/97f115c37086f5054ddad3fa5ed9123ebd82cd9d/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -15550,11 +15550,290 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "category": "data",
+      "outputsEn": [
+        "Event and market metadata: question, outcomes, outcomePrices, condition_id, clobTokenIds",
+        "Order book (bids/asks) and best quotes per outcome token",
+        "Historical trades (Data API) and live book / price_change / last_trade_price event streams",
+        "Settlement-and-operations constraints: manual redeemPositions redemption, UMA dispute escalation, geo/KYC limits"
+      ],
+      "inputs": [
+        "类别 tag_id 与事件查询参数(order/ascending/closed、limit/offset 分页)",
+        "YES/NO 结果代币的 clob_token_ids 与单个 token_id",
+        "用户级私有事件流所需 API 凭据/JWT",
+        "交易路径:POLYMARKET_PRIVATE_KEY 与 POLYMARKET_FUNDER 环境变量、signature_type 选择(2=Safe 代理,0=直控 EOA)"
+      ],
+      "methodEn": "Workflow: 1) read the live docs first and prefer the official py-clob-client SDK over hand-rolled HTTP; 2) pull event/market metadata via the auth-free Gamma API, paginating (100 per page) with tag_id, endDate and closed params — the default sort is oldest-first and must be explicitly overridden; 3) keep the four identifiers distinct — condition_id, clob_token_ids (YES/NO pair), token_id (single outcome token), event_id — to avoid silently querying the wrong data; 4) for order books and trading, derive API credentials from a wallet signature via EIP-712 (signature_type=2 for Safe proxy accounts, 0 for a directly controlled EOA), then call get_order_book/get_price; 5) subscribe via WebSocket /ws/market to book snapshots, price_change deltas and last_trade_price, with user-level fills on /ws/user + JWT; 6) respect settlement-side constraints: winning tokens must be redeemed manually via CTF redeemPositions, disputes escalate to the UMA optimistic oracle, and US persons are geo/KYC-blocked.",
+      "summaryEn": "An exchange-mechanics and API guide for Polymarket, a prediction market on Polygon mainnet: the Conditional Token Framework, YES/NO ERC-1155 outcome tokens, the Gamma/CLOB/Data REST APIs plus WebSocket market feeds, EIP-712 auth, the four-identifier model, settlement/redemption, UMA dispute resolution, and the US geo/KYC constraint — usable for bringing market-implied probabilities and order-book depth into investment research.",
+      "outputs": [
+        "事件与市场元数据:question、outcomes、outcomePrices、condition_id、clobTokenIds",
+        "单个结果代币的订单簿(bids/asks)与最优报价",
+        "历史成交(Data API)与实时 book / price_change / last_trade_price 事件流",
+        "结算与运营约束认知:手动 redeemPositions 赎回、UMA 争议升级、地理/KYC 限制"
+      ],
+      "nameEn": "Polymarket Prediction-Market API Data Access & Trading Mechanics",
+      "example": "以公开数据为例:向 gamma-api.polymarket.com/events 发起 GET,传类别 tag_id(如天气)、order=endDate、ascending=false、closed=false,并用 limit=100&offset 分页遍历,打印每个市场的 question 与 outcomePrices,同时从 clobTokenIds 拆出 YES/NO 两个 token_id 备用于后续订单簿查询;全程不涉及私钥与下单。",
+      "notes": "本条目为来源核对与结构化整理,未经实际执行验证;接口可用性以官方 live docs 为准,原文明确提示端点与鉴权流程曾不预告变更。文中引用的 references/clob-and-gamma-apis.md、references/settlement-and-ops.md 及交叉引用技能 kalshi-api、kalshi-weather-markets、prediction-market-strategy 未随本条目提供,相关细节属未核对的数据缺口。US 地理/KYC 限制是原文化记录的访问约束(含 SOCKS5 代理背景说明),涉及合规风险,本目录仅将其记录为限制、不提供规避指引;原文据此叠加链上资金锁定与 USDC/USD 摩擦,判断多数跨市场套利在零售规模不可执行。交易涉及私钥与链上资金,存在结算分歧(UMA)与手动赎回等运营风险;内容不构成投资建议,亦不保证任何收益。",
+      "environmentEn": "Python 3 with httpx; the Gamma API is readable without auth. The trading path requires py-clob-client installed via uv, Polygon mainnet (chain_id=137), and wallet credentials kept only in env vars POLYMARKET_PRIVATE_KEY / POLYMARKET_FUNDER (never hardcoded). Network access to gamma-api.polymarket.com, clob.polymarket.com, data-api.polymarket.com and wss://ws-subscriptions-clob.polymarket.com; collateral is USDC.e.",
+      "method": "流程:1) 先读官方 live docs,优先使用官方 py-clob-client SDK 而非手写 HTTP;2) 用无需鉴权的 Gamma API 按 tag_id、endDate、closed 参数分页(每页 100)拉取事件与市场元数据,注意默认排序为最旧优先,必须显式覆盖;3) 严格区分 condition_id、clob_token_ids(YES/NO 对)、token_id(单个结果代币)、event_id 四类标识符,避免静默错查;4) 需要订单簿与下单时,用钱包签名经 EIP-712 派生 API 凭据(signature_type=2 为 Safe 代理账户、0 为直控 EOA),再调用 get_order_book/get_price;5) 经 WebSocket 的 /ws/market 订阅 book 快照、price_change 增量与 last_trade_price,用户级订单事件走 /ws/user + JWT;6) 记住结算侧约束:胜出代币需手动调用 CTF redeemPositions 赎回,争议升级到 UMA 乐观预言机,美国主体受地理/KYC 限制。",
+      "exampleEn": "Public-data example: GET gamma-api.polymarket.com/events with a category tag_id (e.g. weather), order=endDate, ascending=false, closed=false, paging via limit=100&offset; print each market's question and outcomePrices, splitting clobTokenIds into its YES/NO token_ids for later order-book queries. No private keys or order placement involved.",
+      "dependenciesEn": [
+        "Python 3 and httpx",
+        "Official py-clob-client SDK (installed via uv; trading path only)",
+        "Network access to the gamma-api / clob / data-api / wss hosts",
+        "Polygon mainnet chain_id=137 with USDC.e collateral",
+        "Wallet key/funder env vars (trading only; no keys are provided with the entry)"
+      ],
+      "name": "Polymarket 预测市场 API 数据接入与交易机制",
+      "notesEn": "This entry is source-checked and structurally curated but execution-unverified; endpoint availability must be confirmed against the live docs, and the source itself warns that endpoints and auth flows have changed without notice. The referenced files references/clob-and-gamma-apis.md and references/settlement-and-ops.md and the cross-referenced skills (kalshi-api, kalshi-weather-markets, prediction-market-strategy) were not supplied with this entry, so those details remain an unverified data gap. The US geo/KYC block is documented as an access constraint (including SOCKS5 proxy context); it carries compliance risk, and this directory records it as a limitation only, with no circumvention guidance — combined with on-chain capital lockup and USDC/USD friction, the source judges most cross-venue arbitrage non-executable at retail scale. Trading involves private keys and on-chain funds, with settlement-divergence (UMA) and manual-redemption operational risks; nothing here is investment advice or a guarantee of returns.",
+      "environment": "Python 3 与 httpx;Gamma API 无需鉴权即可读取。交易路径需 uv 安装 py-clob-client、Polygon 主网(chain_id=137)与钱包凭据:私钥与 funder 地址仅存于环境变量 POLYMARKET_PRIVATE_KEY / POLYMARKET_FUNDER,严禁硬编码;网络需可访问 gamma-api.polymarket.com、clob.polymarket.com、data-api.polymarket.com 与 wss://ws-subscriptions-clob.polymarket.com;抵押品为 USDC.e。",
+      "evidenceQuotes": [
+        "Polymarket is a **prediction market on Polygon mainnet**. Every market is a pair of YES/NO **ERC-1155** tokens issued by the Conditional Token Framework (CTF), collateralized 1:1 in USDC.",
+        "Polymarket endpoints and auth flows have changed without notice. Prefer the official `py-clob-client` SDK over hand-rolled HTTP; it handles EIP-712 derivation, API credential management, and order signing.",
+        "US persons are **blocked** from Polymarket. API calls from a US IP typically require a **SOCKS5 proxy** from an allowed jurisdiction (use a `USE_PROXY` env flag pattern; never hardcode the proxy address)."
+      ],
+      "tags": [
+        "预测市场",
+        "Polymarket",
+        "市场数据API",
+        "订单簿",
+        "事件概率",
+        "EIP-712鉴权",
+        "链上结算",
+        "地理/KYC合规限制"
+      ],
+      "tagsEn": [
+        "prediction markets",
+        "Polymarket",
+        "market data APIs",
+        "order book",
+        "event probabilities",
+        "EIP-712 auth",
+        "on-chain settlement",
+        "geo/KYC compliance constraint"
+      ],
+      "dependencies": [
+        "Python 3 与 httpx",
+        "官方 py-clob-client SDK(uv pip 安装;仅交易路径需要)",
+        "网络访问 gamma-api / clob / data-api / wss 各主机",
+        "Polygon 主网 chain_id=137 与 USDC.e 抵押品",
+        "钱包私钥/funder 环境变量(仅交易;条目本身不提供任何密钥)"
+      ],
+      "inputsEn": [
+        "Category tag_id and event query params (order/ascending/closed, limit/offset pagination)",
+        "clob_token_ids (YES/NO pair) and individual token_id values",
+        "API credentials / JWT for user-level private feeds",
+        "Trading path: POLYMARKET_PRIVATE_KEY and POLYMARKET_FUNDER env vars and the signature_type choice (2=Safe proxy, 0=direct EOA)"
+      ],
+      "summary": "面向研究与交易的 Polymarket 交易所机制与 API 指南:解释 Polygon 主网上的条件代币框架(CTF)、YES/NO ERC-1155 结果代币、Gamma/CLOB/Data 三套 REST API 与 WebSocket 行情流、EIP-712 鉴权与四类市场标识符的区分,以及结算赎回、UMA 争议机制与美国地理/KYC 限制;可用于把预测市场的隐含概率与订单簿深度纳入投资研究流程。",
+      "id": "skill-324376e29b6ef7b5",
+      "author": "agiprolabs",
+      "originalName": "polymarket-api",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/polymarket-api/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/polymarket-api/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "category": "portfolio",
+      "outputsEn": [
+        "Total return, CAGR and cumulative returns series",
+        "Annualized volatility, historical VaR/CVaR, max drawdown, drawdown series, time underwater",
+        "Risk-adjusted ratios including Sharpe, Sortino, Calmar, Omega and Information ratio",
+        "Rolling Sharpe and rolling max drawdown series",
+        "Trade-level statistics (trade count, win rate, average win/loss, profit factor, expectancy)",
+        "Monthly/yearly returns tables",
+        "Benchmark comparison metrics (correlation, beta, alpha, etc.)",
+        "HTML performance report generated by quantstats"
+      ],
+      "inputs": [
+        "时间索引的权益曲线(组合净值序列)",
+        "由权益曲线转换的日收益率序列",
+        "单笔交易PnL记录(可选)",
+        "基准收益率序列(可选)",
+        "无风险利率、年化因子、置信水平等参数"
+      ],
+      "methodEn": "Start from a time-indexed equity curve and convert it to daily returns with pct_change; compute total return, CAGR and cumulative returns; compute annualized volatility, historical VaR and CVaR, max drawdown, the drawdown series and time underwater; compute annualized Sharpe, Sortino, Calmar, Omega and Information ratios; run rolling Sharpe and rolling max drawdown analysis; compute win rate, average win/loss, profit factor, expectancy and largest win/loss from per-trade PnL; resample returns into monthly/yearly tables; compare strategy vs benchmark on total return, Sharpe, max drawdown, information ratio, correlation, beta and alpha; finally call quantstats reports.html to generate an HTML report with benchmark, and optionally extract equity curves directly from vectorbt backtests.",
+      "summaryEn": "Computes portfolio-level performance metrics from equity curves and trade logs: return metrics, risk metrics, risk-adjusted ratios, rolling-window analysis, benchmark comparison and trade-level statistics, with automated HTML performance report generation via quantstats.",
+      "outputs": [
+        "总收益、CAGR、累计收益序列",
+        "年化波动率、历史VaR/CVaR、最大回撤、回撤序列、水下时间",
+        "Sharpe、Sortino、Calmar、Omega、信息比率等风险调整指标",
+        "滚动Sharpe与滚动最大回撤序列",
+        "交易级统计(总笔数、胜率、平均盈亏、盈亏比、期望值)",
+        "月度/年度收益表",
+        "基准对比指标(相关性、beta、alpha等)",
+        "quantstats 生成的HTML绩效报告"
+      ],
+      "nameEn": "Portfolio Analytics",
+      "example": "使用公开示例数据:权益曲线 [10000, 10150, 10080, 10320, 10510, 10440, 10680](2025-01-01起按日索引),转换为日收益率后计算年化Sharpe、最大回撤与月度收益表,再调用 qs.reports.html(returns, output='report.html') 生成HTML绩效报告;若提供基准收益率序列,可同时输出信息比率、相关性、beta与alpha对比。",
+      "notes": "该条目为来源核对、执行未验证:方法与代码摘自仓库文件,未实际运行确认输出。所有指标均为历史权益曲线上的统计计算,不构成投资建议,不承诺盈利。数据缺口:技能本身不含市场数据,必须由用户提供权益曲线或收益率序列,缺失时无法计算任何指标;基准收益序列为可选项,缺失时基准对比与信息比率无法产出;quantstats 报告效果依赖库版本,alpha 为简化公式(未做无风险利率调整)。",
+      "environmentEn": "Python environment with dependencies installed via uv pip install pandas numpy quantstats; optional vectorbt for extracting equity curves from backtests; the skill bundles reference docs references/metrics_guide.md and references/quantstats_guide.md plus scripts analyze_portfolio.py and compare_strategies.py.",
+      "method": "以时间索引的权益曲线为起点,用 pct_change 转换为日收益率序列;计算总收益、CAGR 与累计收益;计算年化波动率、历史VaR与CVaR、最大回撤、回撤序列与水下时间;计算年化Sharpe、Sortino、Calmar、Omega与信息比率;进行滚动Sharpe与滚动最大回撤分析;对单笔交易PnL计算胜率、平均盈亏、盈亏比、期望值与最大单笔盈亏;将收益率重采样为月度/年度收益表;与基准对比总收益、Sharpe、最大回撤、信息比率、相关性、beta与alpha;最终调用 quantstats 的 reports.html 生成带基准的HTML报告,并可用 vectorbt 从回测中直接提取权益曲线。",
+      "exampleEn": "Using public sample data: equity curve [10000, 10150, 10080, 10320, 10510, 10440, 10680] indexed daily from 2025-01-01; convert to daily returns, compute annualized Sharpe, max drawdown and a monthly return table, then call qs.reports.html(returns, output='report.html') to generate an HTML performance report; if a benchmark returns series is supplied, information ratio, correlation, beta and alpha comparisons are also produced.",
+      "dependenciesEn": [
+        "pandas",
+        "numpy",
+        "quantstats",
+        "vectorbt (optional, for extracting equity curves from backtests)"
+      ],
+      "name": "投资组合绩效分析",
+      "notesEn": "Source-checked but execution-unverified: the method and code are excerpted from the repository file and have not been run to confirm outputs. All metrics are statistical computations on historical equity curves and do not constitute investment advice or guaranteed profit. Data gap: the skill ships no market data; the user must supply an equity curve or returns series, and without it no metric can be computed; a benchmark returns series is optional, and without it benchmark comparison and information ratio cannot be produced; quantstats report output depends on library versions, and the alpha implementation is a simplified formula without risk-free rate adjustment.",
+      "environment": "Python 环境,依赖通过 uv pip install pandas numpy quantstats 安装;可选 vectorbt 用于从回测提取权益曲线;技能内附参考文档 references/metrics_guide.md 与 references/quantstats_guide.md,以及脚本 scripts/analyze_portfolio.py 与 scripts/compare_strategies.py。",
+      "evidenceQuotes": [
+        "Compute portfolio-level performance metrics from equity curves and trade logs. Covers return metrics, risk metrics, risk-adjusted ratios, drawdown analysis, rolling windows, benchmark comparison, trade-level statistics, and automated HTML report generation via quantstats.",
+        "All analytics start from an **equity curve** — a time-indexed Series of portfolio values"
+      ],
+      "tags": [
+        "组合分析",
+        "绩效度量",
+        "风险指标",
+        "夏普比率",
+        "最大回撤",
+        "风险调整收益",
+        "quantstats",
+        "HTML报告",
+        "基准对比"
+      ],
+      "tagsEn": [
+        "portfolio analytics",
+        "performance measurement",
+        "risk metrics",
+        "sharpe ratio",
+        "max drawdown",
+        "risk-adjusted returns",
+        "quantstats",
+        "html reports",
+        "benchmark comparison"
+      ],
+      "dependencies": [
+        "pandas",
+        "numpy",
+        "quantstats",
+        "vectorbt(可选,用于从回测提取权益曲线)"
+      ],
+      "inputsEn": [
+        "Time-indexed equity curve (portfolio value series)",
+        "Daily returns series derived from the equity curve",
+        "Per-trade PnL records (optional)",
+        "Benchmark returns series (optional)",
+        "Parameters such as risk-free rate, annualization factor and confidence level"
+      ],
+      "summary": "从权益曲线与交易记录出发,计算组合级绩效指标:收益指标、风险指标、风险调整比率、滚动窗口分析、基准对比与交易级统计,并通过 quantstats 自动生成 HTML 绩效报告。",
+      "id": "skill-380ac50779bb0171",
+      "author": "agiprolabs",
+      "originalName": "portfolio-analytics",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/portfolio-analytics/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/portfolio-analytics/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "category": "portfolio",
+      "outputsEn": [
+        "Units to buy and notional position value per trade",
+        "Volatility-adjusted position size",
+        "Kelly fraction and fractional-Kelly recommendation",
+        "Liquidity-constrained maximum trade size",
+        "Final size as the minimum across the four methods with the binding constraint identified",
+        "Portfolio-level limit check results"
+      ],
+      "inputs": [
+        "账户价值与单笔风险百分比",
+        "入场价与止损价",
+        "ATR 或已实现波动率",
+        "胜率与盈亏比(Kelly 输入,需历史交易记录)",
+        "AMM 池子深度与最大可接受滑点",
+        "连续盈亏次数(反马丁格尔)"
+      ],
+      "methodEn": "(1) Fixed fractional: risk_amount = account × risk_pct; units = risk_amount / |entry − stop|, with tiers 0.5–1% conservative, 1–2% standard, 3–5% aggressive. (2) Volatility-adjusted: adjusted_size = base_size × (target_vol / current_vol), with daily vol estimated as 14-period ATR / close. (3) Kelly: f* = (p×b − q)/b; the file mandates fractional Kelly (0.25x as conservative default) and treats negative Kelly as no edge, i.e., do not trade. (4) Liquidity-constrained: for constant-product AMMs, slippage ≈ trade_size / pool_liquidity, with rules of thumb of max 2% of pool depth per trade, 5% for a full position, and pool depth at least 10x the desired position. (5) Anti-Martingale: scale down 0.25 per consecutive loss (floor 0.5x) and up per win (cap 2x). Final size = min of the four computed sizes, reporting the binding constraint (Kelly-bound, risk-bound, volatility-bound, or liquidity-bound). Portfolio caps: single position 10%, correlated exposure 25%, total exposure 50–80%, 5–10 concurrent positions.",
+      "summaryEn": "A position-sizing skill for trading and portfolio risk management presenting five methods — fixed fractional risk, volatility-adjusted sizing, the Kelly criterion (with mandatory fractional Kelly), liquidity-constrained sizing for Solana AMM pools, and anti-Martingale scaling — then fixing the final trade size by taking the minimum across methods, with portfolio-level limits and specific discipline for meme tokens.",
+      "outputs": [
+        "每笔头寸的买入单位数量与名义价值",
+        "波动率调整后的头寸规模",
+        "Kelly 比例与分数 Kelly 建议值",
+        "流动性约束下的最大交易规模",
+        "四种方法取最小后的最终规模及约束类型",
+        "组合层面限额检查结果"
+      ],
+      "nameEn": "Position Sizing",
+      "example": "以文件中的公开示例数字:$10,000 账户、单笔风险 2%、入场价 1.50、止损 1.30,则风险金额 $200、单位价格风险 $0.20、买入 1,000 个单位、头寸价值 $1,500,止损触发时恰亏账户的 2%。Kelly 示例:胜率 55%、盈亏比 2.0 时 f* = 32.5%,0.25x Kelly ≈ 8.1%。流动性示例:500 SOL 池深、2% 最大滑点下,单笔上限 10 SOL(按 $150/SOL 约合 $1,500)。",
+      "notes": "本条目为源文件核查结果,未实际执行脚本或回测,方法有效性未经运行验证。这是仓库作者整理的交易框架,并非任何知名投资者的官方技能或背书。文件面向加密货币(尤其 Solana/PumpFun 模因代币)场景:流动性约束基于 AMM 池深,股票/ETF 场景需自行改用成交量或 ADV 类约束,文件未提供,属于明确的方法/数据缺口;实时池深、已实现波动率与个人交易记录(胜率、盈亏比)均需使用者另行提供,本文件不含数据接口。文件本身强调不使用全 Kelly、Kelly 为负即无优势,并按可承受全部损失的预算控制模因代币敞口,但任何方法均不构成盈利保证。",
+      "environmentEn": "A Claude skill-directory environment with Python scripts (scripts/size_calculator.py, scripts/portfolio_sizer.py) and reference documents (references/sizing_formulas.md, references/practical_guide.md); formulas can be recomputed manually or in Python. The liquidity constraint requires Solana on-chain pool depth data (Raydium/Orca/Meteora); the file relies on the companion liquidity-analysis skill for pool depth and bundles no live market or on-chain data feed. Kelly inputs require the user's own trade track record.",
+      "method": "(1) 固定比例法:risk_amount = 账户值 × 风险百分比;units = risk_amount / |entry − stop|,风险分层为保守 0.5–1%、标准 1–2%、激进 3–5%。(2) 波动率调整:adjusted_size = base_size × (target_vol / current_vol),日波动率可用 14 期 ATR 除以现价估算。(3) 凯利准则:f* = (p×b − q)/b,文件强制使用分数 Kelly(0.25x 为保守默认,Kelly 为负视为无优势、不交易)。(4) 流动性约束:基于恒定乘积 AMM,slippage ≈ trade_size / pool_liquidity,经验规则为单笔 ≤ 池深 2%、总头寸 ≤ 5%、池深至少为头寸 10 倍。(5) 反马丁格尔:连亏按 0.25 系数递减(下限 0.5x)、连赢递增(上限 2x)。最终规模 = 四种结果的最小值,并报告约束类型(Kelly 约束/风险约束/波动率约束/流动性约束);另设组合限额(单仓 10%、相关敞口 25%、总敞口 50–80%、并发 5–10 个头寸)。",
+      "exampleEn": "Using the file's public illustrative numbers: a $10,000 account with 2% per-trade risk, entry 1.50, stop 1.30 gives risk amount $200, per-unit price risk $0.20, 1,000 units, and $1,500 notional — a stop-out loses exactly 2% of the account. Kelly example: at a 55% win rate and 2.0 payoff ratio, f* = 32.5%, so 0.25x Kelly ≈ 8.1%. Liquidity example: with 500 SOL of pool depth and 2% max slippage, the per-trade cap is 10 SOL (about $1,500 at $150/SOL).",
+      "dependenciesEn": [
+        "Python (to run scripts/size_calculator.py and scripts/portfolio_sizer.py)",
+        "Reference documents references/sizing_formulas.md and references/practical_guide.md",
+        "Companion skills in the same repository: risk-management, liquidity-analysis, kelly-criterion, exit-strategies, volatility-modeling, slippage-modeling",
+        "Solana on-chain pool depth data (Raydium/Orca/Meteora; no data feed is bundled in this file, an explicit data gap)"
+      ],
+      "name": "仓位规模确定方法",
+      "notesEn": "This entry is source-checked but execution-unverified: scripts and backtests were not run, so method effectiveness has not been validated by execution. It is a repository-author trading framework, not an official skill or endorsement by any named investor. The file targets crypto, especially Solana and PumpFun/meme tokens: the liquidity constraint is based on AMM pool depth, and equity/ETF users would need to substitute volume- or ADV-based constraints, which the file does not provide — an explicit methodological gap. Live pool depth, realized volatility, and a personal track record (win rate, payoff ratio) must be supplied by the user; no data feeds are bundled. The file itself mandates fractional Kelly, treats negative Kelly as no edge, and caps meme exposure at a total-loss-tolerable budget, but no method here is a guarantee of profit.",
+      "environment": "Claude 技能目录环境,附 Python 脚本(scripts/size_calculator.py、scripts/portfolio_sizer.py)与参考文档(references/sizing_formulas.md、references/practical_guide.md),公式可手工或用 Python 复算。流动性约束需要 Solana 链上池子深度数据(Raydium/Orca/Meteora),文件依赖同仓库的 liquidity-analysis 技能获取池深,本身不含实时行情或链上数据接口;Kelly 输入需要使用者的历史交易记录。",
+      "evidenceQuotes": [
+        "Position sizing is the single most important risk management decision in trading.",
+        "Full Kelly assumes perfect knowledge of your edge. In practice, edge estimates are noisy. Always use fractional Kelly:"
+      ],
+      "tags": [
+        "仓位管理",
+        "风险管理",
+        "凯利公式",
+        "波动率调整",
+        "流动性约束",
+        "加密货币交易",
+        "Solana"
+      ],
+      "tagsEn": [
+        "position sizing",
+        "risk management",
+        "Kelly criterion",
+        "volatility adjustment",
+        "liquidity constraints",
+        "crypto trading",
+        "Solana"
+      ],
+      "dependencies": [
+        "Python(运行 scripts/size_calculator.py 与 scripts/portfolio_sizer.py)",
+        "参考文档 references/sizing_formulas.md 与 references/practical_guide.md",
+        "同仓库配套技能:risk-management、liquidity-analysis、kelly-criterion、exit-strategies、volatility-modeling、slippage-modeling",
+        "Solana 链上池子深度数据(Raydium/Orca/Meteora;本文件未内置数据接口,属数据缺口)"
+      ],
+      "inputsEn": [
+        "Account value and per-trade risk percentage",
+        "Entry price and stop-loss price",
+        "ATR or realized volatility",
+        "Win rate and payoff ratio from a trade track record (Kelly inputs)",
+        "AMM pool depth and maximum acceptable slippage",
+        "Consecutive win/loss counts (anti-Martingale)"
+      ],
+      "summary": "面向交易与组合风险管理的仓位规模确定技能,给出五种方法:固定比例风险法、波动率调整法、凯利准则(强制分数 Kelly)、流动性约束法(针对 Solana AMM 池)与反马丁格尔法,并通过取最小值的阶梯流程确定最终头寸,同时给出组合层面限额与模因代币专项纪律。",
+      "id": "skill-22e62d891a246c6d",
+      "author": "agiprolabs",
+      "originalName": "position-sizing",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/position-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/position-sizing/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 207,
+      "skills": 210,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -15781,7 +16060,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5",
+      "commit": "97f115c37086f5054ddad3fa5ed9123ebd82cd9d",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -15803,8 +16082,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--b01c7aa2bd7b6208c6a722eb0bd3ff9d34993de5.zip",
-      "archiveSha256": "d85ec7ecc0e8e241a29c9e4e5fb37cd3b87af256f4d794be04889f7bd9ef4ee7",
+      "archive": "Jeromelll--finskillhub-catalog--97f115c37086f5054ddad3fa5ed9123ebd82cd9d.zip",
+      "archiveSha256": "f1e7b794e61468bb8a71f58a11a7175c7d4e913a9f6949504e3cb04155f4c973",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
