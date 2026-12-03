@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "b4cc91de79fd90a0b9e8e70c6ba0b0d713902d8a",
+      "commit": "062f034599dcfb9d9b6b1e758cbe00994617b62e",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b4cc91de79fd90a0b9e8e70c6ba0b0d713902d8a/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/062f034599dcfb9d9b6b1e758cbe00994617b62e/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b4cc91de79fd90a0b9e8e70c6ba0b0d713902d8a/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/062f034599dcfb9d9b6b1e758cbe00994617b62e/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "b4cc91de79fd90a0b9e8e70c6ba0b0d713902d8a",
+      "commit": "062f034599dcfb9d9b6b1e758cbe00994617b62e",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b4cc91de79fd90a0b9e8e70c6ba0b0d713902d8a/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/062f034599dcfb9d9b6b1e758cbe00994617b62e/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b4cc91de79fd90a0b9e8e70c6ba0b0d713902d8a/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/062f034599dcfb9d9b6b1e758cbe00994617b62e/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "b4cc91de79fd90a0b9e8e70c6ba0b0d713902d8a",
+      "commit": "062f034599dcfb9d9b6b1e758cbe00994617b62e",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b4cc91de79fd90a0b9e8e70c6ba0b0d713902d8a/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/062f034599dcfb9d9b6b1e758cbe00994617b62e/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/b4cc91de79fd90a0b9e8e70c6ba0b0d713902d8a/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/062f034599dcfb9d9b6b1e758cbe00994617b62e/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -16107,11 +16107,271 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "notes": "本条目仅基于仓库文件文本核对（source-checked），未实际运行代码（execution-unverified）；指标阈值、参数与结果需用户自行验证。文件引用的 methodology/strategy_adaptation 参考文档与两个脚本未提供，内容不可核验，属明确数据缺口；数据馈送来源未指定，数据缺失不可解读为市场无风险。加密与 PumpFun 微盘部分属高风险场景描述，非投资建议，不保证盈利；策略适配表为仓库作者框架，非任何投资者背书的官方技能。",
+      "method": "四象限模型（波动率 × 趋势）加 Hurst 第三维度：1) ATR 百分位（<25 低波动、25–75 正常、>75 高波动）；2) ADX（>25 趋势、<20 震荡）；3) EMA 斜率与价格位置判定方向（+1/-1/0）；4) 布林带宽度百分位识别挤压；5) 滚动 Hurst 指数（R/S 法，H<0.4 均值回归、0.4–0.6 随机、>0.6 趋势）；6) CUSUM 变点检测；7) 可选 Gaussian HMM（2–3 状态）。加密场景建议更短回看窗口并以成交量确认状态质量，最后由 classify_regime 汇总为组合状态字典并映射到策略适配表。",
+      "exampleEn": "Using public simulated or historical daily OHLC data: feed an index's high/low/close series into atr_percentile (atr_period=14, lookback=100) for a volatility percentile, compute_adx for trend strength, hurst_exponent for H, and trend_direction for direction; classify_regime then returns e.g. {\"volatility\": \"low\", \"trend\": \"trending\", \"direction\": \"up\", \"mean_reversion\": \"random\", \"quadrant\": \"low_vol_trending\"}, which maps to trend-following, mean-reversion or reduced-size actions per the adaptation table.",
+      "methodEn": "Four-quadrant model (volatility x trend) refined by a Hurst third dimension: (1) ATR percentile (<25 low, 25-75 normal, >75 high); (2) ADX (>25 trending, <20 ranging); (3) EMA slope plus price position for direction (+1/-1/0); (4) Bollinger Band width percentile for squeeze detection; (5) rolling Hurst exponent via R/S method (H<0.4 mean-reverting, 0.4-0.6 random walk, >0.6 trending); (6) CUSUM change-point detection on returns; (7) optional Gaussian HMM with 2-3 states via hmmlearn. Crypto uses shorter lookbacks and volume confirmation; classify_regime combines signals into a regime dictionary mapped to a regime-to-strategy adaptation table.",
+      "nameEn": "Regime Detection",
+      "summary": "面向量化交易与投资研究的开源技能：用波动率聚类、趋势检测与统计方法识别当前市场状态（趋势/震荡、高/低波动、均值回归倾向），用于策略路由、仓位规模与止损适配，并给出加密市场更快参数与 PumpFun 微状态说明。",
+      "evidenceQuotes": [
+        "Market regime identification using volatility clustering, trend detection, and statistical methods for adaptive trading",
+        "ADX above 25 signals a trending market; below 20 signals a range."
+      ],
+      "environment": "Python（pandas、numpy）；HMM 功能为可选依赖 hmmlearn（文件注明 uv pip install hmmlearn）。文件引用 references/methodology.md、references/strategy_adaptation.md 及 scripts/detect_regime.py、scripts/regime_backtest.py，均未随本条目提供；行情数据源未指定，需用户自备 OHLC 数据。",
+      "category": "quant",
+      "outputsEn": [
+        "ATR and Bollinger Band width percentile scores",
+        "ADX trend-strength values",
+        "EMA direction signal (+1/-1/0)",
+        "Hurst exponent H with mean-reverting/random/trending classification",
+        "CUSUM change-point index list",
+        "HMM state sequence and fitted model (optional)",
+        "Combined regime dictionary (volatility, trend, direction, mean-reversion, quadrant)"
+      ],
+      "environmentEn": "Python with pandas and numpy; hmmlearn is an optional dependency for HMM only (file notes 'uv pip install hmmlearn'). The file references references/methodology.md, references/strategy_adaptation.md, scripts/detect_regime.py and scripts/regime_backtest.py, none of which are included in this entry; no market data feed is specified, so users must supply their own OHLC data.",
+      "outputs": [
+        "ATR 与布林带宽度百分位分数",
+        "ADX 趋势强度值",
+        "EMA 方向信号（+1/-1/0）",
+        "Hurst 指数 H 及均值回归/随机/趋势分类",
+        "CUSUM 变点索引列表",
+        "HMM 状态序列与拟合模型（可选）",
+        "组合状态分类字典（波动率、趋势、方向、均值回归、象限）"
+      ],
+      "tags": [
+        "量化研究",
+        "市场状态识别",
+        "波动率",
+        "趋势检测",
+        "Hurst指数",
+        "变点检测",
+        "隐马尔可夫模型",
+        "策略适配",
+        "加密货币"
+      ],
+      "inputsEn": [
+        "OHLC price series (high, low, close as pandas Series)",
+        "Return series (for CUSUM change-point detection and HMM)",
+        "Optional parameters: ATR period/lookback, ADX period, EMA period, Hurst max lag, HMM state count"
+      ],
+      "name": "市场状态检测",
+      "dependencies": [
+        "Python",
+        "pandas",
+        "numpy",
+        "hmmlearn（可选，仅 HMM 功能需要）"
+      ],
+      "example": "以公开可得的模拟或历史 OHLC 日线数据为例：将某公开指数的 high/low/close 序列传入 atr_percentile（atr_period=14, lookback=100）得到波动率百分位，compute_adx 得到趋势强度，hurst_exponent 估计 H 值，trend_direction 给出方向，随后 classify_regime 输出如 {\"volatility\": \"low\", \"trend\": \"trending\", \"direction\": \"up\", \"mean_reversion\": \"random\", \"quadrant\": \"low_vol_trending\"}，再按状态表选择趋势跟踪、均值回归或降低仓位。",
+      "dependenciesEn": [
+        "Python",
+        "pandas",
+        "numpy",
+        "hmmlearn (optional, required only for HMM)"
+      ],
+      "summaryEn": "Open-source quantitative research skill that identifies the current market regime (trending vs ranging, high vs low volatility, mean-reversion tendency) using volatility clustering, trend detection and statistical methods, to route strategies, adapt position sizing and stops; includes faster crypto parameters and PumpFun micro-regime notes. Repository-author framework, not an investor-endorsed skill.",
+      "notesEn": "This entry is source-checked against the repository file text only and execution-unverified: the code, thresholds and any results have not been run by the curator and must be validated by the user. The referenced references/methodology.md, references/strategy_adaptation.md and both scripts are not included in the supplied file, so their contents cannot be verified - an explicit data gap. No market data feed is specified; absent or unavailable data must not be read as an absence of market risk. Crypto and PumpFun micro-cap sections describe high-risk scenarios and are not investment advice; the regime-strategy adaptation table is a repository-author framework, not an investor-endorsed official skill, and no profit is guaranteed.",
+      "tagsEn": [
+        "quant research",
+        "market regime detection",
+        "volatility",
+        "trend detection",
+        "Hurst exponent",
+        "change-point detection",
+        "hidden Markov model",
+        "strategy adaptation",
+        "crypto"
+      ],
+      "inputs": [
+        "OHLC 价格序列（high、low、close，pandas Series 格式）",
+        "收益率序列（用于 CUSUM 变点检测与 HMM）",
+        "可选参数：ATR 周期/回看窗口、ADX 周期、EMA 周期、Hurst 最大滞后、HMM 状态数"
+      ],
+      "id": "skill-9fc24f2f21628935",
+      "author": "agiprolabs",
+      "originalName": "regime-detection",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/regime-detection/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/regime-detection/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "notes": "本条目仅依据仓库 SKILL.md 文本做来源核对,未执行任何脚本,功能属执行未验证;阈值与框架为仓库作者的研究框架,非任何机构或投资者背书。指标计算需自备权益曲线与收益率数据,--demo 使用合成数据;滚动相关性、波动率跟踪需另行提供市场数据,数据缺失时相应指标无法计算,应视为数据缺口而非无风险。加密特有内容(Solana/PumpFun 预算、MEV/滑点 1-3% 预算)及对 position-sizing、exit-strategies、portfolio-analytics、liquidity-analysis、slippage-modeling、token-holder-analysis 等技能的引用均按仓库原文保留,被引用文件内容未随本文件提供。",
+      "method": "按'生存→保值→增长'优先级设定限额:权益峰值回撤达 -15%/-20%/-25% 全停,日亏损 -3%~-5% 停止开新仓,周亏损 -5%/-7%/-10% 分级降仓或停机;对单 token(蓝筹 10% 至微盘 0.5%)、单一叙事 30%、单一策略 40% 设集中度上限,常态敞口 50-80% 并随风险状态下调;用时间/亏损/波动率/情绪四类熔断限制交易;基于历史收益率序列计算 95% 历史 VaR、CVaR 与最大回撤,滚动相关性升高时降敞口。",
+      "exampleEn": "With public/non-sensitive inputs: run `python scripts/risk_dashboard.py --demo` to check limits on a synthetic portfolio and print color-coded status; run `python scripts/drawdown_analyzer.py --demo` to analyze a demo equity curve and get drawdown response suggestions; or compute 95% historical VaR and CVaR on a self-supplied list of daily returns (e.g., a 3.2% VaR means 95% of days lose no more than 3.2%).",
+      "methodEn": "Set limits under a survival->preservation->growth hierarchy: full stop at -15%/-20%/-25% peak drawdown, stop new entries at -3% to -5% daily loss, tiered -5%/-7%/-10% weekly loss responses; concentration caps from 10% (blue-chip token) down to 0.5% (micro-cap), 30% per narrative, 40% per strategy, with 50-80% normal deployment scaled down in elevated-risk states; enforce time-, loss-, volatility- and emotion-based circuit breakers; compute 95% historical VaR, CVaR and max drawdown from historical return series, and reduce exposure when rolling correlations spike.",
+      "nameEn": "Crypto Portfolio Risk Management (risk-management)",
+      "summary": "面向加密资产(含 Solana)组合层面的风险控制框架:生存优先层级、最大回撤与日/周亏损限额、单 token/板块/策略集中度与总敞口上限、相关性管理、四类熔断机制,并附 VaR/CVaR/最大回撤等风险度量代码与两个 Python 风险仪表盘脚本。",
+      "evidenceQuotes": [
+        "Portfolio-level risk controls for crypto and Solana trading. This skill provides frameworks for drawdown management, exposure limits, circuit breakers, and crypto-specific risk considerations.",
+        "Recovery math makes this critical: a -20% drawdown requires +25% to recover. A -50% drawdown requires +100%."
+      ],
+      "environment": "Python 3;仓库内脚本 scripts/risk_dashboard.py 与 scripts/drawdown_analyzer.py 支持 --demo 演示模式;详细框架位于 references/ 目录(drawdown_management.md、exposure_limits.md、circuit_breakers.md)。",
+      "category": "portfolio",
+      "outputsEn": [
+        "Max drawdown and drawdown-stage classification (normal/caution/warning/critical/emergency)",
+        "95% historical VaR, CVaR and max drawdown, plus rolling Sharpe/Calmar/Sortino ratios",
+        "Risk-dashboard status after limit checks (color-coded)",
+        "Circuit-breaker recommendations (size reduction, pause new entries, cooling periods, full-stop review)"
+      ],
+      "environmentEn": "Python 3; in-repo scripts scripts/risk_dashboard.py and scripts/drawdown_analyzer.py support a --demo mode; detailed frameworks live under references/ (drawdown_management.md, exposure_limits.md, circuit_breakers.md).",
+      "outputs": [
+        "最大回撤及回撤阶段判定(正常/谨慎/警告/危急/紧急)",
+        "95% 历史 VaR、CVaR 与最大回撤,及滚动 Sharpe/Calmar/Sortino 比率",
+        "限额检查后的风险仪表盘状态(颜色标识)",
+        "熔断触发建议(降仓、暂停新开仓、冷却期、全停复核)"
+      ],
+      "tags": [
+        "风险管理",
+        "回撤控制",
+        "VaR",
+        "熔断机制",
+        "仓位限制",
+        "加密资产"
+      ],
+      "inputsEn": [
+        "Portfolio equity curve (nav time series)",
+        "Historical daily return series",
+        "Daily and weekly realized/unrealized P&L records",
+        "Position values and concentration/exposure data",
+        "Consecutive-loss counts and rolling correlation/volatility tracking data (user-supplied market data required)"
+      ],
+      "name": "加密组合风险管理与熔断控制",
+      "dependencies": [
+        "Python 3",
+        "numpy(示例代码导入)",
+        "scripts/risk_dashboard.py、scripts/drawdown_analyzer.py(仓库内脚本)",
+        "--demo 演示模式(合成数据)",
+        "references/ 目录下的三个参考文件(仓库内)"
+      ],
+      "example": "用公开/非敏感输入演示:python scripts/risk_dashboard.py --demo 对合成组合运行限额检查并输出颜色标识状态;python scripts/drawdown_analyzer.py --demo 分析演示权益曲线并给出回撤应对建议;或对一段自备的日度收益率列表计算 95% 历史 VaR(如 3.2% 表示 95% 的交易日亏损不超过 3.2%)与 CVaR。",
+      "dependenciesEn": [
+        "Python 3",
+        "numpy (imported in example code)",
+        "scripts/risk_dashboard.py and scripts/drawdown_analyzer.py (in-repo scripts)",
+        "--demo mode (synthetic data)",
+        "Three reference files under references/ (in-repo)"
+      ],
+      "summaryEn": "Portfolio-level risk-control framework for crypto (incl. Solana) trading: a survival-first hierarchy, max drawdown and daily/weekly loss limits, per-token/sector/strategy concentration and exposure caps, correlation management, four classes of circuit breakers, plus VaR/CVaR/max-drawdown metric code and two Python dashboard scripts.",
+      "notesEn": "This entry is source-checked against the repository's SKILL.md text only; no scripts were executed, so functionality is execution-unverified. Thresholds and frameworks are the repository author's research framework, not an endorsement by any institution or investor. Metric computation requires user-supplied equity-curve and return data; --demo uses synthetic data. Rolling correlation and volatility tracking require separately supplied market data - when data is missing the metrics cannot be computed and this must be treated as a data gap, not as absence of risk. Crypto-specific content (Solana/PumpFun budgets, 1-3% MEV/slippage allowance) and cross-skill references (position-sizing, exit-strategies, portfolio-analytics, liquidity-analysis, slippage-modeling, token-holder-analysis) are preserved as written; the referenced files' contents were not supplied with this document.",
+      "tagsEn": [
+        "risk management",
+        "drawdown control",
+        "VaR",
+        "circuit breakers",
+        "position limits",
+        "crypto"
+      ],
+      "inputs": [
+        "投资组合权益曲线(净值时间序列)",
+        "历史日度收益率序列",
+        "每日与每周已实现/未实现盈亏记录",
+        "各持仓市值与集中度/敞口数据",
+        "连续亏损次数与滚动相关性/波动率跟踪数据(需自备市场数据)"
+      ],
+      "id": "skill-19ccf330e28d710c",
+      "author": "agiprolabs",
+      "originalName": "risk-management",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/risk-management/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/risk-management/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "notes": "本条目仅经来源核验，未实际执行任何脚本。文件自述局限：模拟与真实市场存在差距（未涵盖排队位置、对抗性流、MEV）；市场微观结构非平稳，单一 regime 训练的模型可能失效；链上执行为块级粒度（Solana 约 400ms）且含 gas/优先费；训练需要历史订单簿或逐笔成交数据——使用者若缺少此类数据，模拟器校准即为明确的数据缺口，不能视为已解决。文件另引用 slippage-modeling、position-sizing、liquidity-analysis、volatility-modeling、jupiter-swap 等配套技能及 references/ 下两份文档，均未随本文件提供，其集成效果未经核验；实际链上执行不在所提供脚本范围内。原文件声明仅供教育与研究用途，不构成投资建议，模拟结果不保证真实表现。",
+      "method": "将执行过程建模为 MDP：状态包含剩余数量、剩余时间、相对到达价的中间价、买卖价差、近期波动率与成交量；动作为离散集合（每步成交剩余量的 0%、10%、25%、50%、100%）；奖励等于负的实现缺口（reward = -(execution_price - arrival_price) * quantity_traded），智能体学习最小化总执行成本。模拟器采用两分量冲击模型（临时冲击随流动性回补衰减、永久冲击移动均衡价）。基线方法包括 TWAP 均分、VWAP 按预期成交量比例拆分、以及 Almgren-Chriss 在线性冲击假设下最小化 E[cost] + λ·Var[cost] 的闭式最优轨迹；RL 智能体（DQN/PPO）在模拟环境中按回合训练，剩余未完成数量到期按市价惩罚性执行。",
+      "exampleEn": "Run `python scripts/execution_simulator.py` to run many simulated trials on the same publicly specified order (e.g., completing a 100-unit buy within 20 time steps in a simulated pool of given liquidity) and compare average execution cost across TWAP, VWAP and adaptive strategies; run `python scripts/almgren_chriss.py` to compute the analytically optimal trajectory for given market parameters and compare its cost with TWAP.",
+      "methodEn": "Executes as an MDP: state comprises remaining quantity, time remaining, mid-price relative to arrival price, bid-ask spread, recent volatility and volume; actions are discrete (0%, 10%, 25%, 50%, 100% of remaining quantity per step); reward equals negative implementation shortfall (reward = -(execution_price - arrival_price) * quantity_traded), so the agent learns to minimize total execution cost. The simulator uses a two-component impact model (temporary impact decays as liquidity replenishes; permanent impact shifts the equilibrium price). Baselines include TWAP equal splitting, VWAP proportional-to-expected-volume splitting, and the Almgren-Chriss closed-form trajectory minimizing E[cost] + lambda * Var[cost] under linear impact; an RL agent (DQN/PPO) is trained over simulated episodes, with any unexecuted remainder filled at market as an expiry penalty.",
+      "nameEn": "RL Trade Execution Optimization",
+      "summary": "基于强化学习的大额订单执行优化技能：将订单拆分与定时建模为马尔可夫决策过程，训练智能体动态调整交易速率以最小化市场冲击与实现缺口；同时提供 TWAP、VWAP 基线与 Almgren-Chriss 解析最优轨迹作对比，全部脚本在模拟环境运行，无需 API 密钥。",
+      "evidenceQuotes": [
+        "reward = -(execution_price - arrival_price) * quantity_traded",
+        "Training requires historical orderbook or trade data"
+      ],
+      "environment": "Python；依赖 numpy（通过 uv pip install numpy 安装）；脚本 execution_simulator.py 与 almgren_chriss.py 全部在模拟/演示模式运行，无需任何 API 密钥。",
+      "category": "quant",
+      "outputsEn": [
+        "Per-step execution schedule (fraction of remaining quantity traded each step) and adaptive trading-rate trajectory",
+        "Execution-cost comparison of TWAP, VWAP, adaptive and Almgren-Chriss strategies across multiple simulated trials",
+        "Almgren-Chriss optimal execution trajectory with its cost analysis"
+      ],
+      "environmentEn": "Python; depends on numpy (installed via `uv pip install numpy`); scripts execution_simulator.py and almgren_chriss.py run in simulation/demo mode only, with no API keys required.",
+      "outputs": [
+        "各时间步的执行计划（每步成交剩余量的比例）与自适应交易速率轨迹",
+        "TWAP、VWAP、自适应与 Almgren-Chriss 各策略在多轮模拟试验下的执行成本比较",
+        "Almgren-Chriss 最优执行轨迹及其成本分析"
+      ],
+      "tags": [
+        "执行算法",
+        "最优执行",
+        "强化学习",
+        "市场冲击",
+        "交易成本",
+        "实现缺口",
+        "市场模拟",
+        "量化研究"
+      ],
+      "inputsEn": [
+        "Order parameters: quantity Q, allowed horizon T, buy/sell direction",
+        "Decision-state features: remaining quantity, time remaining, mid-price relative to arrival price, bid-ask spread, recent realized volatility, recent volume",
+        "Impact model parameters: average volume, temporary/permanent impact coefficients eta and gamma, risk aversion coefficient lambda",
+        "Calibration data: historical orderbook or trade data (explicitly required by the file; a data gap if absent)"
+      ],
+      "name": "强化学习交易执行优化",
+      "dependencies": [
+        "Python",
+        "numpy",
+        "uv 包管理器（uv pip install numpy）"
+      ],
+      "example": "运行 `python scripts/execution_simulator.py`，在模拟市场中对同一笔公开设定的订单（例如在给定流动性的模拟资金池中，将 100 单位买入单在 20 个时间步内完成）进行多轮试验，比较 TWAP、VWAP 与自适应策略的平均执行成本；运行 `python scripts/almgren_chriss.py`，对给定市场参数计算解析最优执行轨迹并与 TWAP 进行成本比较。",
+      "dependenciesEn": [
+        "Python",
+        "numpy",
+        "uv package manager (uv pip install numpy)"
+      ],
+      "summaryEn": "Reinforcement-learning-based execution optimization for large orders: formulates order splitting and timing as an MDP, trains an agent to adapt its trading rate to minimize market impact and implementation shortfall, with TWAP, VWAP baselines and an Almgren-Chriss analytical optimal trajectory for comparison; all scripts run in simulation only, with no API keys required.",
+      "notesEn": "This entry is source-checked but execution-unverified. Self-stated limitations: sim-to-real gap (queue position, adversarial flow and MEV not captured); non-stationary microstructure, so models trained on one regime may fail in another; on-chain execution has block-level granularity (~400ms on Solana) plus gas/priority fees; training requires historical orderbook or trade data — if the user lacks such data, simulator calibration remains an explicit data gap rather than a solved assumption. The file also references companion skills (slippage-modeling, position-sizing, liquidity-analysis, volatility-modeling, jupiter-swap) and two reference documents that were not supplied with this file, so those integrations are unverified; live on-chain execution is outside the provided scripts. The original file states it is educational, not financial advice, and that simulated results do not guarantee real-world performance.",
+      "tagsEn": [
+        "execution-algorithms",
+        "optimal-execution",
+        "reinforcement-learning",
+        "market-impact",
+        "transaction-costs",
+        "implementation-shortfall",
+        "market-simulation",
+        "quant-research"
+      ],
+      "inputs": [
+        "订单参数：数量 Q、允许执行时限 T、买卖方向",
+        "决策状态特征：剩余数量、剩余时间、相对到达价的中间价、买卖价差、近期已实现波动率、近期成交量",
+        "冲击模型参数：平均成交量、临时/永久冲击系数 η 与 γ、风险厌恶系数 λ",
+        "模拟器校准数据：历史订单簿或逐笔成交数据（文件明确要求，若缺失为数据缺口）"
+      ],
+      "id": "skill-a4bd671dfcda8d43",
+      "author": "agiprolabs",
+      "originalName": "rl-execution",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/rl-execution/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/rl-execution/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 213,
+      "skills": 216,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -16338,7 +16598,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "b4cc91de79fd90a0b9e8e70c6ba0b0d713902d8a",
+      "commit": "062f034599dcfb9d9b6b1e758cbe00994617b62e",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -16360,8 +16620,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--b4cc91de79fd90a0b9e8e70c6ba0b0d713902d8a.zip",
-      "archiveSha256": "9ccf6efbf0a63d3dd80855e9d8c72447e88a11eba8b4c469d1514f0aa74f94e1",
+      "archive": "Jeromelll--finskillhub-catalog--062f034599dcfb9d9b6b1e758cbe00994617b62e.zip",
+      "archiveSha256": "4467d523254ab2830720e1bdf87c53e40046487ecb827199ab1c711f5aacce01",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
