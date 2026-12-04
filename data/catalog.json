@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-04",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "062f034599dcfb9d9b6b1e758cbe00994617b62e",
+      "commit": "6bff0f75605a7133ee90aa0b1b4076c488681aa8",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/062f034599dcfb9d9b6b1e758cbe00994617b62e/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/6bff0f75605a7133ee90aa0b1b4076c488681aa8/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/062f034599dcfb9d9b6b1e758cbe00994617b62e/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/6bff0f75605a7133ee90aa0b1b4076c488681aa8/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "062f034599dcfb9d9b6b1e758cbe00994617b62e",
+      "commit": "6bff0f75605a7133ee90aa0b1b4076c488681aa8",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/062f034599dcfb9d9b6b1e758cbe00994617b62e/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/6bff0f75605a7133ee90aa0b1b4076c488681aa8/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/062f034599dcfb9d9b6b1e758cbe00994617b62e/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/6bff0f75605a7133ee90aa0b1b4076c488681aa8/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "062f034599dcfb9d9b6b1e758cbe00994617b62e",
+      "commit": "6bff0f75605a7133ee90aa0b1b4076c488681aa8",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/062f034599dcfb9d9b6b1e758cbe00994617b62e/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/6bff0f75605a7133ee90aa0b1b4076c488681aa8/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/062f034599dcfb9d9b6b1e758cbe00994617b62e/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/6bff0f75605a7133ee90aa0b1b4076c488681aa8/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -16367,11 +16367,277 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "evidenceQuotes": [
+        "ShredStream gives you transaction data **before the validator executes the block** — typically 100-500ms earlier than standard Yellowstone gRPC.",
+        "**Key tradeoff**: Speed for completeness. You see what's *about to happen* but can't confirm it actually succeeded. Some transactions you see will ultimately fail."
+      ],
+      "name": "ShredStream：Solana 预执行交易流接入与解析",
+      "environmentEn": "Linux server (public IP, UDP port 20000 open, Docker host networking, bare metal preferred, co-location near Frankfurt/NY/Amsterdam/London/Tokyo recommended); Rust/Cargo to build jito-shredstream-proxy; solana-keygen; bincode; gRPC clients (Rust jito_protos and yellowstone-grpc-client with Deshred support, or Python grpc + yellowstone); access gating: Jito application-approved whitelisted keypair (free beta, no staking requirement), Shyft gRPC plan from $199/mo, Triton customer access (~$2,900+/mo, paid beta, requires their custom Agave validator fork).",
+      "inputs": [
+        "Jito/Shyft/Triton 预执行 gRPC 条目流或 UDP shreds",
+        "经审批白名单的 Solana 鉴权密钥对（Jito）或供应商访问令牌",
+        "目标程序 program ID 与指令判别器表 / 当前 IDL",
+        "代理与订阅配置（block engine URL、区域、目标 UDP 端口、gRPC 端口）"
+      ],
+      "dependencies": [
+        "jito-shredstream-proxy（Cargo 构建或 Docker 镜像 jitolabs/jito-shredstream-proxy）",
+        "solana-keygen（生成鉴权密钥对）",
+        "gRPC 客户端：Rust jito_protos / yellowstone-grpc-client（含 Deshred 支持）或 Python grpc + yellowstone",
+        "Jito 白名单审批（beta 免费）；Shyft gRPC 套餐（199 美元/月起）；Triton 客户资格（约 2900 美元/月起，定制 Agave fork）",
+        "基础设施：公网 IP、UDP 20000、Docker host 网络、低延迟区域托管（建议裸机）"
+      ],
+      "notesEn": "Entry is source-checked, execution-unverified. Structural data gap: pre-execution data carries no execution results — no success/failure status, no pre/post balance changes, no logs, no inner instructions (CPI), no token balance changes, no compute units consumed; some observed transactions ultimately fail, so intent is not confirmation. Shyft RabbitStream supports only transaction filters (no account/slot/block subscriptions) with an empty meta field. Access gating and cost apply: Jito requires application-approved keypair whitelisting (free beta), Shyft starts at $199/mo, Triton is customers-only paid beta (~$2,900+/mo) requiring its custom Agave validator fork. Discriminators can change between program versions and must be verified against the current IDL.",
+      "category": "data",
+      "notes": "本条目为源文件核对结果，执行未验证（source-checked, execution-unverified）。结构性数据缺口：预执行数据不含执行结果——无成功/失败状态、无前后余额变化、无日志、无内部指令（CPI）、无代币余额变化、无计算单元消耗；部分预执行交易最终会失败，意图不等于成交确认。Shyft RabbitStream 仅支持交易过滤器，不支持账户/槽位/区块订阅且 meta 字段为空。各通道均有访问门槛与费用（Jito 审批、Shyft 收费、Triton 仅限其客户且需定制 Agave fork）。判别器随程序版本可能变化，须对照最新 IDL 校验。",
+      "inputsEn": [
+        "Pre-execution gRPC entry streams or UDP shreds from Jito/Shyft/Triton",
+        "Application-approved whitelisted Solana auth keypair (Jito) or provider access token",
+        "Target program IDs and instruction discriminator table / current IDL",
+        "Proxy and subscription configuration (block engine URL, regions, destination UDP ports, gRPC port)"
+      ],
+      "tagsEn": [
+        "Solana",
+        "pre-execution transaction streaming",
+        "low-latency market data",
+        "gRPC",
+        "crypto trading signals",
+        "trading infrastructure"
+      ],
+      "dependenciesEn": [
+        "jito-shredstream-proxy (Cargo build or Docker image jitolabs/jito-shredstream-proxy)",
+        "solana-keygen (auth keypair generation)",
+        "gRPC clients: Rust jito_protos / yellowstone-grpc-client (with Deshred support) or Python grpc + yellowstone",
+        "Access gating: Jito whitelisting approval (free beta); Shyft gRPC plan from $199/mo; Triton customer access (~$2,900+/mo, custom Agave fork)",
+        "Infrastructure: public IP, UDP port 20000, Docker host networking, low-latency regional hosting (bare metal preferred)"
+      ],
+      "methodEn": "Compare and deploy three channels: (1) self-host Jito shredstream-proxy — generate a Solana keypair with solana-keygen, apply for whitelisting, run via Cargo or Docker (host networking), open UDP 20000 for incoming shreds and subscribe to entries over the gRPC service port; (2) Shyft RabbitStream — reuse Yellowstone gRPC SubscribeRequest transaction filters with a different endpoint; (3) Triton SubscribeDeshred — same Yellowstone client, Deshred method. Parsing flow: bincode-deserialize entries → identify the program by program_id → match 8-byte instruction discriminators (Anchor SHA256) for intents such as create/buy/sell → decode parameters per the IDL; production architecture pairs pre-execution signal detection with post-execution confirmation and reconciliation via Yellowstone gRPC.",
+      "tags": [
+        "Solana",
+        "预执行交易流",
+        "低延迟市场数据",
+        "gRPC",
+        "加密交易信号",
+        "交易基础设施"
+      ],
+      "environment": "Linux 服务器（公网 IP、开放 UDP 20000、Docker host 网络、裸机优先、建议邻近法兰克福/纽约/阿姆斯特丹/伦敦/东京）；Rust/Cargo 构建 jito-shredstream-proxy，solana-keygen，bincode，gRPC 客户端（Rust jito_protos 与 yellowstone-grpc-client 含 Deshred 支持，或 Python grpc + yellowstone）；访问门槛：Jito 需申请审批的密钥对白名单（beta 免费、无质押要求）、Shyft gRPC 套餐（199 美元/月起）、Triton 客户资格（约 2900 美元/月起，付费 beta，需其定制 Agave 验证者分支）。",
+      "example": "公开示例：以 PumpFun 公开程序 ID 6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P 作为账户过滤条件订阅预执行交易流，反序列化 entries 后按 8 字节判别器（如买入 66063d1201daebea、卖出 33e685a4017f83ad、创建 181ec828051c0777）区分意图，输出槽位号、条目数、交易数与签名/指令摘要；所得仅为意图信号，是否成交须以执行后数据确认，判别器须对照当前程序 IDL 校验。示例仅使用公开端点与公开程序 ID。",
+      "method": "对比并部署三条通道：(1) 自建 Jito shredstream-proxy——以 solana-keygen 生成密钥对申请白名单后，用 Cargo 或 Docker（host 网络）运行，开放 UDP 20000 接收 shreds 并经 gRPC 端口订阅 entries；(2) Shyft RabbitStream——沿用 Yellowstone gRPC 的 SubscribeRequest 交易过滤器、仅更换端点；(3) Triton SubscribeDeshred——同为 Yellowstone 客户端但调用 Deshred 方法。解析流程：bincode 反序列化 entries → 依 program_id 识别程序 → 以 8 字节指令判别器（Anchor SHA256）匹配 create/buy/sell 等意图 → 按 IDL 解码参数；生产架构为预执行信号检测 + Yellowstone 执行后确认对账双通道。",
+      "nameEn": "ShredStream: Pre-Execution Solana Transaction Streaming & Parsing",
+      "outputs": [
+        "反序列化后的 entries 与交易（签名、账户公钥、指令、槽位号）",
+        "按判别器解析出的程序级意图信号（如 create/buy/sell）",
+        "供预执行/执行后对账的意图记录与流式统计（条目数、交易数）"
+      ],
+      "summaryEn": "Covers access, deployment and parsing for three pre-execution Solana data channels (Jito ShredStream Proxy, Shyft RabbitStream, Triton Deshred): transaction intent (signatures, account pubkeys, instructions, slots) is seen before the validator executes the block, typically 100-500ms earlier than standard Yellowstone gRPC, for time-critical signal detection paired with post-execution confirmation and reconciliation.",
+      "exampleEn": "Public example: subscribe to the pre-execution stream filtered on the public PumpFun program ID 6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P, deserialize entries, classify intents via 8-byte discriminators (e.g., buy 66063d1201daebea, sell 33e685a4017f83ad, create 181ec828051c0777), and emit slot number, entry/transaction counts plus signature/instruction summaries; results are intent signals only — confirmation requires post-execution data, and discriminators must be verified against the current program IDL. The example uses public endpoints and public program IDs only.",
+      "summary": "面向时敏加密交易的三条 Solana 预执行数据通道（Jito ShredStream Proxy、Shyft RabbitStream、Triton Deshred）的接入、部署与解析方法：在验证者执行区块前获取交易意图（签名、账户公钥、指令、槽位），比标准 Yellowstone gRPC 通常早约 100-500 毫秒，用于信号预判，并与执行后数据配合做成交确认与对账。",
+      "outputsEn": [
+        "Deserialized entries and transactions (signatures, account pubkeys, instructions, slot numbers)",
+        "Program-level intent signals decoded via discriminators (e.g., create/buy/sell)",
+        "Intent records and stream statistics (entry and transaction counts) for pre- vs post-execution reconciliation"
+      ],
+      "id": "skill-a50c9e8a7e2b525c",
+      "author": "agiprolabs",
+      "originalName": "shredstream",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/shredstream/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/shredstream/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "evidenceQuotes": [
+        "Standard cross-validation randomly shuffles data, which creates lookahead bias. Walk-forward validation respects time ordering.",
+        "A model with 55% accuracy sounds good, but after 0.5% round-trip costs (slippage + fees), many signals become unprofitable."
+      ],
+      "name": "机器学习交易信号分类",
+      "environmentEn": "Python environment. Required: pandas, numpy, scikit-learn. Recommended: xgboost, lightgbm, shap. Installed via uv pip.",
+      "inputs": [
+        "价格或收益率序列（用于构建前瞻收益标签）",
+        "特征矩阵（技术指标、链上指标、成交量特征）",
+        "前瞻期、标签阈值、滚动窗口与间隔参数",
+        "交易成本假设（如50个基点往返成本）"
+      ],
+      "dependencies": [
+        "Python",
+        "pandas（必需）",
+        "numpy（必需）",
+        "scikit-learn（必需）",
+        "xgboost（推荐）",
+        "lightgbm（推荐）",
+        "shap（推荐）",
+        "uv（安装工具）"
+      ],
+      "notesEn": "Source-checked and execution-unverified: this directory records the documented method without running the code. Crypto-specific heuristics in the source (e.g., 30-day training windows often beating 6 months, optimal thresholds typically 0.60-0.75) are repository-author claims, not guarantees of profit; feature decay and transaction-cost erosion are explicitly noted as limitations. The referenced companion files (references/model_guide.md, references/validation_methods.md, scripts/train_classifier.py, scripts/walk_forward_backtest.py) are not contained in this file, so their actual contents remain an unverified data gap.",
+      "category": "quant",
+      "notes": "本条目经源文件核对、执行未验证：目录仅整理文档所述方法，未实际运行代码。文中加密货币相关经验结论（如30天训练窗口常优于6个月、最优阈值通常为0.60–0.75）为仓库作者的经验性陈述，不构成任何收益保证；特征随时间衰减、交易成本侵蚀信号利润被明确列为限制。文中引用的references/model_guide.md、references/validation_methods.md、scripts/train_classifier.py、scripts/walk_forward_backtest.md等配套文件未包含在本文件内，其实际内容属于未核验的数据缺口。",
+      "inputsEn": [
+        "Price or return series (for forward-return label construction)",
+        "Feature matrix (technical indicators, on-chain metrics, volume features)",
+        "Forward horizon, label threshold, walk-forward window and gap parameters",
+        "Transaction cost assumptions (e.g., 50 bps round-trip)"
+      ],
+      "tagsEn": [
+        "quant",
+        "machine-learning",
+        "signal-classification",
+        "XGBoost",
+        "LightGBM",
+        "walk-forward-validation",
+        "SHAP",
+        "threshold-optimization",
+        "crypto",
+        "transaction-costs"
+      ],
+      "dependenciesEn": [
+        "Python",
+        "pandas (required)",
+        "numpy (required)",
+        "scikit-learn (required)",
+        "xgboost (recommended)",
+        "lightgbm (recommended)",
+        "shap (recommended)",
+        "uv (installer)"
+      ],
+      "methodEn": "1) Build binary or multi-class labels from forward returns, dropping the neutral zone; 2) split data into time-ordered walk-forward windows with an embargo gap equal to the prediction horizon to prevent label leakage, explicitly rejecting random cross-validation; 3) train an XGBoost or LightGBM classifier per window and aggregate out-of-sample probability predictions; 4) calibrate raw probabilities with isotonic regression; 5) use SHAP TreeExplainer for global, local, and temporal feature importance; 6) search probability thresholds (0.50-0.85) to maximize profit factor instead of using the default 0.5; 7) evaluate with accuracy, precision, recall, F1, AUC, and profit factor, computing net returns after round-trip transaction costs; monitor feature decay and retrain when rolling metrics drop below baseline.",
+      "tags": [
+        "量化",
+        "机器学习",
+        "信号分类",
+        "XGBoost",
+        "LightGBM",
+        "滚动前推验证",
+        "SHAP",
+        "阈值优化",
+        "加密货币",
+        "交易成本"
+      ],
+      "environment": "Python环境；必需依赖：pandas、numpy、scikit-learn；推荐依赖：xgboost、lightgbm、shap；通过uv pip安装。",
+      "example": "以公开小时级价格序列为输入：设前瞻期24根K线、标签阈值1%生成涨/跌标签；采用720根训练/168根测试/步长24/间隔24的滚动窗口逐窗训练分类器；汇总全部样本外概率后，在0.50–0.85区间搜索使盈利因子最大的阈值；按50个基点往返成本假设（净收益=毛收益-0.005）评估信号净表现，并用SHAP汇总图展示前15个驱动特征。",
+      "method": "1) 将价格转为前瞻收益，超过+阈值记为涨、低于-阈值记为跌、中性区间剔除，形成二元或多类标签；2) 按时间顺序划分训练/测试窗口，训练与测试之间加入等于前瞻期的隔离间隔（embargo）以防标签泄露，禁止随机交叉验证；3) 每个窗口训练XGBoost或LightGBM分类器并汇总样本外概率预测；4) 用CalibratedClassifierCV（isotonic）校准原始概率；5) 用SHAP TreeExplainer输出全局/局部/时间维度特征重要性；6) 在0.50–0.85阈值区间搜索使盈利因子（毛利/毛损）最大化的概率阈值，而非默认0.5；7) 评估指标包括准确率、精确率、召回率、F1、AUC、盈利因子，并扣除往返交易成本计算净收益；同时监控特征衰减并在指标跌破基线时重训。",
+      "nameEn": "ML Trading Signal Classification",
+      "outputs": [
+        "二元或多类标签数组（中性区间记为NaN）",
+        "样本外概率预测汇总",
+        "最优概率阈值及对应盈利因子",
+        "SHAP全局与局部特征重要性及时间维度漂移",
+        "评估指标：准确率、精确率、召回率、F1、AUC、盈利因子及扣除成本后的净收益"
+      ],
+      "summaryEn": "A full workflow for classifying whether forward returns exceed a threshold using gradient-boosted trees (XGBoost/LightGBM): label creation from forward returns, time-ordered walk-forward validation, isotonic probability calibration, SHAP feature importance, profit-factor-based threshold optimization, and evaluation of signals net of transaction costs.",
+      "exampleEn": "Input a public hourly price series: create up/down labels with a 24-bar forward horizon and a 1% threshold; run walk-forward splits of 720 training bars, 168 test bars, step 24, gap 24, training a classifier per window; aggregate all out-of-sample probabilities and search 0.50-0.85 for the threshold maximizing profit factor; report net performance under a 50 bps round-trip cost assumption (net return = gross return - 0.005), and display the top 15 driving features with a SHAP summary plot.",
+      "summary": "使用梯度提升树（XGBoost/LightGBM）对资产未来一段时间收益方向进行分类预测的完整工作流：从前瞻收益标签构建、时间序列滚动前推（walk-forward）验证，到isotonic概率校准、SHAP特征重要性解释，以及基于盈利因子的概率阈值优化，并要求按扣除交易成本后的净收益评估信号。",
+      "outputsEn": [
+        "Binary or multi-class label arrays (neutral zone marked NaN)",
+        "Aggregated out-of-sample probability predictions",
+        "Optimal probability threshold with its profit factor",
+        "SHAP global and local feature importance, plus temporal importance drift",
+        "Evaluation metrics: accuracy, precision, recall, F1, AUC, profit factor, and net returns after costs"
+      ],
+      "id": "skill-98fd3264e7d9278b",
+      "author": "agiprolabs",
+      "originalName": "signal-classification",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/signal-classification/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/signal-classification/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "evidenceQuotes": [
+        "Estimate execution costs, model slippage curves from AMM mechanics and empirical quotes, and determine optimal trade sizes that keep costs within acceptable thresholds.",
+        "Fit a power-law model: `slippage_bps = a * trade_size^b`"
+      ],
+      "name": "滑点建模与执行成本估算",
+      "environmentEn": "Python (the repo ships scripts/slippage_curve.py and execution_cost.py); network access to the Jupiter Quote API for empirical slippage fitting; Solana DEX pool reserve/TVL data, which the document suggests companion skills such as liquidity-analysis can supply.",
+      "inputs": [
+        "目标交易规模（如以 SOL 计价的下单量）",
+        "AMM 池储备或池 TVL",
+        "目标 DEX 费率表（Raydium/Orca/Meteora/PumpFun）",
+        "Jupiter /quote 在多个规模下的报价（经验拟合时必需）",
+        "滑点容忍阈值（bps）与优先费档位"
+      ],
+      "dependencies": [
+        "Python 3（运行 scripts/slippage_curve.py、execution_cost.py）",
+        "Jupiter Quote API 网络访问（经验滑点测量）",
+        "Solana DEX 池储备/TVL 数据"
+      ],
+      "notesEn": "This entry is source-checked against the repository file text only; scripts were not executed and the Jupiter API was not called (execution-unverified). The empirical slippage curve requires live Jupiter quotes; if the endpoint is unavailable, only the closed-form constant-product approximation applies, and the CLMM section relies on an approximate concentration factor (5-50x per the document). The fee table and slippage-by-category ranges are repository-author approximations that may drift as DEX parameters change. MEV cost is a risk-range estimate (0-200 bps), not a deterministic value. This is an execution-cost estimation tool, not investment advice and not a guarantee of profit; missing data or failed access must be treated as a data gap, not as absence of risk.",
+      "category": "quant",
+      "notes": "本条目仅基于仓库文件文本核验（source-checked），未实际运行脚本或调用 Jupiter API（execution-unverified）。经验滑点曲线依赖实时 Jupiter 报价；若接口不可用，只能退回闭式恒定乘积近似，CLMM 部分依赖 concentration_factor 近似（文档经验值 5-50x）。费率表与按池 TVL 分类的滑点区间为仓库作者整理的近似值，可能随 DEX 参数调整而过期。MEV 成本为风险区间估计（0-200 bps）而非确定值。该技能是执行成本测算工具，不构成投资建议，不保证盈利；数据缺失或接口访问失败应视为数据缺口，而非无风险。",
+      "inputsEn": [
+        "Target trade size (order size, e.g., denominated in SOL)",
+        "AMM pool reserves or pool TVL",
+        "DEX fee schedule (Raydium/Orca/Meteora/PumpFun)",
+        "Jupiter /quote responses at multiple trade sizes (required for empirical fitting)",
+        "Slippage tolerance threshold (bps) and priority fee tier"
+      ],
+      "tagsEn": [
+        "execution cost",
+        "slippage",
+        "AMM",
+        "market microstructure",
+        "trade execution",
+        "Solana DeFi",
+        "order splitting"
+      ],
+      "dependenciesEn": [
+        "Python 3 (to run scripts/slippage_curve.py and execution_cost.py)",
+        "Network access to the Jupiter Quote API (empirical slippage measurement)",
+        "Solana DEX pool reserve/TVL data"
+      ],
+      "methodEn": "1) Compute constant-product price impact via price_impact = Δx/(x+Δx) (buy) or Δy/(y+Δy) (sell), with CLMM approximated via a concentration factor; 2) Layer DEX fees (document lists Raydium 0.25%, Orca 0.30%, Meteora 0.1-2.0%, PumpFun 1.0%), priority fee tiers and an MEV risk range (0-200 bps) into total_cost_bps; 3) Empirical measurement: query Jupiter /quote at sizes 0.01-50 SOL, compute bps slippage against the smallest size as a spot proxy, and fit slippage_bps = a * trade_size^b; 4) Invert the fitted curve for the max size q_max = (threshold_bps/a)^(1/b), then derive tranche count, per-tranche size and 2-10 second spacing, or a TWAP schedule; 5) Roundtrip cost = entry impact + exit impact + two-sided fees, giving the minimum favorable price move needed to break even.",
+      "tags": [
+        "执行成本",
+        "滑点",
+        "AMM",
+        "市场微观结构",
+        "交易执行",
+        "Solana DeFi",
+        "订单拆分"
+      ],
+      "environment": "Python（仓库自带 scripts/slippage_curve.py 与 execution_cost.py）；经验滑点拟合需可访问 Jupiter Quote API 的网络环境；需要 Solana DEX 池储备/TVL 数据，文档提示可由 liquidity-analysis 等配套技能提供。",
+      "example": "示例（文档自带公开数字，非真实交易）：对储备 x=100 SOL 的恒定乘积池买入 1 SOL，price_impact = 1/(100+1) ≈ 0.99%；若入场与出场各产生 200 bps 冲击且双边费用合计 50 bps，则往返成本约 450 bps，代币需上涨超过 4.5% 才能盈亏平衡。",
+      "method": "1) 用 price_impact = Δx/(x+Δx)（买入）或 Δy/(y+Δy)（卖出）计算恒定乘积池价格冲击，CLMM 按浓度因子近似折减；2) 叠加 DEX 费率（文档列示 Raydium 0.25%、Orca 0.30%、Meteora 0.1-2.0%、PumpFun 1.0%）、优先费档位与 MEV 风险区间（0-200 bps）得到 total_cost_bps；3) 经验测量：在 0.01-50 SOL 多个规模查询 Jupiter /quote，以最小规模作为现货代理计算 bps 滑点，拟合 slippage_bps = a * trade_size^b；4) 由滑点阈值反解最大下单规模 q_max = (threshold_bps/a)^(1/b)，据此确定分批笔数、每笔规模与间隔（2-10 秒）或 TWAP 方案；5) 往返成本 = 入场冲击 + 出场冲击 + 双边费用，得到盈亏平衡所需的最小有利价格变动。",
+      "nameEn": "Slippage Modeling (slippage-modeling)",
+      "outputs": [
+        "随规模变化的滑点曲线（幂律参数 a、b）",
+        "总执行成本（bps 与 SOL 计价）",
+        "往返盈亏平衡所需的最小有利价格变动",
+        "满足滑点阈值的最大单笔规模 q_max 与分批/TWAP 执行计划"
+      ],
+      "summaryEn": "An execution-cost estimation skill for token trading on Solana DEXs: derives price-impact formulas from constant-product AMM and CLMM mechanics, layers DEX fees, Solana priority fees and MEV risk into a total cost model, optionally fits an empirical power-law slippage curve from Jupiter quotes at multiple trade sizes, and outputs break-even moves, maximum order size under a slippage threshold, and tranche/TWAP execution plans.",
+      "exampleEn": "Example (from the document, public figures, not a live trade): buying 1 SOL worth of tokens against a constant-product pool with x=100 SOL reserves gives price_impact = 1/(100+1) ≈ 0.99%; if entry and exit each incur 200 bps impact plus 50 bps of total fees, roundtrip cost is about 450 bps and the token must rally more than 4.5% just to break even.",
+      "summary": "面向 Solana DEX 代币交易的执行成本测算技能：从恒定乘积 AMM 与 CLMM 机制推导价格冲击公式，叠加 DEX 费率、Solana 优先费与 MEV 风险构成总成本模型，并可用 Jupiter 多规模报价经验拟合幂律滑点曲线，输出盈亏平衡点、阈值内最大下单规模及分批/TWAP 执行方案。",
+      "outputsEn": [
+        "Slippage curve as a function of trade size (power-law parameters a, b)",
+        "Total execution cost (in bps and in SOL)",
+        "Minimum favorable price move required for roundtrip break-even",
+        "Max single-order size q_max under the slippage threshold plus a tranche/TWAP execution plan"
+      ],
+      "id": "skill-35da5fa87de47347",
+      "author": "agiprolabs",
+      "originalName": "slippage-modeling",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/slippage-modeling/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/slippage-modeling/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 216,
+      "skills": 219,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -16598,7 +16864,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "062f034599dcfb9d9b6b1e758cbe00994617b62e",
+      "commit": "6bff0f75605a7133ee90aa0b1b4076c488681aa8",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -16620,8 +16886,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--062f034599dcfb9d9b6b1e758cbe00994617b62e.zip",
-      "archiveSha256": "4467d523254ab2830720e1bdf87c53e40046487ecb827199ab1c711f5aacce01",
+      "archive": "Jeromelll--finskillhub-catalog--6bff0f75605a7133ee90aa0b1b4076c488681aa8.zip",
+      "archiveSha256": "7b17b324839cb3b9e52a284c3c4d5e4dcda03112e661bf9375d14015a4d983d9",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
