@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "6bff0f75605a7133ee90aa0b1b4076c488681aa8",
+      "commit": "470b8e01c19eb071cf8415f4f4fc7316accd240c",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/6bff0f75605a7133ee90aa0b1b4076c488681aa8/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/470b8e01c19eb071cf8415f4f4fc7316accd240c/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/6bff0f75605a7133ee90aa0b1b4076c488681aa8/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/470b8e01c19eb071cf8415f4f4fc7316accd240c/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "6bff0f75605a7133ee90aa0b1b4076c488681aa8",
+      "commit": "470b8e01c19eb071cf8415f4f4fc7316accd240c",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/6bff0f75605a7133ee90aa0b1b4076c488681aa8/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/470b8e01c19eb071cf8415f4f4fc7316accd240c/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/6bff0f75605a7133ee90aa0b1b4076c488681aa8/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/470b8e01c19eb071cf8415f4f4fc7316accd240c/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "6bff0f75605a7133ee90aa0b1b4076c488681aa8",
+      "commit": "470b8e01c19eb071cf8415f4f4fc7316accd240c",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/6bff0f75605a7133ee90aa0b1b4076c488681aa8/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/470b8e01c19eb071cf8415f4f4fc7316accd240c/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/6bff0f75605a7133ee90aa0b1b4076c488681aa8/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/470b8e01c19eb071cf8415f4f4fc7316accd240c/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -16633,11 +16633,272 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "outputsEn": [
+        "Wallet SOL and SPL token balances and holdings list (mint, amount, decimals, uiAmount)",
+        "Top holder addresses, amounts, and percentage of total supply (concentration)",
+        "Transaction status/confirmation, latest blockhash, slot, block data, priority fee estimates, account info"
+      ],
+      "nameEn": "Solana RPC Direct Blockchain Interaction",
+      "tagsEn": [
+        "Solana",
+        "on-chain data",
+        "JSON-RPC",
+        "token holdings",
+        "holder concentration",
+        "crypto asset research"
+      ],
+      "dependencies": [
+        "Python 3",
+        "httpx",
+        "Solana JSON-RPC 端点（公共 mainnet-beta 或 Helius/QuickNode/Alchemy/Triton/Shyft 等供应商）"
+      ],
+      "name": "Solana RPC 直连链上交互",
+      "environment": "Python 3 与 httpx；端点经 SOLANA_RPC_URL 环境变量配置（默认公共 mainnet-beta）。仓库列出 references/methods.md、references/error_handling.md、references/providers.md 与脚本 scripts/wallet_scanner.py、scripts/token_holders.py，但源文件未附其内容，需按仓库路径查找。公共端点免费但限流且不稳定；Helius/QuickNode/Alchemy/Triton/Shyft 为付费或限量供应商。",
+      "method": "以 HTTP POST 向 RPC 端点发送 JSON-RPC 请求。读取类方法包括 getBalance、getAccountInfo、getMultipleAccounts、getTokenAccountsByOwner、getTokenAccountBalance、getTokenLargestAccounts、getTokenSupply、getTransaction、getSignaturesForAddress、getSignatureStatuses、getSlot/getBlock/getLatestBlockhash、getProgramAccounts（必须加 dataSize/memcmp 过滤）与 getRecentPrioritizationFees；写入类包括 simulateTransaction、sendTransaction 及基于 getSignatureStatuses 的轮询确认；显式指定 commitment 级别（processed/confirmed/finalized）控制一致性，用 rpc_batch 在单次 HTTP 请求中合并多个调用， Lamports 除以 1e9 换算 SOL。",
+      "inputsEn": [
+        "Public wallet pubkey or token mint address (non-sensitive)",
+        "SOLANA_RPC_URL endpoint config (defaults to public mainnet-beta)",
+        "Optional: program pubkey, dataSize/memcmp filter params, transaction signature, slot, pagination cursor"
+      ],
+      "methodEn": "Send JSON-RPC requests over HTTP POST to a Solana endpoint. Read methods: getBalance, getAccountInfo, getMultipleAccounts, getTokenAccountsByOwner, getTokenAccountBalance, getTokenLargestAccounts, getTokenSupply, getTransaction, getSignaturesForAddress, getSignatureStatuses, getSlot/getBlock/getLatestBlockhash, getProgramAccounts (must use dataSize/memcmp filters), and getRecentPrioritizationFees. Write methods: simulateTransaction, sendTransaction, with polling-based confirmation via getSignatureStatuses. Set explicit commitment levels (processed/confirmed/finalized), batch multiple calls in one HTTP request via rpc_batch, and convert lamports to SOL by dividing by 1e9.",
+      "notesEn": "This entry is source-checked only: the code was not executed and RPC responses are unverified. The file explicitly warns that unfiltered getProgramAccounts can return millions of results and time out, that the public RPC must never be used for production trading, and that default commitment varies by provider so it must be set explicitly. Historical OHLCV, parsed transaction history, token metadata, real-time streaming, wallet PnL, and token risk scoring require external services (Birdeye, Helius, SolanaTracker, Yellowstone gRPC) not provided here and remain explicit data gaps. Transaction submission is an execution operation; research use should rely on read methods only. Examples use public, non-sensitive inputs.",
+      "tags": [
+        "Solana",
+        "链上数据",
+        "JSON-RPC",
+        "代币持仓",
+        "持有人集中度",
+        "加密资产研究"
+      ],
+      "example": "使用公开钱包地址调用 getTokenAccountsByOwner 枚举全部 SPL 代币账户，解析 mint、原始数量、decimals 与 uiAmount 并过滤零余额，得到钱包持仓清单；或对某代币 mint 先调 getTokenSupply 取总供应量，再调 getTokenLargestAccounts 计算 Top 20 持有人地址、数量及占总供应量百分比，形成集中度研究输入。",
+      "summary": "通过 Solana JSON-RPC 直接查询链上账户状态、SOL 与 SPL 代币余额、钱包持仓、Top 持有人集中度与交易状态，并涵盖交易构造/模拟/提交、优先费估算与批量调用，定位为高层 API（Birdeye、Helius 等）缺数据时的底层基础，可用于加密资产的链上持仓与集中度研究。",
+      "notes": "本条目仅基于源文件文本核对，代码未实际执行、RPC 返回未经验证，属来源已核对、执行未验证。文件明确警示：无过滤的 getProgramAccounts 可能返回数百万条结果并超时；公共 RPC 不应用于生产交易；commitment 默认值因供应商而异，必须显式指定。历史 OHLCV、解析交易历史、代币元数据、实时流、钱包盈亏与风险评分需依赖 Birdeye、Helius、SolanaTracker、Yellowstone gRPC 等外部服务，本技能不提供这些数据，属明确数据缺口。交易提交为执行性操作，研究用途应仅使用读取方法；示例仅使用公开、非敏感输入。",
+      "exampleEn": "Given a public wallet address, call getTokenAccountsByOwner to enumerate all SPL token accounts, parse mint, raw amount, decimals, and uiAmount, and filter zero balances to produce a holdings list; or for a token mint, first call getTokenSupply for total supply, then getTokenLargestAccounts to compute top-20 holder addresses, amounts, and percentage of total supply as concentration-research inputs.",
+      "category": "data",
+      "environmentEn": "Python 3 with httpx; endpoint configured via the SOLANA_RPC_URL env var (defaults to public mainnet-beta). The repo lists references/methods.md, references/error_handling.md, references/providers.md and scripts scripts/wallet_scanner.py, scripts/token_holders.py, but their contents are not included in the supplied file and must be located in the repository. The public endpoint is free but rate-limited and unreliable; Helius, QuickNode, Alchemy, Triton, and Shyft are paid or limited providers.",
+      "dependenciesEn": [
+        "Python 3",
+        "httpx",
+        "Solana JSON-RPC endpoint (public mainnet-beta or providers such as Helius, QuickNode, Alchemy, Triton, Shyft)"
+      ],
+      "summaryEn": "Query Solana account state, SOL and SPL token balances, wallet holdings, top-holder concentration, and transaction status directly via JSON-RPC; covers transaction building/simulation/submission, priority fee estimation, and batched calls as the low-level foundation when higher-level APIs lack data, suitable for on-chain holdings and concentration research on crypto assets.",
+      "evidenceQuotes": [
+        "Direct Solana blockchain interaction via JSON-RPC — account lookups, token balances, transaction submission, and program queries",
+        "Use Helius or QuickNode for development. Never use public RPC for production trading."
+      ],
+      "inputs": [
+        "公开钱包公钥或代币 mint 地址（非敏感）",
+        "SOLANA_RPC_URL 端点配置（默认公共 mainnet-beta）",
+        "可选：程序公钥、dataSize/memcmp 过滤参数、交易签名、slot、分页游标"
+      ],
+      "outputs": [
+        "钱包 SOL 与 SPL 代币余额及持仓清单（mint、数量、decimals、uiAmount）",
+        "Top 持有人地址、数量与占总供应量百分比（集中度）",
+        "交易状态/确认结果、最新 blockhash、slot、区块数据、优先费估算、账户信息"
+      ],
+      "id": "skill-71c4bc6a7ba04ec2",
+      "author": "agiprolabs",
+      "originalName": "solana-rpc",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/solana-rpc/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/solana-rpc/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "outputsEn": [
+        "Instruction data bytes and transaction structure with account role mapping",
+        "Priority fee estimate (median/75th percentile of recent slots)",
+        "Simulation result: program logs and compute units consumed",
+        "Parsed on-chain transaction JSON",
+        "Cause-and-fix mapping for common transaction errors"
+      ],
+      "nameEn": "Solana Transaction Building",
+      "tagsEn": [
+        "Solana",
+        "transaction building",
+        "priority fees",
+        "transaction simulation",
+        "versioned transactions",
+        "address lookup tables",
+        "DeFi execution",
+        "on-chain decoding"
+      ],
+      "dependencies": [
+        "Python 3 与 httpx、struct",
+        "Solana JSON-RPC 方法：getRecentPrioritizationFees、simulateTransaction、getTransaction、getLatestBlockhash",
+        "链上程序：System、SPL Token、ATA、Compute Budget（Jupiter 经 /swap-instructions 引用）",
+        "同仓库技能：solana-rpc、jupiter-api、dex-execution、mev-analysis、helius-api（仅引用，未随附）"
+      ],
+      "name": "Solana 交易构建",
+      "environment": "Python 3（httpx、struct）；Solana JSON-RPC 端点（安全清单要求先在 devnet 构建与测试）；引用同仓库技能 solana-rpc、jupiter-api、dex-execution、mev-analysis、helius-api（本文件仅引用，未随附其内容）。",
+      "method": "1) 按程序索引编码指令数据：System 转账=u32 小端 2 加 u64 小端 lamports，SPL Token 转账=字节 3 加 u64 小端数额，ATA 创建=空数据；2) 按 is_signer/is_writable 四象限确定账户角色并按序排列；3) 超过 1232 字节硬限制或约 20 个账户时改用 v0 版本化交易加地址查找表（ALT）；4) 经 Compute Budget 程序以 0x02 设置 CU 上限、0x03 设置 micro-lamports 单价，优先费=CU 上限×单价/1,000,000；5) 调用 getRecentPrioritizationFees 取近期 slot 的中位数或 75 分位估计优先费，拥堵时动态调整；6) 发送前用 simulateTransaction（base64、replaceRecentBlockhash=True）模拟并读取日志与 unitsConsumed；7) 按错误对照表诊断（BlockhashNotFound→取新 blockhash 重建、ProgramFailedToComplete→提高 CU 上限、TransactionTooLarge→用 ALT 或拆分交易等），必要时带退避重试；8) 用 getTransaction(jsonParsed, maxSupportedTransactionVersion=0) 解码链上交易。全程不签名、不自动提交。",
+      "inputsEn": [
+        "Solana JSON-RPC endpoint URL",
+        "Sender/recipient pubkeys and amount in lamports",
+        "SPL token mint and associated token account addresses",
+        "Latest blockhash",
+        "Account list for prioritization fee estimation",
+        "Base64-serialized transaction for simulation",
+        "Transaction signature (base58) for decoding"
+      ],
+      "methodEn": "1) Encode instruction data by program index: System transfer = u32 LE 2 plus u64 LE lamports; SPL Token transfer = byte 3 plus u64 LE amount; ATA creation = empty data. 2) Assign account roles via the is_signer/is_writable quadrants and order accounts accordingly. 3) Switch to v0 versioned transactions with Address Lookup Tables when exceeding the 1232-byte limit or ~20 accounts. 4) Set CU limit via Compute Budget instruction 0x02 and micro-lamport price via 0x03; priority_fee = compute_unit_limit * compute_unit_price / 1,000,000. 5) Call getRecentPrioritizationFees and use the median or 75th percentile of recent slots, adjusting dynamically during congestion. 6) Simulate with simulateTransaction (base64, replaceRecentBlockhash=True) and read logs and unitsConsumed before any send. 7) Diagnose via the error table (BlockhashNotFound -> refetch blockhash and rebuild; ProgramFailedToComplete -> raise CU limit; TransactionTooLarge -> use ALTs or split), retrying with backoff where appropriate. 8) Decode on-chain transactions via getTransaction(jsonParsed, maxSupportedTransactionVersion=0). Never signs and never auto-submits.",
+      "notesEn": "Source-checked from the supplied SKILL.md; execution-unverified. The file states scripts are demo-mode, never sign or submit real transactions, and require simulation first, no auto-signing, and devnet testing; however the in-file retry snippet includes a send path, so any submission requires explicit user confirmation and is outside the verified scope. Data gaps: priority fee estimates and simulation results depend on working RPC access — if getRecentPrioritizationFees or simulateTransaction calls fail, treat the data as unavailable, not as zero fees or no congestion; blockhashes expire in ~60-90 seconds; referenced companion skills (e.g., jupiter-api) are not supplied, so capabilities are as stated in this file only.",
+      "tags": [
+        "Solana",
+        "交易构建",
+        "优先费",
+        "交易模拟",
+        "版本化交易",
+        "地址查找表",
+        "DeFi 执行",
+        "链上解码"
+      ],
+      "example": "在 devnet 上构建一笔 SOL 转账（公开演示输入）：指令数据为 struct.pack('<I', 2) + struct.pack('<Q', lamports)，账户为发送方（签名者、可写）与接收方（可写）；随后调用 simulateTransaction 验证构建是否成功并读取消耗的计算单元，再按安全清单逐项人工确认后才会进入后续流程；对涉及代币的转账，先确认接收方 ATA 是否存在。",
+      "summary": "面向 Solana 的链上交易构建、检查与诊断工作流，覆盖指令编码、账户元角色、旧版与 v0 版本化交易（含地址查找表）、计算预算与优先费、simulateTransaction 模拟、常见错误对照与交易解码。明确限定为构建与分析用途。",
+      "notes": "本条目为来源核对（基于所提供的 SKILL.md），未经执行验证。文件自述脚本为演示模式、从不签名或提交真实交易，要求先模拟、绝不自动签名、devnet 先行；但文内重试示例含 send 路径，任何提交均须显式用户确认且不在已验证范围内。数据缺口：优先费估计与模拟结果依赖可用的 RPC 访问，若 getRecentPrioritizationFees 或 simulateTransaction 访问失败，应视为数据不可得，而非零费用或无拥堵；blockhash 约 60-90 秒过期；所引用的 jupiter-api 等配套技能内容未随附，能力以本文件为准。",
+      "exampleEn": "Build a devnet SOL transfer with public demo inputs: instruction data is struct.pack('<I', 2) + struct.pack('<Q', lamports) with accounts sender (signer, writable) and recipient (writable); then call simulateTransaction to confirm construction and read compute units consumed, and walk the safety checklist with explicit human confirmation before any later step. For token transfers, first verify the recipient ATA exists.",
+      "category": "operations",
+      "environmentEn": "Python 3 (httpx, struct); a Solana JSON-RPC endpoint (safety checklist requires building and testing on devnet first); references sibling skills solana-rpc, jupiter-api, dex-execution, mev-analysis, helius-api (cited only; their contents are not supplied in this file).",
+      "dependenciesEn": [
+        "Python 3 with httpx and struct",
+        "Solana JSON-RPC methods: getRecentPrioritizationFees, simulateTransaction, getTransaction, getLatestBlockhash",
+        "On-chain programs: System, SPL Token, ATA, Compute Budget (Jupiter referenced via /swap-instructions)",
+        "Sibling repository skills: solana-rpc, jupiter-api, dex-execution, mev-analysis, helius-api (cited only, not supplied)"
+      ],
+      "summaryEn": "A workflow for constructing, inspecting, and diagnosing Solana on-chain transactions: instruction encoding, account meta roles, legacy vs v0 versioned transactions with Address Lookup Tables, compute budget and priority fees, simulateTransaction simulation, error diagnosis, and transaction decoding. Explicitly scoped to construction and analysis only.",
+      "evidenceQuotes": [
+        "This skill is for transaction *construction* and *analysis* only. Scripts in this skill NEVER sign or submit real transactions. Always simulate before sending. Never auto-sign.",
+        "The hard limit is **1232 bytes** for the entire serialized transaction. This constrains how many instructions and accounts you can include."
+      ],
+      "inputs": [
+        "Solana JSON-RPC 端点 URL",
+        "发送方/接收方公钥与金额（lamports）",
+        "SPL 代币 mint 与关联代币账户地址",
+        "最新 blockhash",
+        "用于优先费估计的账户列表",
+        "待模拟的 base64 序列化交易",
+        "待解码的交易签名（base58）"
+      ],
+      "outputs": [
+        "指令数据字节与交易结构（含账户角色表）",
+        "优先费估计（近期 slot 中位数/75 分位）",
+        "模拟结果：程序日志与消耗计算单元",
+        "解析后的链上交易 JSON",
+        "常见错误的原因与修复对照"
+      ],
+      "id": "skill-ace469bb992e7493",
+      "author": "agiprolabs",
+      "originalName": "solana-tx-building",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/solana-tx-building/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/solana-tx-building/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "outputsEn": [
+        "Token metadata, liquidity pools, risk score (1-10) and risk factor list",
+        "OHLCV candles from 1-second to 1-month granularity with optional bundlers/holders/insiders/snipers overlays",
+        "Wallet PnL summary (realized, unrealized, totalInvested, winPercentage, etc.)",
+        "Holder lists and bundler/sniper detection results",
+        "Token search results filtered by 30+ filters"
+      ],
+      "nameEn": "SolanaTracker API On-Chain Token & Wallet Analytics",
+      "tagsEn": [
+        "on-chain data",
+        "Solana",
+        "token risk scoring",
+        "wallet PnL",
+        "OHLCV",
+        "holder analysis",
+        "crypto market research"
+      ],
+      "dependencies": [
+        "SolanaTracker Data API 付费订阅(约 €50/月起)",
+        "SolanaTracker dashboard 签发的 API key",
+        "Python 3 与 httpx",
+        "websockets(实时流,可选)",
+        "Raptor 自托管二进制(仅 swap 执行,见 raptor-dex 技能)"
+      ],
+      "name": "SolanaTracker API 链上代币与钱包分析",
+      "environment": "Python 3 环境:REST 调用使用 httpx,实时流可选 websockets 连接 wss://datastream.solanatracker.io(需 DataStream key)。硬依赖:SolanaTracker dashboard 签发的 API key,付费计划约 €50/月(200K 请求)起,€200/月为更高用量;Raptor 自托管聚合器在公开 beta 期免费、无速率限制,但其部署与执行文档在独立 raptor-dex 技能中。完整端点文档可按需抓取 docs.solanatracker.io/llms-full.txt;若无需付费鉴权,源文件建议快速查询可用 DexScreener 等替代源。",
+      "method": "工作流:1) 以 x-api-key 头调用 GET /tokens/{mint},读取风险评分(1-10,10 最安全)、风险因子(前十大持有人占比、mint/freeze authority 等)、流动性池与持有人摘要;2) 调用 GET /chart/{token}?type=1s&time_from=...&time_to=... 提取 1 秒至 1 个月的 OHLCV,可用 removeOutliers、marketCap、currency 参数,并叠加 /chart/{token}/bundlers、/holders、/insiders、/snipers 通道;3) 调用 GET /pnl/{wallet} 与 /pnl/{wallet}/{token},获取 realized、unrealized、totalInvested、winPercentage 等 PnL 汇总;4) 用 GET /tokens/{token}/holders/top 与 /tokens/{token}/bundlers 做持有人与捆绑者分析;5) 用 GET /search 以 minLiquidity、minRiskScore、market 等过滤器筛选代币。仓库脚本 token_analysis.py 与 wallet_pnl.py 被描述为上述流程的封装,但其实现未包含在本文件中。",
+      "inputsEn": [
+        "SolanaTracker API key (x-api-key header, paid subscription)",
+        "Target token mint address or pool address",
+        "Wallet address (PnL and holdings analysis)",
+        "Time-range parameters time_from/time_to (candle queries)",
+        "Search filter parameters (liquidity, market cap, risk score, market, etc.)"
+      ],
+      "methodEn": "Workflow: 1) Call GET /tokens/{mint} with an x-api-key header to read the risk score (1-10, 10 = safest per the provider), risk factors (top-10 holder share, mint/freeze authority, etc.), liquidity pools, and holder summary; 2) Call GET /chart/{token}?type=1s&time_from=...&time_to=... for OHLCV from 1-second to 1-month granularity, with removeOutliers, marketCap, and currency options, plus optional /chart/{token}/bundlers, /holders, /insiders, /snipers overlays; 3) Call GET /pnl/{wallet} and /pnl/{wallet}/{token} for PnL summaries (realized, unrealized, totalInvested, winPercentage, etc.); 4) Use GET /tokens/{token}/holders/top and /tokens/{token}/bundlers for holder and bundler analysis; 5) Use GET /search with filters such as minLiquidity, minRiskScore, and market to screen tokens. The repository scripts token_analysis.py and wallet_pnl.py are described as wrappers for these flows, but their implementations are not included in this file.",
+      "notesEn": "This entry was compiled by checking the repository source file; it is source-checked but execution-unverified, and actual scores and fields depend on the service's live responses. The risk score is a provider-computed heuristic from SolanaTracker and is not a guarantee of safety or profit. Swap execution (Raptor) is trading execution rather than a research workflow; this entry covers only the data and analytics portion, and execution deployment depends on the separate raptor-dex skill whose availability is unverified here. The implementations of the referenced scripts token_analysis.py and wallet_pnl.py are not included in this file and remain an explicit data gap; paid subscription tiers and Raptor beta status may change over time and should be confirmed with the provider.",
+      "tags": [
+        "链上数据",
+        "Solana",
+        "代币风险评分",
+        "钱包盈亏",
+        "OHLCV",
+        "持有人分析",
+        "加密市场研究"
+      ],
+      "example": "示例(公开数据、非敏感):给定某公开 Solana 代币 mint 地址,先调用 GET /tokens/{mint} 查看 risk.score 与风险因子(例如「Top 10 holders own 45%」级别为 warn、rugged 是否为 true),再用 GET /chart/{token}?type=1s 拉取指定时间窗的秒级K线,并对照 /chart/{token}/snipers 通道观察狙击者活动;随后对某公开钱包调用 GET /pnl/{wallet},读取 winPercentage、totalInvested 等汇总以刻画该地址交易风格。所有调用均针对公开链上地址,不含个人身份或账户凭证。",
+      "summary": "面向 Solana 链上市场的数据与研究技能:通过 SolanaTracker Data API(付费 API key)获取代币元数据与流动性池、1 秒级 OHLCV、钱包盈亏(PnL)与胜率、持有人分布、捆绑器/狙击者检测,以及基于 1-10 风险评分的代币风险评估;另含 30+ 过滤器的代币搜索与可选的 DataStream WebSocket 实时流。swap 执行(Raptor)部分仅作指向,其文档位于独立的 raptor-dex 技能。",
+      "notes": "本条目基于仓库源文件核对整理,属源文件级核对、未经实际运行验证;评分与字段以服务端实际返回为准。风险评分为 SolanaTracker 供应商计算的启发式指标,不构成安全性或盈利的保证。swap 执行(Raptor)属交易执行而非研究流程,本条目仅覆盖数据与分析部分,执行部署依赖独立 raptor-dex 技能,其可用性未经本目录验证。被引用脚本 token_analysis.py 与 wallet_pnl.py 的实现细节未随本文件提供,属于显式数据缺口;付费订阅额度与 Raptor beta 状态可能随时间变化,使用前需向服务方确认。",
+      "exampleEn": "Example (public, non-sensitive data): given a public Solana token mint address, first call GET /tokens/{mint} to inspect risk.score and risk factors (e.g., a 'Top 10 holders own 45%' entry at warn level, and whether rugged is true); then call GET /chart/{token}?type=1s for second-level candles over a chosen window and compare against the /chart/{token}/snipers overlay; finally call GET /pnl/{wallet} on a public wallet to read winPercentage, totalInvested, and related summaries to characterize that address's trading style. All calls target public on-chain addresses only, with no personal identity or account credentials.",
+      "category": "data",
+      "environmentEn": "Python 3 environment: REST calls use httpx, and optional live streaming uses websockets against wss://datastream.solanatracker.io (requires a DataStream key). Hard dependency: an API key issued from the SolanaTracker dashboard, with paid plans from about EUR 50/month (200K requests) and EUR 200/month for higher volume; the Raptor self-hosted aggregator is free during public beta with no rate limits, but its deployment and execution documentation sits in a separate raptor-dex skill. Full endpoint documentation can be fetched on demand from docs.solanatracker.io/llms-full.txt; for no-auth quick lookups the source file suggests alternatives such as DexScreener.",
+      "dependenciesEn": [
+        "Paid SolanaTracker Data API subscription (from about EUR 50/month)",
+        "API key issued from the SolanaTracker dashboard",
+        "Python 3 with httpx",
+        "websockets (optional, for live streaming)",
+        "Raptor self-hosted binary (only for swap execution; see the raptor-dex skill)"
+      ],
+      "summaryEn": "A data and research skill for the Solana on-chain market: uses the paid SolanaTracker Data API to fetch token metadata and liquidity pools, 1-second OHLCV candles, wallet PnL and win rate, holder distribution, bundler/sniper detection, and token risk assessment on a 1-10 provider score; also includes token search with 30+ filters and an optional DataStream WebSocket live feed. The swap-execution (Raptor) part is only referenced; its documentation lives in a separate raptor-dex skill.",
+      "evidenceQuotes": [
+        "Solana token data, PnL, risk scores, 1-second OHLCV, wallet analytics, and self-hosted swap execution via Raptor",
+        "sniper/insider concentration, developer holdings, bundler activity, top 10 holder %, mint/freeze authority, social presence, metadata completeness, liquidity.",
+        "Starting ~€50/mo (200K requests), €200/mo (higher volume), Enterprise custom"
+      ],
+      "inputs": [
+        "SolanaTracker API key(x-api-key 头,付费订阅)",
+        "目标代币 mint 地址或池地址",
+        "钱包地址(PnL 与持仓分析)",
+        "时间范围参数 time_from/time_to(K线查询)",
+        "搜索过滤参数(流动性、市值、风险分、市场等)"
+      ],
+      "outputs": [
+        "代币元数据、流动性池、风险评分(1-10)及风险因子列表",
+        "1 秒至 1 个月多周期 OHLCV,可叠加 bundlers/holders/insiders/snipers 通道",
+        "钱包 PnL 汇总(realized、unrealized、totalInvested、winPercentage 等)",
+        "持有人列表与捆绑器/狙击者检测结果",
+        "按 30+ 过滤器筛选的代币搜索结果"
+      ],
+      "id": "skill-42a6a94b1f76cb25",
+      "author": "agiprolabs",
+      "originalName": "solanatracker-api",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/solanatracker-api/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/solanatracker-api/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 219,
+      "skills": 222,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -16864,7 +17125,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "6bff0f75605a7133ee90aa0b1b4076c488681aa8",
+      "commit": "470b8e01c19eb071cf8415f4f4fc7316accd240c",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -16886,8 +17147,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--6bff0f75605a7133ee90aa0b1b4076c488681aa8.zip",
-      "archiveSha256": "7b17b324839cb3b9e52a284c3c4d5e4dcda03112e661bf9375d14015a4d983d9",
+      "archive": "Jeromelll--finskillhub-catalog--470b8e01c19eb071cf8415f4f4fc7316accd240c.zip",
+      "archiveSha256": "0cdc47bc03209e360d9e6cf3cf3a7cdae3a4748f834d15ad8117b909898555ff",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
