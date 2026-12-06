@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "470b8e01c19eb071cf8415f4f4fc7316accd240c",
+      "commit": "d1c77444814d8feba1259a6fc1bb68c29c9bf4fa",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/470b8e01c19eb071cf8415f4f4fc7316accd240c/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d1c77444814d8feba1259a6fc1bb68c29c9bf4fa/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/470b8e01c19eb071cf8415f4f4fc7316accd240c/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d1c77444814d8feba1259a6fc1bb68c29c9bf4fa/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "470b8e01c19eb071cf8415f4f4fc7316accd240c",
+      "commit": "d1c77444814d8feba1259a6fc1bb68c29c9bf4fa",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/470b8e01c19eb071cf8415f4f4fc7316accd240c/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d1c77444814d8feba1259a6fc1bb68c29c9bf4fa/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/470b8e01c19eb071cf8415f4f4fc7316accd240c/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d1c77444814d8feba1259a6fc1bb68c29c9bf4fa/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "470b8e01c19eb071cf8415f4f4fc7316accd240c",
+      "commit": "d1c77444814d8feba1259a6fc1bb68c29c9bf4fa",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/470b8e01c19eb071cf8415f4f4fc7316accd240c/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d1c77444814d8feba1259a6fc1bb68c29c9bf4fa/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/470b8e01c19eb071cf8415f4f4fc7316accd240c/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d1c77444814d8feba1259a6fc1bb68c29c9bf4fa/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -16894,11 +16894,273 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "exampleEn": "Using public data: feed BTC/USDT 1H OHLCV and compute EMA12/26, ATR(14), ADX, and a 20-bar volume SMA; enter when EMA12 crosses above EMA26 with a rising 26-EMA, volume above 1.5x its SMA, and ADX>20; stop at 2x ATR(14), take profit at 3x risk, chandelier trailing stop, 2% risk per trade, maximum 5 concurrent positions. The backtest reports out-of-sample Sharpe, profit factor, win rate, and max drawdown, compared against trend-following thresholds (Sharpe>1.0, PF>1.5, MDD<20%, win rate>35%) for a GO/REVIEW/NO-GO verdict.",
+      "dependenciesEn": [
+        "Python 3 with pandas",
+        "vectorbt (backtesting)",
+        "pandas-ta (technical indicators)",
+        "Referenced companion skills: position-sizing, risk-management, slippage-modeling, regime-detection, exit-strategies, feature-engineering (availability unverified)",
+        "Market data feed: OHLCV, volume, liquidity, holder counts"
+      ],
+      "name": "交易策略框架",
+      "notes": "本条目仅对来源文件做内容核对（source-checked），未实际执行脚本、回测或交易，回测与实盘结果无法由本目录验证。绩效阈值（如 Sharpe>1.0）为仓库作者设定的启发式标准，不构成任何收益保证；加密交易风险极高，策略可能亏损。源文件引用的配套技能、references/strategy_template.md、references/strategy_types.md 与两个脚本（define_strategy.py、strategy_scorecard.py）未出现在本次提供的文件中，其可用性为明确的数据缺口；无幸存者偏差处理且计入成本的历史行情数据是回测有效性的前提，缺失时结论不可靠。",
+      "inputsEn": [
+        "1H/4H OHLCV historical price and volume data",
+        "Indicator series: EMA12/26, ATR(14), ADX, 20-bar volume SMA",
+        "Token metadata: 24h volume, liquidity, token age in days, holder count",
+        "Market regime classification (e.g., crisis flag)",
+        "Strategy parameters: risk per trade, stop distance, max concurrent positions, daily loss and drawdown halt levels"
+      ],
+      "tags": [
+        "量化交易",
+        "策略回测",
+        "风险管理",
+        "加密货币",
+        "仓位管理",
+        "滚动验证"
+      ],
+      "notesEn": "This entry is source-checked only; no script, backtest, or trade was executed, and backtest or live results cannot be verified by this directory. Performance thresholds (e.g., Sharpe>1.0) are repository-author heuristics, not any profit guarantee; crypto trading is high risk and strategies can lose money. The companion skills, references/strategy_template.md, references/strategy_types.md, and the two scripts (define_strategy.py, strategy_scorecard.py) are cited in the source but not present in the supplied file — their availability is an explicit data gap. Survivorship-bias-free historical data with costs included is a prerequisite for valid backtests; without it, conclusions are unreliable.",
+      "outputs": [
+        "完整策略定义文档：假设、入场/退出规则、仓位与风险参数、过滤器、绩效标准",
+        "布尔型入场/退出信号与仓位规模计算",
+        "回测指标：样本内外 Sharpe、盈利因子、胜率、最大回撤、平均盈亏比",
+        "GO/REVIEW/NO-GO 策略评分卡与继续/复审/退役决定"
+      ],
+      "method": "生命周期八步法：(1) 假设——陈述可证伪的市场无效率；(2) 用标准模板完整定义（身份、假设、AND/OR 入场逻辑、五类退出机制——ATR 止损、风险倍数止盈、Chandelier 追踪止损、时间止损、信号退出——单笔 2% 风险、相关性敞口上限、15% 回撤熔断、过滤器、继续/复审/退役标准）；(3) vectorbt 回测，要求 ≥100 笔、70/30 walk-forward、计入滑点与手续费、报告样本内外指标；(4) 模拟盘 ≥2 周或 30 笔，与回测偏差 >25% 须排查；(5) 小资金实盘 ≥30 笔；(6) 按每周 25% 递增放大；(7) 每日/每周/每月监控 Sharpe、盈利因子、回撤；(8) 满足退役条件（滚动 30 日 Sharpe<0、连续 3 个亏损月、制度性变化）即停用。另按策略类型（趋势、均值回归、剥头皮）给出最低绩效阈值表。",
+      "environmentEn": "Python 3 with pandas; vectorbt for backtesting; pandas-ta for technical indicators. Requires a market data feed (1H/4H OHLCV, volume, liquidity, holder counts) and market regime classification. Referenced companion skills (position-sizing, risk-management, slippage-modeling, regime-detection, etc.) and files under references/ and scripts/ are cited but not verified in the supplied source.",
+      "inputs": [
+        "1H/4H OHLCV 历史行情数据",
+        "技术指标序列：EMA12/26、ATR(14)、ADX、20期成交量均线",
+        "代币元数据：24小时成交量、流动性、上线天数、持有人数",
+        "市场状态/制度分类（如危机状态判定）",
+        "策略参数：单笔风险比例、止损距离、并发持仓上限、日亏损与回撤熔断线"
+      ],
+      "example": "以公开数据为例：输入 BTC/USDT 1H OHLCV，计算 EMA12/26、ATR(14)、ADX 与 20 期成交量均线；当 EMA12 上穿 EMA26、26EMA 三期斜率为正、成交量高于均量 1.5 倍且 ADX>20 时入场；止损 2×ATR(14)，止盈 3 倍风险，Chandelier 追踪止损，单笔风险 2%，最大并发持仓 5。回测输出样本外 Sharpe、盈利因子、胜率、最大回撤，与趋势跟随阈值（Sharpe>1.0、PF>1.5、MDD<20%、胜率>35%）对比，得到 GO/REVIEW/NO-GO 结论。",
+      "methodEn": "Eight-stage lifecycle: (1) hypothesis — state a falsifiable market inefficiency; (2) full definition via the standard template (identity, hypothesis, AND/OR entry logic, five exit mechanisms — ATR stop, risk-multiple take profit, chandelier trailing stop, time stop, signal exit — 2% risk per trade, correlated exposure cap, 15% drawdown halt, filters, continue/review/retire criteria); (3) vectorbt backtest requiring at least 100 trades, 70/30 walk-forward, slippage and fees included, in-sample vs out-of-sample metrics; (4) paper trading for at least 2 weeks or 30 trades, investigating any deviation >25% from backtest; (5) small live trading for at least 30 trades; (6) scaling in 25% weekly increments; (7) daily/weekly/monthly monitoring of Sharpe, profit factor, and drawdown; (8) retirement when rolling 30-day Sharpe < 0, three consecutive losing months, or a regime shift occurs. Includes a minimum performance threshold table by strategy type (trend following, mean reversion, scalping).",
+      "outputsEn": [
+        "Complete strategy definition document: hypothesis, entry/exit rules, sizing and risk parameters, filters, performance criteria",
+        "Boolean entry/exit signals and position size calculations",
+        "Backtest metrics: in-sample and out-of-sample Sharpe, profit factor, win rate, max drawdown, average win/loss ratio",
+        "GO/REVIEW/NO-GO strategy scorecard and continue/review/retire decisions"
+      ],
+      "summary": "面向量化交易的标准化策略定义与管理模板：以可证伪的边缘假设、机器可测试的进出场规则、仓位规模计算、组合级风险参数与绩效门槛，将策略从假设、回测、模拟盘、小资金实盘到退役的完整生命周期文档化。示例侧重加密货币（Solana 生态），但模板本身可泛化到其他资产类别。",
+      "summaryEn": "A standardized template for defining, documenting, and managing trading strategies: falsifiable edge hypothesis, machine-testable entry/exit rules, position sizing, portfolio-level risk guardrails, and performance thresholds across a lifecycle from hypothesis through backtest, paper trading, small live sizing, scaling, monitoring, and retirement. Examples target crypto (Solana ecosystem); the template itself generalizes to other asset classes.",
+      "dependencies": [
+        "Python 3 与 pandas",
+        "vectorbt（回测）",
+        "pandas-ta（技术指标计算）",
+        "引用的配套技能：position-sizing、risk-management、slippage-modeling、regime-detection、exit-strategies、feature-engineering（存在性未验证）",
+        "行情数据源：OHLCV、成交量、流动性、持有人数"
+      ],
+      "environment": "Python 3 与 pandas；vectorbt 用于回测；pandas-ta 计算技术指标。需行情数据源（1H/4H OHLCV、成交量、流动性、持有人数）与市场状态分类。文中引用 position-sizing、risk-management、slippage-modeling、regime-detection 等配套技能及 references/ 与 scripts/ 下的文件，其在本目录中的存在与内容未经验证。",
+      "evidenceQuotes": [
+        "Standardized template for defining trading strategies with entry rules, exit rules, position sizing, risk parameters, and performance criteria",
+        "Use walk-forward validation (train on 70%, test on 30%)"
+      ],
+      "tagsEn": [
+        "quantitative-trading",
+        "backtesting",
+        "risk-management",
+        "crypto",
+        "position-sizing",
+        "walk-forward-validation"
+      ],
+      "nameEn": "Strategy Framework",
+      "category": "quant",
+      "id": "skill-a0fcce963cad6c37",
+      "author": "agiprolabs",
+      "originalName": "strategy-framework",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/strategy-framework/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/strategy-framework/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "exampleEn": "For any public token mint address: take the top 30 holders, trace each wallet's SOL funding sources via Helius parsed transactions and cluster by common funder; fetch early buy events, detect co-buy groups within the first 3 slots and the bundled-buy ratio; find reciprocal wash-trade pairs in the holder transfer graph; then compute the composite score from metrics (max cluster size, co-trade share, bundle ratio, unique funder ratio, transfer density, wash pair count), producing output like 'Sybil Risk: HIGH (72/100)' with component breakdown.",
+      "dependenciesEn": [
+        "Python 3 with the httpx library",
+        "Helius API key (free tier: 30 req/s)",
+        "SolanaTracker API key (bundler detection and holder lists)",
+        "Solana RPC URL",
+        "DexScreener (no auth)",
+        "Companion files references/clustering_methods.md, references/bundler_detection.md, scripts/detect_sybils.py, scripts/funding_tracer.py (not supplied with the source file; contents unverified)"
+      ],
+      "name": "Solana 代币女巫攻击检测",
+      "notes": "本条目已完成来源核对，但代码未实际执行，运行效果未验证。各阈值与权重为仓库作者的启发式设定，可能误报或漏报，不构成投资建议，也不预测价格。is_bundled 标志依赖 SolanaTracker 等外部 API 提供，若无法获取则捆绑相关指标无法计算，应作为明确数据缺口保留。文件引用的 references/clustering_methods.md、references/bundler_detection.md 与 scripts/ 目录下的脚本未随本次源文件提供，其内容未经核对，属数据缺口。",
+      "inputsEn": [
+        "Token mint address and top-holder wallet list",
+        "Helius parsed transaction/transfer history including nativeTransfers (API key required)",
+        "Early buy events with slot, amount, and bundle flag",
+        "Token transfer records among holders (for the directed graph)",
+        "Solana RPC data: getSignaturesForAddress, getTokenLargestAccounts",
+        "DexScreener token/pair reference data"
+      ],
+      "tags": [
+        "链上取证",
+        "女巫攻击检测",
+        "洗售交易识别",
+        "钱包聚类",
+        "Solana",
+        "代币尽调",
+        "捆绑交易"
+      ],
+      "notesEn": "Source-checked from the repository file but execution-unverified: the code has not been run. Thresholds and weights are repository-author heuristics that may produce false positives or false negatives; the output is not investment advice and not a price prediction. The is_bundled flag depends on external APIs such as SolanaTracker; if unavailable, bundle metrics cannot be computed and this remains an explicit data gap. The referenced files (references/clustering_methods.md, references/bundler_detection.md, scripts/detect_sybils.py, scripts/funding_tracer.py) were not supplied with this source file and remain unverified, which is an explicit data gap.",
+      "outputs": [
+        "按共同出资人聚类的资金集群列表",
+        "共交易钱包分组、捆绑买入比例与捆绑供应占比",
+        "洗售互惠交易对列表",
+        "各指标的健康/可疑/危险区间对照（独立出资人比率、集群规模、共交易得分、捆绑比例、转账密度、洗售对数）",
+        "复合女巫风险评分（0-100）、风险等级（LOW/MEDIUM/HIGH）及分项得分"
+      ],
+      "method": "五个检测模块加权合成 0-100 复合评分：(1) 资金来源回溯——对持有人钱包回溯 1-2 跳 SOL 转账，按共同出资人聚类，同一来源资助 3 个以上钱包即视为集群；(2) 共交易模式——按槽位窗口分组在相近时间买入的钱包；(3) 捆绑交易——统计早期买入中捆绑买入占比与捆绑供应占比；(4) 洗售检测——在持有人之间构建转账有向图，寻找互惠循环对（A→B 且 B→A）；(5) 创建者网络分析——追踪创建者钱包资助的其他钱包以识别内部人分发。权重示例：资金集群 25、共交易 20、捆绑比例 20、出资人多样性 15、内部转账密度 10、洗售对 10；评分 <30 为 LOW、<60 为 MEDIUM、≥60 为 HIGH。",
+      "environmentEn": "Python 3 (requires httpx); Helius API key (free tier: 30 requests/sec); SolanaTracker API key (bundler detection, holder lists, token metadata); a Solana RPC URL (getSignaturesForAddress, getTokenLargestAccounts); DexScreener needs no auth and serves only for cross-referencing. Requires network access to these external APIs.",
+      "inputs": [
+        "代币 mint 地址与前 N 大持有人钱包列表",
+        "Helius 解析后的转账/交易历史（含 nativeTransfers，需 API key）",
+        "早期买入事件（含槽位、金额、是否捆绑标志）",
+        "持有人之间的代币转账记录（构建有向图）",
+        "Solana RPC 数据：getSignaturesForAddress、getTokenLargestAccounts",
+        "DexScreener 代币/交易对基础数据（交叉参考）"
+      ],
+      "example": "以任意公开代币 mint 地址为例：取前 30 大持有人，逐一通过 Helius 解析交易回溯其 SOL 资金来源并按共同出资人聚类；获取早期买入事件，检测前 3 个槽位内的共买分组与捆绑买入比例；在持有人转账图中寻找互惠洗售对；最后汇总指标（最大集群规模、共交易占比、捆绑比例、独立出资人比率、转账密度、洗售对数量）计算复合评分，输出形如 'Sybil Risk: HIGH (72/100)' 的结果及各分项得分。",
+      "methodEn": "Five detection modules combined into a weighted 0-100 composite score: (1) funding source tracing — follow each holder wallet back 1-2 hops of SOL transfers and cluster by common funder (3+ wallets from one source = cluster); (2) co-trade patterns — group wallets buying within the same slot window; (3) bundled transactions — compute bundle ratio and bundled supply share among early buys; (4) wash trading — build a directed transfer graph among holders and find reciprocal pairs (A->B with B->A); (5) creator network analysis — trace wallets funded by the token creator to spot insider distribution. Example weights: funding cluster 25, co-trade 20, bundle ratio 20, unique funder 15, transfer density 10, wash trade 10; score <30 = LOW, <60 = MEDIUM, >=60 = HIGH.",
+      "outputsEn": [
+        "Funding clusters grouped by common funder",
+        "Co-trade wallet groups, bundle ratio, and bundled supply percentage",
+        "Reciprocal wash-trade pair list",
+        "Metric thresholds by healthy/suspicious/critical bands (unique funder ratio, cluster size, co-trade score, bundle ratio, transfer density, wash pairs)",
+        "Composite sybil risk score (0-100) with risk level (LOW/MEDIUM/HIGH) and component scores"
+      ],
+      "summary": "面向 Solana 代币市场的链上取证工作流：检测协同钱包集群、洗售交易、捆绑交易与虚假持仓膨胀，用于判断代币的持有人数与交易量反映真实需求还是制造出来的信号，并输出可量化的女巫风险评分。",
+      "summaryEn": "An on-chain forensics workflow for Solana token markets: detecting coordinated wallet clusters, wash trading, bundled transactions, and fake holder inflation to judge whether a token's holder count and volume reflect real demand or manufactured signals, with a quantified sybil risk score.",
+      "dependencies": [
+        "Python 3 与 httpx 库",
+        "Helius API key（免费层 30 请求/秒）",
+        "SolanaTracker API key（捆绑检测与持有人列表）",
+        "Solana RPC URL",
+        "DexScreener（无需鉴权）",
+        "配套文件 references/clustering_methods.md、references/bundler_detection.md、scripts/detect_sybils.py、scripts/funding_tracer.py（未随源文件提供，内容未核对）"
+      ],
+      "environment": "Python 3（依赖 httpx）；Helius API key（免费层限速 30 请求/秒）；SolanaTracker API key（捆绑检测、持有人列表、代币元数据）；Solana RPC URL（getSignaturesForAddress、getTokenLargestAccounts）；DexScreener 无需鉴权，仅作交叉参考。需可访问上述外部 API 的网络环境。",
+      "evidenceQuotes": [
+        "Sybil attacks in Solana token markets involve a single entity operating many wallets to create the illusion of organic activity.",
+        "A token showing 1,000 holders with 80% funded from 3 wallets is fundamentally different from one with 1,000 independently-funded holders. Sybil detection separates real demand from theater."
+      ],
+      "tagsEn": [
+        "on-chain-forensics",
+        "sybil-detection",
+        "wash-trading",
+        "wallet-clustering",
+        "solana",
+        "token-due-diligence",
+        "bundled-transactions"
+      ],
+      "nameEn": "Sybil Detection for Solana Tokens",
+      "category": "research",
+      "id": "skill-3a9841724fc42466",
+      "author": "agiprolabs",
+      "originalName": "sybil-detection",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/sybil-detection/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/sybil-detection/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "exampleEn": "Using public/synthetic data (e.g., public DexScreener quotes or 100 randomly generated bars): convert open/high/low/close/volume to float64 arrays, compute RSI(14), MACD(12,26,9), BBANDS(20,2,2) and ATR(14), then loop over the 61 pattern functions in talib.get_function_groups()['Pattern Recognition'] to count bullish (+100) and bearish (-100) pattern detections.",
+      "dependenciesEn": [
+        "TA-Lib C library (system-level, installed via brew/apt/source build)",
+        "TA-Lib Python package (imported as talib)",
+        "NumPy",
+        "pandas",
+        "Optional: pandas-ta and vectorbt; OHLCV data depends on external API skills such as Birdeye/DexScreener"
+      ],
+      "name": "TA-Lib 技术指标与K线形态扫描",
+      "notes": "本条目为源文件核对结果,未在目标环境实际执行验证。该技能本身不抓取行情数据,OHLCV 需由外部数据源(如 Birdeye/DexScreener 数据技能)提供,此为明确的数据依赖缺口;TA-Lib 对每个指标初始 lookback 期返回 NaN,必须过滤;低流动性代币数据的时间戳缺口需预先处理;24/7 加密市场无开收盘跳空,缺口型形态(如晨星/暮星)可靠性较低;加密相关提示为仓库作者的使用建议,不构成任何收益保证。",
+      "inputsEn": [
+        "OHLCV open/high/low/close and volume arrays as float64, sorted ascending by timestamp",
+        "Indicator parameters (e.g., RSI period, MACD fast/slow/signal periods, Bollinger band settings)",
+        "Optional: OHLCV data obtained via external API skills"
+      ],
+      "tags": [
+        "technical-analysis",
+        "TA-Lib",
+        "candlestick-patterns",
+        "indicators",
+        "python",
+        "crypto",
+        "quant"
+      ],
+      "notesEn": "This entry reflects source-file review only and has not been executed or verified in a target environment. The skill itself does not fetch market data; OHLCV must be supplied by an external source (e.g., Birdeye/DexScreener data skills), which remains an explicit data-dependency gap. TA-Lib returns NaN over each indicator's initial lookback period and must be filtered; timestamp gaps in low-liquidity token data must be handled before computation; on 24/7 crypto markets without session gaps, gap-based patterns (e.g., morning/evening star) are less reliable. Crypto-specific guidance is the repository author's usage advice, not a guarantee of returns.",
+      "outputs": [
+        "指标时间序列:RSI、MACD/信号/柱、布林带上中下轨、ATR、SAR、STOCH、OBV、AD 等",
+        "61 个K线形态检测数组(+100 看涨 / -100 看跌 / 0 无形态)",
+        "过滤 NaN lookback 后的有效指标序列与 TA-Lib 函数分组清单"
+      ],
+      "method": "将 OHLCV 数据转为 float64 NumPy 数组并按时间戳升序排序后,传入 talib 函数 API 或抽象 API:按重叠、动量、成交量、波动率等分组计算 RSI/MACD/BBANDS/ATR 等指标;遍历 61 个 CDL 形态函数,输出 +100(看涨)/-100(看跌)/0(无形态)的检测数组;过滤各指标初始 lookback 期的 NaN,并在缺少 TA-Lib C 库时回退到纯 Python 实现进行对比。",
+      "environmentEn": "Python environment; the system-level TA-Lib C library must be installed first (brew on macOS, apt-get on Ubuntu/Debian, or built from source), then the Python packages TA-Lib, NumPy and pandas; if the C library is missing, import talib raises ImportError, and the repository scripts include fallback logic without TA-Lib; optional integrations with pandas-ta, vectorbt, and Birdeye/DexScreener OHLCV data APIs.",
+      "inputs": [
+        "OHLCV 开盘/最高/最低/收盘价与成交量数组(float64,按时间戳升序)",
+        "指标参数(如 RSI 期数、MACD 快/慢/信号周期、布林带参数)",
+        "可选:由外部 API 技能获取的 OHLCV 数据"
+      ],
+      "example": "以公开/合成数据为例(如 DexScreener 公开行情或随机合成 100 根K线):将 open/high/low/close/volume 转为 float64 数组,计算 RSI(14)、MACD(12,26,9)、BBANDS(20,2,2)、ATR(14),再遍历 talib.get_function_groups()['Pattern Recognition'] 中的 61 个形态函数,统计看涨(+100)与看跌(-100)形态命中数量。",
+      "methodEn": "Convert OHLCV data to float64 NumPy arrays sorted ascending by timestamp, then pass them to talib's function or abstract API: compute indicators such as RSI/MACD/BBANDS/ATR across overlap, momentum, volume and volatility groups, and loop over all 61 CDL pattern functions that return +100 (bullish) / -100 (bearish) / 0 (none) detection arrays; filter NaN from each indicator's initial lookback period and fall back to pure-Python implementations for comparison when the TA-Lib C library is absent.",
+      "outputsEn": [
+        "Indicator time series: RSI, MACD/signal/histogram, Bollinger upper/middle/lower bands, ATR, SAR, STOCH, OBV, AD and others",
+        "Detection arrays for 61 candlestick patterns (+100 bullish / -100 bearish / 0 none)",
+        "Valid indicator series after NaN lookback filtering and TA-Lib function-group listings"
+      ],
+      "summary": "基于 C 库 TA-Lib 的 Python 封装(import 名为 talib),提供 150+ 技术指标函数与 61 个K线形态识别函数,面向大规模 OHLCV 数据的高性能指标计算与形态扫描;NumPy 原生输入输出,可作为 pandas-ta / vectorbt 的加速后端。",
+      "summaryEn": "Python wrapper over the C TA-Lib library (imported as talib) providing 150+ indicator functions and 61 candlestick pattern recognition functions for high-performance indicator computation and pattern scanning on large OHLCV datasets; NumPy-native I/O and usable as an accelerated backend for pandas-ta / vectorbt.",
+      "dependencies": [
+        "TA-Lib C 库(系统级,通过 brew/apt/源码安装)",
+        "TA-Lib Python 包(import 名为 talib)",
+        "NumPy",
+        "pandas",
+        "可选:pandas-ta、vectorbt;OHLCV 数据依赖 Birdeye/DexScreener 等外部 API 技能"
+      ],
+      "environment": "Python 环境;需先安装系统级 TA-Lib C 库(macOS 用 brew,Ubuntu/Debian 用 apt-get,或从源码编译),再安装 Python 包 TA-Lib、NumPy、pandas;若 C 库缺失,import talib 会抛 ImportError,仓库脚本含无 TA-Lib 的回退逻辑;可选集成 pandas-ta、vectorbt,以及 Birdeye/DexScreener 等 OHLCV 数据 API。",
+      "evidenceQuotes": [
+        "C-optimized technical analysis with 150+ functions and 61 candlestick pattern recognition functions via TA-Lib",
+        "TA-Lib returns `NaN` for the initial lookback period of each indicator."
+      ],
+      "tagsEn": [
+        "technical-analysis",
+        "TA-Lib",
+        "candlestick-patterns",
+        "indicators",
+        "python",
+        "crypto",
+        "quant"
+      ],
+      "nameEn": "TA-Lib Technical Indicators & Candlestick Pattern Scanning",
+      "category": "quant",
+      "id": "skill-e77d8ba7cfcd42ac",
+      "author": "agiprolabs",
+      "originalName": "ta-lib",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/ta-lib/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/ta-lib/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 222,
+      "skills": 225,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -17125,7 +17387,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "470b8e01c19eb071cf8415f4f4fc7316accd240c",
+      "commit": "d1c77444814d8feba1259a6fc1bb68c29c9bf4fa",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -17147,8 +17409,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--470b8e01c19eb071cf8415f4f4fc7316accd240c.zip",
-      "archiveSha256": "0cdc47bc03209e360d9e6cf3cf3a7cdae3a4748f834d15ad8117b909898555ff",
+      "archive": "Jeromelll--finskillhub-catalog--d1c77444814d8feba1259a6fc1bb68c29c9bf4fa.zip",
+      "archiveSha256": "24deb192cf39e3be5abcfca25eb1ff1fbdea51ce9000456c47155629a559fabc",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
