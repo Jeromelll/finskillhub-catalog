@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "d1c77444814d8feba1259a6fc1bb68c29c9bf4fa",
+      "commit": "5ebb04a17d7172a542ef0ceeb0cea68321834267",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d1c77444814d8feba1259a6fc1bb68c29c9bf4fa/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5ebb04a17d7172a542ef0ceeb0cea68321834267/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d1c77444814d8feba1259a6fc1bb68c29c9bf4fa/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5ebb04a17d7172a542ef0ceeb0cea68321834267/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "d1c77444814d8feba1259a6fc1bb68c29c9bf4fa",
+      "commit": "5ebb04a17d7172a542ef0ceeb0cea68321834267",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d1c77444814d8feba1259a6fc1bb68c29c9bf4fa/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5ebb04a17d7172a542ef0ceeb0cea68321834267/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d1c77444814d8feba1259a6fc1bb68c29c9bf4fa/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5ebb04a17d7172a542ef0ceeb0cea68321834267/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "d1c77444814d8feba1259a6fc1bb68c29c9bf4fa",
+      "commit": "5ebb04a17d7172a542ef0ceeb0cea68321834267",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d1c77444814d8feba1259a6fc1bb68c29c9bf4fa/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5ebb04a17d7172a542ef0ceeb0cea68321834267/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/d1c77444814d8feba1259a6fc1bb68c29c9bf4fa/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5ebb04a17d7172a542ef0ceeb0cea68321834267/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -17156,11 +17156,280 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "nameEn": "Tax Liability Tracking",
+      "dependenciesEn": [
+        "Python 3.10+ (core tracking uses stdlib only, no external dependencies)",
+        "Historical SOL/USD price source (missing data makes USD conversion unreliable — an explicit data gap)",
+        "Structured trade history records"
+      ],
+      "exampleEn": "Demo scenario (public illustrative data): buy 1,000,000 BONK at $0.00002 (total basis $20), then sell 800,000 at $0.000025 ($20 proceeds). Proportional cost basis yields a realized gain of $4.00, the remaining 200,000 tokens retain a $4.00 basis, and the ~35-day hold classifies as short-term; signals include 'taking full profit triggers $2.80 short-term liability' and 'long-term threshold in 330 days'. The repository's scripts/tax_tracker.py supports --demo for this scenario.",
+      "outputs": [
+        "每批次成本基础、已实现与未实现利得汇总",
+        "短期/长期利得分类及距长期阈值天数",
+        "Q1-Q4季度预估税款与累计已实现利得",
+        "税务感知信号（长期阈值倒计时、止盈税负、亏损收割、清洗交易警示）",
+        "税后损益视图与年初至今税务负债"
+      ],
+      "summary": "面向活跃加密交易者的实时税务负债分析：部分卖出时按比例分摊成本基础、区分已实现与未实现利得、按短期/长期分类，并生成税务感知交易信号与Q1-Q4季度税款预估，将税务后果纳入交易决策。",
+      "evidenceQuotes": [
+        "When you sell a portion of a position, the cost basis splits proportionally — it does not shift to zero for the remaining tokens.",
+        "The skill tracks SOL/USD rates at each event timestamp to compute USD-denominated gains."
+      ],
+      "inputsEn": [
+        "Structured trade history (timestamp, side, token, amount, price)",
+        "Historical SOL/USD prices for USD conversion at each event timestamp",
+        "Tax rate parameters (marginal federal bracket, state rate, long-term capital gains rate)",
+        "Accounting method choice (FIFO, LIFO, or specific identification)",
+        "Current token prices for signal generation"
+      ],
+      "inputs": [
+        "结构化交易历史（时间戳、买卖方向、代币、数量、单价）",
+        "历史SOL/USD价格（各事件时间戳的USD换算依据）",
+        "税率参数（联邦边际税率、州税率、长期资本利得税率）",
+        "会计方法选择（FIFO/LIFO/个别指定）",
+        "当前代币价格（信号生成用）"
+      ],
+      "dependencies": [
+        "Python 3.10+（核心跟踪仅用标准库，无外部依赖）",
+        "历史SOL/USD价格数据源（缺失时USD换算不可靠，为明确数据缺口）",
+        "结构化交易历史记录"
+      ],
+      "tags": [
+        "税务负债",
+        "成本基础",
+        "加密交易",
+        "资本利得",
+        "季度税款预估",
+        "税后损益"
+      ],
+      "environment": "Python 3.10+；核心跟踪仅依赖标准库（无外部依赖）。需要历史SOL/USD价格用于USD换算，以及结构化格式的交易历史（时间戳、方向、代币、数量、价格）。缺少SOL/USD历史价格或结构化交易记录时，USD计价损益与税款估算无法准确计算——这是明确的数据缺口，不得将其解读为无税务风险。",
+      "name": "税务负债跟踪",
+      "notes": "经来源核对、未执行验证：能力描述来自仓库文件，示例输出为文档声称值，未实际运行脚本复核。适用范围限于美国联邦与州税规则（暂不支持国际税务）；不处理质押奖励、空投或DeFi收益等收入事件（规划中）；清洗交易规则仅提示、不自动强制；代币间兑换按IRS指引视为卖出+买入两笔应税事件；不生成官方税表，仅用于跟踪与规划。文档明确声明所有税务数字仅供参考、不构成税务建议，申报前应由合格税务专业人士核实。作者为agipro（仓库作者框架），非投资人背书的官方技能。",
+      "outputsEn": [
+        "Per-lot cost basis with realized and unrealized gain summaries",
+        "Short-term/long-term classification with days to the long-term threshold",
+        "Q1-Q4 estimated tax projections and cumulative realized gains",
+        "Tax-aware signals (long-term countdown, profit-taking liability, loss harvesting, wash-sale warnings)",
+        "After-tax P&L view and year-to-date tax liability"
+      ],
+      "methodEn": "Create a separate tax lot for each buy with acquisition date and USD cost basis; on partial sells allocate cost basis proportionally (remaining tokens keep their original per-unit cost) and consume lots via FIFO, LIFO, or specific identification; classify realized gains as short-term or long-term by holding period and track days remaining to the one-year threshold; record SOL/USD rates at each taxable event timestamp to convert SOL-denominated trades into USD reporting terms; project quarterly estimated payments using progressive federal brackets plus a configurable state rate; generate signals (long-term threshold countdown, profit-taking liability, loss-harvesting opportunities, wash-sale warnings) that inform execute/defer decisions without blocking trades.",
+      "notesEn": "Source-checked and execution-unverified: capabilities are taken from the repository file, and the example outputs are the documentation's claimed values, not results of running the script. Scope is US federal and state rules only (no international tax support yet); staking rewards, airdrops, and DeFi yield as income events are not handled (planned); wash-sale rules are flagged but not automatically enforced; token-to-token swaps are treated as sell + buy (two taxable events) per IRS guidance; no official tax forms are generated — tracking and planning only. The documentation states outputs are for informational purposes only, not tax advice, and should be verified by a qualified tax professional before filing. Authored by agipro as a repository-author framework, not an investor-endorsed official skill.",
+      "method": "为每笔买入建立独立税务批次（lot），记录取得日期与USD成本基础；部分卖出时按比例分摊成本基础（不将剩余持仓视作零成本），卖出按FIFO、LIFO或个别指定消耗批次；依据持有期将已实现利得分为短期或长期，并跟踪距一年阈值的剩余天数；在每笔应税事件的时间戳记录SOL/USD汇率，将SOL计价交易换算为USD申报口径；用累进联邦税率加可配置州税率推算季度预估税款；基于批次状态生成长期阈值倒计时、止盈税负、亏损收割与清洗交易警示等信号，供执行/延迟决策参考（不拦截交易）。",
+      "summaryEn": "Real-time tax liability analysis for active crypto traders: proportional cost basis across partial sells, realized vs unrealized gain classification, short/long-term treatment, tax-aware trading signals, and quarterly estimated tax projections that feed tax consequences back into trading decisions.",
+      "category": "operations",
+      "example": "演示场景（公开示意数据）：以$0.00002买入1,000,000枚BONK（总成本$20），后以$0.000025卖出800,000枚（$20）。按比例成本基础计算：已实现利得$4.00，剩余200,000枚保留$4.00成本基础，持有约35天分类为短期；生成信号如'全额止盈触发$2.80短期税务负债'与'距长期持有阈值还有330天'。仓库内 scripts/tax_tracker.py 提供 --demo 运行该场景。",
+      "environmentEn": "Python 3.10+; core tracking uses the Python standard library only (no external dependencies). Requires historical SOL/USD prices for USD conversion and trade history in structured format (timestamp, side, token, amount, price). If historical SOL/USD prices or structured trade records are unavailable, USD-denominated gains and tax estimates cannot be computed accurately — this remains an explicit data gap and must not be interpreted as no tax exposure.",
+      "tagsEn": [
+        "tax liability",
+        "cost basis",
+        "crypto trading",
+        "capital gains",
+        "quarterly tax estimation",
+        "after-tax P&L"
+      ],
+      "id": "skill-708b17d12a063374",
+      "author": "agiprolabs",
+      "originalName": "tax-liability-tracking",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/tax-liability-tracking/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/tax-liability-tracking/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "nameEn": "Tax-Loss Harvesting (TLH) Analysis",
+      "dependenciesEn": [
+        "Python 3.10+",
+        "No external dependencies for core calculations (standard library)",
+        "Demo script scripts/harvest_scanner.py shipped in the repository",
+        "User-supplied portfolio and tax data (no market-data or tax-law data source bundled)"
+      ],
+      "exampleEn": "Uses synthetic public inputs: a position with cost basis 10,000, current value 6,500, bought 2025-08-15, quantity 500, gives an unrealized loss of -3,500; with a 35% marginal rate and 15 dollars each for sell and re-entry costs, net benefit = 3,500 x 0.35 - 30 = 1,195 dollars; a composite TLH score is computed with wash-sale risk 0 and offset efficiency 0.8. The output is the score and net-benefit figures used to rank harvesting priority.",
+      "outputs": [
+        "未实现亏损机会的四因子复合评分与排名",
+        "每笔机会的净收益测算（税负节省减交易与再入场成本）",
+        "61天虚售窗口内的持仓标记",
+        "年度3,000美元扣除使用额与亏损结转余额",
+        "年末收割计划：卖出订单与再入场日期建议"
+      ],
+      "summary": "面向加密资产组合的税务亏损收割工作流：按亏损规模、距长期持有阈值天数、虚售风险与可抵扣收益四个维度对未实现亏损机会评分排序，测算净收益（税负节省减交易与再入场成本），跟踪61天虚售窗口、每年3,000美元超额亏损扣除限额及无限期结转，并生成年末收割计划。技能自述仅为信息性分析、非税务建议，税法因辖区而异。",
+      "evidenceQuotes": [
+        "Identify, score, and plan tax-loss harvesting (TLH) opportunities across a crypto portfolio.",
+        "This skill provides informational analysis only. It is NOT tax advice.",
+        "The IRS has not explicitly ruled that the wash sale rule applies to cryptocurrency (as of 2025)."
+      ],
+      "inputsEn": [
+        "Per-lot portfolio data: cost basis, acquisition date, current market value, quantity",
+        "Tax parameters: marginal tax rate, filing status, prior-year loss carryforward",
+        "Year-to-date realized short-term and long-term gains/losses",
+        "Transaction cost estimates: fees, slippage, gas, and re-entry cost",
+        "Substitute/re-entry plans and correlation with the harvested asset (for wash-sale scoring)"
+      ],
+      "inputs": [
+        "每批次持仓数据：成本基础、取得日期、当前市值、数量",
+        "税务参数：边际税率、申报身份、上年结转亏损",
+        "年初至今已实现短期与长期损益",
+        "交易成本估算：手续费、滑点、gas 及再入场成本",
+        "替代资产持有/再入场计划及其与被收割资产的相关性"
+      ],
+      "dependencies": [
+        "Python 3.10+",
+        "核心计算无外部依赖（标准库实现）",
+        "仓库内演示脚本 scripts/harvest_scanner.py",
+        "用户提供的持仓与税务数据（技能不含行情或税法数据源）"
+      ],
+      "tags": [
+        "税务亏损收割",
+        "加密税务",
+        "虚售规则",
+        "亏损结转",
+        "年末税务规划",
+        "组合管理"
+      ],
+      "environment": "Python 3.10+；核心计算无外部依赖（标准库实现）；仓库内含演示脚本 harvest_scanner.py；本地运行，技能不含行情或税法数据源。",
+      "name": "税务亏损收割（TLH）分析",
+      "notes": "来源已核对，执行未验证：本条目仅基于仓库文件内容审核，公式与脚本未经实际运行或税务专业人士复核。技能明确声明仅提供信息性分析、非税务建议，税法因辖区而异且常变，使用前需咨询合格税务专业人士。方法学缺口：截至2025年IRS尚未明确虚售规则是否适用于加密货币，技能采用保守处理（视为适用）；包裹代币（如SOL与wSOL）是否构成'实质相同'存在不确定性。当前市值、边际税率、申报身份与上年结转均需用户提供，技能本身不含行情或税法数据源。该框架由仓库方 agipro 编写（MIT 许可），不代表任何投资者背书。",
+      "outputsEn": [
+        "Composite four-factor scores and ranking of unrealized-loss opportunities",
+        "Per-opportunity net-benefit figures (tax savings minus transaction and re-entry costs)",
+        "Flags for positions inside the 61-day wash-sale window",
+        "Annual $3,000 deduction usage and loss carryforward balance",
+        "Year-end harvesting plan with suggested sell orders and re-entry dates"
+      ],
+      "methodEn": "1) Compute per-lot unrealized loss (current value minus cost basis), days held, and days to the 365-day long-term threshold; 2) compute a four-factor composite score: magnitude (0.35), urgency (0.25), wash-sale safety (0.20), offset match (0.20); 3) net benefit = |loss| x marginal tax rate - (sell cost + re-entry cost), harvesting only when meaningfully positive; 4) wash-sale compliance: purchases of substantially identical securities 30 days before, on, or 30 days after the sale trigger risk, scored by correlation coefficient, with four strategies (wait 31 days, substitute asset, no re-entry, double-up) and their trade-offs; 5) carryforward: net short-term and long-term positions separately, deduct excess losses up to $3,000 per year, remainder carries forward indefinitely; 6) year-end use-it-or-lose-it: tally year-to-date realized gains/losses, prioritize same-type offsets, check the $3K cap and settlement timing.",
+      "notesEn": "Source-checked, execution-unverified: this entry was reviewed from repository files only; the formulas and scripts have not been run and have not been reviewed by a tax professional. The skill states it provides informational analysis only, not tax advice, and that tax rules vary by jurisdiction and change frequently; consult a qualified tax professional. Methodological gap: as of 2025 the IRS has not explicitly ruled that the wash sale rule applies to cryptocurrency, and the skill adopts conservative treatment as if it does; whether wrapped tokens (e.g., SOL vs wSOL) count as substantially identical remains uncertain. Current market values, marginal tax rate, filing status, and prior carryforward must be supplied by the user; no market-data or tax-law data source is bundled. The framework is authored by the repository (agipro, MIT license) and is not an endorsement by any investor.",
+      "method": "1) 逐批次计算未实现亏损（当前市值减成本基础）、已持有天数及距365天长期阈值天数；2) 计算四因子复合评分——亏损规模(0.35)、紧迫度(0.25)、虚售安全度(0.20)、抵扣匹配度(0.20)；3) 净收益=|亏损|×边际税率−(卖出成本+再入场成本)，仅当净收益显著为正才建议收割；4) 虚售合规：卖出日前后各30天（共61天窗口）内回购实质相同证券触发风险，以相关性系数作为风险评分，提供等待31天、替代资产、不再入场、加倍买入四种策略及权衡；5) 结转计算：短期与长期损益分别轧差，超额亏损按每年3,000美元扣除，余额无限期结转；6) 年末'用即失'流程：汇总年初至今已实现损益，优先同类型抵扣，检查3,000美元上限与结算时点。",
+      "summaryEn": "A tax-loss harvesting workflow for crypto portfolios: ranks unrealized-loss opportunities on four dimensions (loss magnitude, days to the long-term threshold, wash-sale risk, and available gains to offset), computes net benefit as tax savings minus transaction and re-entry costs, tracks the 61-day wash-sale window, the $3,000 annual excess-loss deduction limit with indefinite carryforward, and produces a year-end harvesting plan. The skill states it is informational analysis only, not tax advice.",
+      "category": "portfolio",
+      "example": "示例使用合成公开输入：某持仓成本基础10,000、当前市值6,500、2025-08-15买入、数量500，未实现亏损-3,500；设边际税率35%、卖出与再入场成本各15美元，净收益=3,500×0.35−30=1,195美元；以虚售风险0、抵扣匹配度0.8计算TLH复合评分并打印。输出为评分与净收益数值，用于排序收割优先级。",
+      "environmentEn": "Python 3.10+; no external dependencies for core calculations (standard library); the repository ships a demo script (harvest_scanner.py); runs locally, with no market-data or tax-law data source bundled.",
+      "tagsEn": [
+        "tax-loss harvesting",
+        "crypto tax",
+        "wash sale rule",
+        "loss carryforward",
+        "year-end tax planning",
+        "portfolio management"
+      ],
+      "id": "skill-c25771e94bb56c0f",
+      "author": "agiprolabs",
+      "originalName": "tax-loss-harvesting",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/tax-loss-harvesting/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/tax-loss-harvesting/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "nameEn": "Token Economics",
+      "dependenciesEn": [
+        "Python 3",
+        "CoinGecko / CoinMarketCap for supply, market cap and FDV data",
+        "DefiLlama for TVL, revenue and fees",
+        "Token Terminal and token.unlocks.app for unlock schedules and valuation metrics",
+        "On-chain data (vesting contract state, treasury balances)",
+        "Sibling skills: defillama-api, coingecko-api, token-holder-analysis, liquidity-analysis, risk-management, position-sizing"
+      ],
+      "exampleEn": "Inputs (public example parameters): token priced at $1, 400M circulating vs 1B total supply, 50M annual emissions, 5M average daily volume, team 20% / investors 25% / community 30%, 12-month cliff, 36-month vesting. Outputs: FDV/MCap of 2.5 (moderate dilution risk), net inflation of roughly 12.5% per year, a distribution quality grade of Good, and premium/discount versus peer FDV/revenue multiples.",
+      "outputs": [
+        "FDV/MCap稀释风险分级(低/中/高/极高)",
+        "净通胀率与12个月供应情景预测",
+        "解锁冲击评估(解锁量相对日均成交量的分级及预期波动区间)",
+        "分配质量评分(优秀/良好/中等/差)与红旗提示",
+        "P/E、P/S、NVT、MVRV估值指标及同业FDV倍数溢价/折价"
+      ],
+      "summary": "加密代币供应动态分析技能:通过FDV/市值比率评估稀释风险、净通胀率建模、解锁日程冲击分级、代币分配质量评分,并结合收入倍数(P/E、P/S)、NVT、MVRV与同业可比分析输出估值结论。",
+      "evidenceQuotes": [
+        "Token supply dynamics, vesting analysis, inflation modeling, and valuation frameworks for crypto tokens",
+        "Understanding these dynamics lets you estimate dilution risk, identify overvalued or undervalued tokens, and anticipate price-moving unlock events."
+      ],
+      "inputsEn": [
+        "Total supply and circulating supply",
+        "Current token price and average daily trading volume",
+        "Team/investor/advisor unlock and vesting schedules (cliff, linear/stepped vesting, TGE release)",
+        "Annual emission, fee-burn and buyback-burn parameters",
+        "Annualized protocol revenue, fees, TVL and on-chain holdings/treasury data",
+        "Peer token FDV, revenue, TVL and user data"
+      ],
+      "inputs": [
+        "总供应量与流通供应量",
+        "代币现价与日均成交量",
+        "团队/投资者/顾问解锁与归属日程(cliff、线性/阶梯归属、TGE释放比例)",
+        "年排放、费用销毁与回购销毁参数",
+        "协议年化收入、费用、TVL及链上持仓/国库数据",
+        "同业代本的FDV、收入、TVL、用户数据"
+      ],
+      "dependencies": [
+        "Python 3",
+        "CoinGecko / CoinMarketCap(供应量、市值、FDV数据)",
+        "DefiLlama(TVL、收入、费用)",
+        "Token Terminal与token.unlocks.app(解锁日程与估值指标)",
+        "链上数据(归属合约状态、国库余额)",
+        "同库技能:defillama-api、coingecko-api、token-holder-analysis、liquidity-analysis、risk-management、position-sizing"
+      ],
+      "tags": [
+        "代币经济学",
+        "供应分析",
+        "稀释风险",
+        "解锁日程",
+        "代币分配",
+        "加密估值",
+        "NVT",
+        "MVRV",
+        "可比分析"
+      ],
+      "environment": "Python 3环境;需网络访问CoinGecko、CoinMarketCap、DefiLlama、Token Terminal、token.unlocks.app及链上数据(归属合约状态、国库余额);依赖同仓库其他技能:defillama-api、coingecko-api、token-holder-analysis、liquidity-analysis、risk-management、position-sizing。仓库中列出的scripts/tokenomics_analyzer.py、scripts/supply_modeler.py与references文件仅在本源文件中被提及,内容未随源提供,未经核验。",
+      "name": "代币经济学",
+      "notes": "本条目仅基于所提供的SKILL.md源文件整理,属来源核验但未经执行验证;文中解锁冲击区间与估值倍数范围为经验性启发规则,不构成收益保证或投资建议。当解锁日程、协议收入或链上数据缺失或获取失败时,必须将其保留为明确的数据缺口,不得默认为零,也不得将数据缺失误读为无风险。加密资产市场波动极大,所有阈值(如NVT>100、MVRV>3.0)仅为历史经验参考。仓库脚本与参考文件内容未经核验,属数据缺口。",
+      "outputsEn": [
+        "FDV/MCap dilution risk grade (low/moderate/high/very high)",
+        "Net inflation rate and 12-month supply scenario projection",
+        "Unlock impact assessment (unlock size vs daily volume grade with expected drawdown ranges)",
+        "Distribution quality score (Excellent/Good/Moderate/Poor) with red-flag alerts",
+        "P/E, P/S, NVT, MVRV valuation metrics and peer FDV-multiple premium/discount"
+      ],
+      "methodEn": "Obtain total/circulating supply, price, volume and unlock/vesting schedules plus emission, burn and buyback parameters from sources such as CoinGecko; compute FDV/MCap ratio (1.0-1.5 low risk up to >5.0 very high) and net inflation rate = (emissions + unlocks + rewards - burns) / circulating supply; grade unlock impact by unlock size relative to average daily volume (<1x to >10x); score distribution quality from insider share, community share, cliff and vesting length; then value via P/E, P/S, NVT, MVRV and peer FDV/revenue and FDV/TVL multiple comparisons to yield premium/discount.",
+      "notesEn": "Compiled solely from the supplied SKILL.md; source-checked but execution-unverified. The unlock-impact ranges and valuation multiple ranges are heuristic rules of thumb, not profit guarantees or investment advice. When unlock schedules, protocol revenue or on-chain data are missing or retrieval fails, they must remain explicit data gaps, must not be defaulted to zero, and must not be read as absence of risk. Crypto markets are highly volatile and all thresholds (e.g., NVT > 100, MVRV > 3.0) are historical heuristics only. The repository scripts and reference files are named but their contents were not supplied, which is a data gap.",
+      "method": "从CoinGecko等数据源获取总供应量、流通量、价格、成交量与解锁/归属日程,以及排放、销毁、回购参数;计算FDV/MCap比率(1.0-1.5低风险至>5.0极高风险)与净通胀率=(排放+解锁+奖励-销毁)/流通量;按解锁量相对日均成交量之比(<1x至>10x)分级评估解锁冲击;以内部人占比、社区占比、cliff与归属期长度计算分配质量评分;最后用P/E、P/S、NVT、MVRV及同业FDV/收入、FDV/TVL倍数比较得出溢价/折价。",
+      "summaryEn": "Crypto token supply dynamics skill: assesses dilution risk via FDV/market-cap ratio, models net inflation, grades unlock-event impact, scores token distribution quality, and values tokens using revenue multiples (P/E, P/S), NVT, MVRV and peer comparable analysis.",
+      "category": "valuation",
+      "example": "输入(公开示例参数):代币价格1美元、流通量4亿、总量10亿、年排放5000万枚、日均成交量500万枚、团队20%/投资者25%/社区30%、cliff 12个月、归属36个月。输出:FDV/MCap=2.5(中等稀释风险)、净通胀率约12.5%/年、分配质量评分'良好'、以及相对同业FDV/收入倍数的溢价或折价百分比。",
+      "environmentEn": "Python 3 environment; requires network access to CoinGecko, CoinMarketCap, DefiLlama, Token Terminal, token.unlocks.app and on-chain data (vesting contract state, treasury balances); depends on sibling repository skills: defillama-api, coingecko-api, token-holder-analysis, liquidity-analysis, risk-management, position-sizing. The listed scripts tokenomics_analyzer.py and supply_modeler.py and the references files are only named in the source; their contents were not supplied and remain unverified.",
+      "tagsEn": [
+        "tokenomics",
+        "supply analysis",
+        "dilution risk",
+        "unlock schedules",
+        "token distribution",
+        "crypto valuation",
+        "NVT",
+        "MVRV",
+        "comparable analysis"
+      ],
+      "id": "skill-c1cd6d2992666e36",
+      "author": "agiprolabs",
+      "originalName": "token-economics",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/token-economics/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/token-economics/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 225,
+      "skills": 228,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -17387,7 +17656,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "d1c77444814d8feba1259a6fc1bb68c29c9bf4fa",
+      "commit": "5ebb04a17d7172a542ef0ceeb0cea68321834267",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -17409,8 +17678,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--d1c77444814d8feba1259a6fc1bb68c29c9bf4fa.zip",
-      "archiveSha256": "24deb192cf39e3be5abcfca25eb1ff1fbdea51ce9000456c47155629a559fabc",
+      "archive": "Jeromelll--finskillhub-catalog--5ebb04a17d7172a542ef0ceeb0cea68321834267.zip",
+      "archiveSha256": "2c05cdf9ba8daa5939d75d213c08be499e695fd61c0ce3cb0297c2d8f08f9688",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
