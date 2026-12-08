@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "5ebb04a17d7172a542ef0ceeb0cea68321834267",
+      "commit": "1830c3f301b9ec7978b34cf9d87ac93703b71550",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5ebb04a17d7172a542ef0ceeb0cea68321834267/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1830c3f301b9ec7978b34cf9d87ac93703b71550/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5ebb04a17d7172a542ef0ceeb0cea68321834267/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1830c3f301b9ec7978b34cf9d87ac93703b71550/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "5ebb04a17d7172a542ef0ceeb0cea68321834267",
+      "commit": "1830c3f301b9ec7978b34cf9d87ac93703b71550",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5ebb04a17d7172a542ef0ceeb0cea68321834267/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1830c3f301b9ec7978b34cf9d87ac93703b71550/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5ebb04a17d7172a542ef0ceeb0cea68321834267/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1830c3f301b9ec7978b34cf9d87ac93703b71550/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "5ebb04a17d7172a542ef0ceeb0cea68321834267",
+      "commit": "1830c3f301b9ec7978b34cf9d87ac93703b71550",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5ebb04a17d7172a542ef0ceeb0cea68321834267/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1830c3f301b9ec7978b34cf9d87ac93703b71550/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5ebb04a17d7172a542ef0ceeb0cea68321834267/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1830c3f301b9ec7978b34cf9d87ac93703b71550/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -17425,11 +17425,277 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "category": "quant",
+      "outputs": [
+        "Top 1/5/10/20持有人占比",
+        "基尼系数、HHI、Nakamoto系数",
+        "捆绑买入/狙击者/开发者持仓及权限风险标记",
+        "LOW/MODERATE/HIGH/EXTREME风险分级报告",
+        "多代币集中度扫描结果（concentration_scanner.py）"
+      ],
+      "tags": [
+        "代币持仓",
+        "集中度分析",
+        "基尼系数",
+        "HHI",
+        "Nakamoto系数",
+        "Solana",
+        "链上数据",
+        "交易前风险筛查"
+      ],
+      "evidenceQuotes": [
+        "Token holder distribution, concentration metrics, insider detection, and supply analysis for Solana tokens",
+        "This is a critical pre-trade safety check — high concentration means a few wallets can crash the price."
+      ],
+      "summary": "面向Solana代币的链上持仓分布与集中度分析工作流：用Top-N持有人占比、基尼系数、HHI与Nakamoto系数衡量筹码集中程度，并结合首发买家留存、狙击者持仓、开发者钱包余额及mint/freeze权限识别捆绑买入与内幕风险，输出LOW/MODERATE/HIGH/EXTREME四级风险分级，定位为交易前安全检查。",
+      "summaryEn": "An on-chain workflow for Solana token holder distribution: measures concentration via Top-N holder share, Gini coefficient, HHI, and Nakamoto coefficient, and screens insider patterns (bundlers, snipers, developer wallet retention, mint/freeze authority) to output a LOW/MODERATE/HIGH/EXTREME risk grade positioned as a pre-trade safety check.",
+      "dependenciesEn": [
+        "Python 3",
+        "httpx",
+        "Solana RPC / Helius DAS API (API key required)",
+        "SolanaTracker API (API key required)",
+        "Birdeye API (API key required)"
+      ],
+      "methodEn": "Step 1: fetch top 20-100 holders, total supply, and security fields via Solana RPC (getTokenLargestAccounts, getTokenSupply), Helius DAS, SolanaTracker holders/top, and Birdeye token_security. Step 2: exclude DEX pools, token program vaults, bridge escrow, and burn addresses. Step 3: compute Top 1/5/10/20 percentages, Gini, HHI, and Nakamoto coefficient (minimum holders controlling 51% of supply), grading against thresholds (Top 10 >80% = EXTREME, >50% = HIGH). Step 4: measure early-buyer retention and sniper concentration, flag creatorBalance, mintAuthority, and freezeAuthority, and assemble a risk report.",
+      "outputsEn": [
+        "Top 1/5/10/20 holder percentages",
+        "Gini coefficient, HHI, Nakamoto coefficient",
+        "Bundler/sniper/developer-holding and authority risk flags",
+        "LOW/MODERATE/HIGH/EXTREME risk classification report",
+        "Multi-token concentration scan results (concentration_scanner.py)"
+      ],
+      "inputsEn": [
+        "Solana token mint address",
+        "Holder data (Solana RPC getTokenLargestAccounts / Helius DAS / SolanaTracker top holders)",
+        "Total supply (getTokenSupply or Birdeye security endpoint)",
+        "First-buyers data (SolanaTracker)",
+        "Birdeye token_security fields (top 10%, creatorBalance, mintAuthority, freezeAuthority)",
+        "API keys: HELIUS_API_KEY, SOLANATRACKER_API_KEY, Birdeye key"
+      ],
+      "exampleEn": "Example (public inputs): given a Solana token mint address, call getTokenLargestAccounts for the top 20 holders and getTokenSupply for total supply, exclude Raydium/Orca pool addresses, then compute Top 10 share, Gini, and Nakamoto coefficient; pull SolanaTracker first-buyers data for early-buyer retention and sniper share, producing a summary such as \"Top 10 = 62% → HIGH, Gini 0.88, Nakamoto 3, creator holds 12% of supply\".",
+      "nameEn": "Solana Token Holder Concentration Analysis",
+      "tagsEn": [
+        "token holders",
+        "concentration analysis",
+        "Gini coefficient",
+        "HHI",
+        "Nakamoto coefficient",
+        "Solana",
+        "on-chain data",
+        "pre-trade risk screening"
+      ],
+      "environmentEn": "Python 3 with httpx; requires HELIUS_API_KEY (or Solana RPC key), SOLANATRACKER_API_KEY, and a Birdeye API key; network access to mainnet.helius-rpc.com and data.solanatracker.io. The repository also ships references/ docs and scripts/ (analyze_holders.py, concentration_scanner.py).",
+      "example": "示例（公开输入）：给定一个Solana代币mint地址，调用getTokenLargestAccounts获取前20名持有人、getTokenSupply获取总供给，剔除Raydium/Orca池地址后计算Top 10占比、基尼系数与Nakamoto系数；再取SolanaTracker首发买家数据统计早期买家仍持仓比例与狙击者持仓占比，输出形如“Top 10 = 62% → HIGH，Gini 0.88，Nakamoto 3，creator持有12%供给”的集中度与风险摘要。",
+      "notesEn": "Source-checked but execution-unverified: this entry is static code and methodology; actual results depend on valid API keys, endpoint availability, and upkeep of the KNOWN_PROGRAMS exclusion list. Solana-only coverage. If missing keys or failed access make holder, creator balance, or first-buyer data unavailable, that is an explicit data gap and must not be read as low concentration or no risk. The Gini low-risk threshold is inconsistent between sections (<0.6 vs <0.7) and must be chosen explicitly; all risk thresholds are repository-author heuristics, not regulatory standards. Output is research reference only, not investment advice or a profit guarantee.",
+      "environment": "Python 3与httpx库；需要HELIUS_API_KEY（或Solana RPC密钥）、SOLANATRACKER_API_KEY与Birdeye API密钥；网络可访问mainnet.helius-rpc.com与data.solanatracker.io。仓库另附references/文档与scripts/脚本（analyze_holders.py、concentration_scanner.py）。",
+      "name": "Solana代币持有人集中度分析",
+      "notes": "来源已核验但未执行验证：本条目为静态代码与方法描述，实际结果取决于API密钥有效性、端点可用性与KNOWN_PROGRAMS排除名单的持续维护。仅覆盖Solana生态。若缺少密钥或接口访问失败导致持有人、creator balance或首发买家数据不可得，应记为明确的数据缺口，不得据此判定集中度低或无风险。文中Gini低风险阈值在两处不一致（<0.6与<0.7），使用时需自选并说明；全部风险阈值为仓库作者的经验规则而非监管标准。输出仅供研究参考，不构成投资建议或任何盈利保证。",
+      "method": "第一步通过Solana RPC（getTokenLargestAccounts、getTokenSupply）、Helius DAS、SolanaTracker holders/top与Birdeye token_security获取前20–100名持有人、总供给及安全字段；第二步剔除DEX池、代币程序金库、桥托管与销毁地址等非个人持有人账户；第三步计算Top 1/5/10/20占比、基尼系数、HHI与Nakamoto系数（控制51%供给所需最少持有人数），并按阈值表分级（如Top 10 >80%为EXTREME、>50%为HIGH）；第四步对首发买家统计仍持仓比例与狙击者持仓占比，检查creatorBalance、mintAuthority、freezeAuthority生成风险标记，汇总为风险报告。",
+      "inputs": [
+        "Solana代币mint地址",
+        "持有人数据（Solana RPC getTokenLargestAccounts / Helius DAS / SolanaTracker top holders）",
+        "总供给量（getTokenSupply或Birdeye安全接口）",
+        "首发买家数据（SolanaTracker first-buyers）",
+        "Birdeye token_security字段（top 10%、creatorBalance、mintAuthority、freezeAuthority）",
+        "API密钥：HELIUS_API_KEY、SOLANATRACKER_API_KEY、Birdeye key"
+      ],
+      "dependencies": [
+        "Python 3",
+        "httpx",
+        "Solana RPC / Helius DAS API（需API密钥）",
+        "SolanaTracker API（需API密钥）",
+        "Birdeye API（需API密钥）"
+      ],
+      "id": "skill-f588961f1f162617",
+      "author": "agiprolabs",
+      "originalName": "token-holder-analysis",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/token-holder-analysis/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/token-holder-analysis/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "category": "operations",
+      "outputs": [
+        "借贷平衡的日记账分录(含日期与备忘标签审计线索)",
+        "损益表(收入减费用)",
+        "资产负债表(资产=负债+权益校验)",
+        "经营/投资/筹资现金流量表",
+        "按 FIFO 计算的已实现收益与各持仓成本基础",
+        "交易口径与税务口径盈亏的区分视图"
+      ],
+      "tags": [
+        "复式记账",
+        "交易运营",
+        "损益表",
+        "资产负债表",
+        "现金流量表",
+        "成本基础",
+        "FIFO",
+        "税务盈亏"
+      ],
+      "evidenceQuotes": [
+        "Every transaction records equal debits and credits. Debits increase asset and expense accounts; credits increase liability, income, and equity accounts.",
+        "The ledger in `scripts/trading_ledger.py` tracks realized gains using FIFO by default."
+      ],
+      "summary": "面向交易运营的复式记账技能:为每笔买入、卖出、代币互换、手续费、质押收益、空投与 LP 收入记录借贷平衡分录,并生成损益表、资产负债表与现金流量表;区分交易盈亏(市值重估)与税务盈亏(已实现收益),为税务申报与费用分析提供审计线索。",
+      "summaryEn": "Double-entry bookkeeping for trading operations: records balanced debit/credit journal entries for buys, sells, swaps, fees, staking rewards, airdrops and LP income, then generates P&L statements, balance sheets and cash flow reports; separates trading P&L (mark-to-market) from tax P&L (realized gains) to support tax preparation and fee analysis.",
+      "dependenciesEn": [
+        "Python 3.10+",
+        "Bundled script scripts/trading_ledger.py (standard library only, no third-party packages)",
+        "Bundled reference file references/planned_features.md (full chart of accounts and worked examples)"
+      ],
+      "methodEn": "Build a chart of accounts (assets/liabilities/income/expenses/equity) and record every transaction as equal debits and credits, so imbalance exposes errors. Buys debit token holdings plus gas fees; sells remove the sold portion's cost basis FIFO and credit realized gains; partial closes pro-rate cost basis; airdrops are recognized as income at fair value on receipt. Aggregate into a P&L statement (income minus expenses), a balance sheet checked against Assets = Liabilities + Equity, and an operating/investing/financing cash flow statement; overlay mark-to-market valuations on open positions for trading-basis P&L.",
+      "outputsEn": [
+        "Balanced journal entries with dated, memo-tagged audit trail",
+        "P&L statement (income minus expenses)",
+        "Balance sheet with Assets = Liabilities + Equity check",
+        "Operating/investing/financing cash flow statement",
+        "FIFO-based realized gains and per-holding cost basis",
+        "Separate trading-basis and tax-basis P&L views"
+      ],
+      "inputsEn": [
+        "Transaction flows (token, quantity, amounts and fees for buys/sells/swaps)",
+        "Gas and priority fee records",
+        "Staking deposits and staking rewards",
+        "Airdrops valued at receipt",
+        "LP positions and LP fee income",
+        "Funding and withdrawal records",
+        "Reporting period and base ledger currency"
+      ],
+      "exampleEn": "Using public sample parameters: fund 50 SOL; buy 100,000 BONK for 0.5 SOL (0.001 SOL gas fee); sell for 0.8 SOL realizing a 0.3 SOL gain; record a 0.05 SOL staking reward; then run python scripts/trading_ledger.py --demo to print a full month of P&L, balance sheet and cash flow reports, with the assets-minus-equity check balanced to zero.",
+      "nameEn": "Trade Accounting",
+      "tagsEn": [
+        "double-entry bookkeeping",
+        "trading operations",
+        "P&L statement",
+        "balance sheet",
+        "cash flow",
+        "cost basis",
+        "FIFO",
+        "tax P&L"
+      ],
+      "environmentEn": "Python 3.10+; the ledger uses only the Python standard library with no external dependencies. Bundled repository files: scripts/trading_ledger.py (with --demo mode) and references/planned_features.md (full chart of accounts and FIFO vs average cost worked examples).",
+      "example": "使用公开示例参数:注资 50 SOL;以 0.5 SOL 买入 10 万 BONK(0.001 SOL 燃气费);以 0.8 SOL 卖出,确认 0.3 SOL 已实现收益;记录 0.05 SOL 质押收益;随后运行 python scripts/trading_ledger.py --demo,输出一整月交易活动的损益表、资产负债表与现金流量表,并校验资产与权益差额为零。",
+      "notesEn": "Source-checked, execution-unverified: journal entry rules and report formats follow the documentation verbatim; the full implementations in scripts/trading_ledger.py and references/planned_features.md were not executed in this review and are cited rather than tested behavior. The tax P&L cost basis method is jurisdiction-dependent (FIFO/LIFO/specific ID) and must be chosen per local rules; the source explicitly states this is not tax, legal, or financial advice and that cryptocurrency tax treatment varies by jurisdiction — consult a qualified tax professional or CPA.",
+      "environment": "Python 3.10+;账本仅使用标准库,无外部依赖。仓库附带 scripts/trading_ledger.py(含 --demo 演示模式)与 references/planned_features.md(完整科目表与 FIFO/平均成本对比示例)。",
+      "name": "交易记账",
+      "notes": "本条目经来源核对、未执行验证:借贷规则与报告格式均以文档原文为准,scripts/trading_ledger.py 与 references/planned_features.md 的完整实现未在本次审阅中运行,其内容为文档引用而非已验证代码行为。税务盈亏的成本基础方法因司法辖区而异(FIFO/LIFO/特定识别),需按当地规则选择;原文明确声明本技能不构成税务、法律或投资建议,税务处理应咨询合资格会计师,加密资产税务待遇随辖区变化频繁。",
+      "method": "建立科目表(资产/负债/收入/费用/权益),每笔交易记录等额借贷分录,借贷不平即暴露错误;买入计入代币持仓与燃气费,卖出按 FIFO 移除已售部分成本基础并确认已实现收益,部分平仓按比例结转成本;空投按接收时公允价值计入收入;汇总生成损益表(收入-费用)、资产负债表(资产=负债+权益校验)与经营/投资/筹资三段式现金流量表,并可叠加持仓市值重估得出交易口径盈亏。",
+      "inputs": [
+        "交易流水(买入/卖出/互换的币种、数量、金额与手续费)",
+        "燃气费与优先费记录",
+        "质押存款与质押收益",
+        "空投及其接收时估值",
+        "LP 持仓与 LP 手续费收入",
+        "注资与提现记录",
+        "记账期间与基础记账货币"
+      ],
+      "dependencies": [
+        "Python 3.10+",
+        "仓库自带脚本 scripts/trading_ledger.py(仅标准库,无第三方依赖)",
+        "仓库参考文件 references/planned_features.md(完整科目表与示例)"
+      ],
+      "id": "skill-803d75a73f16929b",
+      "author": "agiprolabs",
+      "originalName": "trade-accounting",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/trade-accounting/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/trade-accounting/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "category": "portfolio",
+      "outputs": [
+        "分策略胜率与盈亏比（profit factor）统计",
+        "按入场小时的盈亏分布",
+        "行为红旗清单：报复交易、亏损后加码、砍盈扛亏、FOMO",
+        "日/周/月复盘清单，含对持续亏损策略的淘汰考量"
+      ],
+      "tags": [
+        "交易日志",
+        "行为分析",
+        "绩效归因",
+        "交易复盘",
+        "加密交易",
+        "风险纪律"
+      ],
+      "evidenceQuotes": [
+        "Structured trade journaling for systematic improvement. Log every trade with context, review performance at multiple cadences, detect behavioral patterns that destroy edge, and attribute returns to specific strategies.",
+        "This skill provides tools for trade record-keeping and performance analysis. It does not provide financial advice, trading recommendations, or guarantee any trading outcomes."
+      ],
+      "summary": "面向系统化改进的结构化交易日志工作流：逐笔记录入场上下文与出场结果，按日/周/月三种节奏复盘，检测报复性交易、FOMO追单、砍盈利扛亏损、亏损后加码等破坏优势的行为模式，并按策略标签对收益做归因。示例以加密货币交易（SOL 等）为主。",
+      "summaryEn": "A structured trade-journaling workflow for systematic improvement: log each trade with entry context and exit outcome, review at daily/weekly/monthly cadences, detect edge-destroying behavioral patterns such as revenge trading, FOMO entries, cutting winners/riding losers, and post-loss size escalation, and attribute returns by strategy tag. Examples are crypto-oriented (SOL, etc.).",
+      "dependenciesEn": [
+        "Python 3 standard library only (json, datetime, argparse, collections)",
+        "Repository CLI scripts scripts/trade_logger.py and scripts/journal_analyzer.py (with demo mode)"
+      ],
+      "methodEn": "Core is a trade record with written pre-entry rationale (entry/exit timestamps, prices, sizes, strategy tags, setup-quality rating, P&L, hold time, emotional state, lessons), stored as primary JSON with CSV export; Python functions compute win rate by strategy (minimum 5-trade sample), P&L by entry hour, and profit factor by grouping key; behavioral rules flag re-entry within 15 minutes of a losing exit as revenge trading, size increase above 1.5x after a loss as tilt, average win hold time below average loss hold time as cutting winners/riding losers, and vague rationale or setup quality under 5/10 as FOMO; supports partial exits/scaled entries via parent-child records, plus rationale templates and daily/weekly/monthly review checklists.",
+      "outputsEn": [
+        "Win rate and profit factor statistics by strategy",
+        "P&L distribution by entry hour",
+        "Behavioral red-flag lists: revenge trades, post-loss size escalation, cutting winners/riding losers, FOMO",
+        "Daily/weekly/monthly review checklists, including consistently losing strategies flagged for possible removal"
+      ],
+      "inputsEn": [
+        "Per-trade records: entry/exit timestamps, prices, sizes, direction",
+        "Strategy tags (momentum-breakout, range-fade, event-driven, etc.)",
+        "Pre-entry written rationale and setup-quality rating",
+        "Exit outcomes: P&L, hold time, emotional state, lessons, and partial-exit records"
+      ],
+      "exampleEn": "Example record: SOL long entered 2025-03-10 14:30 UTC at 142.50 for 5 SOL, strategy tag momentum-breakout, pre-entry rationale about breaking above the 4h resistance at 141.80 with volume; exited 16:45 at 146.20 for +0.648 SOL (+2.60%), 135-minute hold, emotional state calm, lesson that patience through the pullback paid off. Records like this feed win-rate-by-strategy and revenge-trade-flag outputs.",
+      "nameEn": "Trade Journal",
+      "tagsEn": [
+        "trade-journaling",
+        "behavioral-analysis",
+        "performance-attribution",
+        "post-trade-review",
+        "crypto-trading",
+        "risk-discipline"
+      ],
+      "environmentEn": "Python 3 with standard library only (json, datetime, argparse, collections); no third-party packages needed. The repository ships CLI scripts scripts/trade_logger.py and scripts/journal_analyzer.py (with demo mode) and two reference documents; only SKILL.md was reviewed here and scripts were not executed.",
+      "example": "示例记录：SOL 多单，2025-03-10 14:30 UTC 以 142.50 买入 5 SOL，策略标签 momentum-breakout，入场前理由为“突破4小时阻力位141.80且放量”，16:45 以 146.20 平仓，盈亏 +0.648 SOL（+2.60%），持仓135分钟，情绪状态 calm，教训“扛过143.0的首次回调获得回报”。基于此类记录可输出分策略胜率、报复交易清单等。",
+      "notesEn": "This entry is source-checked from the repository file but execution-unverified: scripts and referenced documents were not run here. Output quality depends entirely on honest, complete self-logged data; missing rationale, emotional-state, or timestamp fields degrades behavioral detection, and win-rate statistics require at least 5 trades per strategy. The full 18-field schema lives in the unreviewed references/record_format.md. The file's own disclaimer states it is for record-keeping and personal review only, is not financial advice, and guarantees no trading outcomes.",
+      "environment": "Python 3，仅标准库（json、datetime、argparse、collections），无需安装第三方包；仓库附带命令行脚本 scripts/trade_logger.py 与 scripts/journal_analyzer.py（含 demo 模式）及 references/ 下两份参考文档（本次仅核查 SKILL.md，未实际执行脚本）。",
+      "name": "交易日志",
+      "notes": "本条目基于仓库源文件核查整理，脚本与引用文档未在目录内实际执行验证（source-checked, execution-unverified）。分析质量完全依赖用户如实、完整的自记录数据：缺漏理由、情绪或时间戳字段会削弱行为检测；胜率统计要求每策略至少5笔样本；18字段完整模式记载于未核查的 references/record_format.md。文件自带免责声明：仅用于记录与个人复盘，不构成投资建议，不保证任何交易结果。",
+      "method": "以含入场前书面理由的交易记录为核心（入场/出场时间戳、价格、数量、策略标签、setup质量评分、盈亏、持仓时长、情绪状态、教训），JSON为主存储、CSV导出；用Python函数计算分策略胜率（每策略至少5笔样本）、按入场小时的盈亏分布、按分组的盈亏比（profit factor）；行为检测规则包括：亏损出场后15分钟内再入场判为报复交易、亏损后仓位放大超过1.5倍判为上头（tilt）、盈利单平均持仓时长低于亏损单判为砍盈扛亏、理由含糊或setup自评低于5/10判为FOMO；支持部分出场/分批入场的父子记录，并配有入场理由模板与日/周/月复盘清单。",
+      "inputs": [
+        "逐笔交易记录：入场/出场时间戳、价格、数量、方向",
+        "策略标签（momentum-breakout、range-fade、event-driven 等）",
+        "入场前书面理由与 setup 质量评分",
+        "出场结果：盈亏、持仓时长、情绪状态、教训，以及部分出场记录"
+      ],
+      "dependencies": [
+        "Python 3 标准库（json、datetime、argparse、collections）",
+        "仓库自带 CLI 脚本 scripts/trade_logger.py 与 scripts/journal_analyzer.py（含 demo 模式）"
+      ],
+      "id": "skill-3afaeba3e192ccd5",
+      "author": "agiprolabs",
+      "originalName": "trade-journal",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/trade-journal/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/trade-journal/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 228,
+      "skills": 231,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -17656,7 +17922,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "5ebb04a17d7172a542ef0ceeb0cea68321834267",
+      "commit": "1830c3f301b9ec7978b34cf9d87ac93703b71550",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -17678,8 +17944,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--5ebb04a17d7172a542ef0ceeb0cea68321834267.zip",
-      "archiveSha256": "2c05cdf9ba8daa5939d75d213c08be499e695fd61c0ce3cb0297c2d8f08f9688",
+      "archive": "Jeromelll--finskillhub-catalog--1830c3f301b9ec7978b34cf9d87ac93703b71550.zip",
+      "archiveSha256": "625c5f4d2c484cb6e41b66da2fb3f3462d2704fa273b827601ca99b699d622dc",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
