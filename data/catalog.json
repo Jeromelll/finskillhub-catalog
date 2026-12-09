@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "1830c3f301b9ec7978b34cf9d87ac93703b71550",
+      "commit": "98386a59e162fd4666f17d15fddbb085d735f10d",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1830c3f301b9ec7978b34cf9d87ac93703b71550/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1830c3f301b9ec7978b34cf9d87ac93703b71550/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "1830c3f301b9ec7978b34cf9d87ac93703b71550",
+      "commit": "98386a59e162fd4666f17d15fddbb085d735f10d",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1830c3f301b9ec7978b34cf9d87ac93703b71550/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1830c3f301b9ec7978b34cf9d87ac93703b71550/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "1830c3f301b9ec7978b34cf9d87ac93703b71550",
+      "commit": "98386a59e162fd4666f17d15fddbb085d735f10d",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1830c3f301b9ec7978b34cf9d87ac93703b71550/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1830c3f301b9ec7978b34cf9d87ac93703b71550/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -17691,11 +17691,277 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "tagsEn": [
+        "trading charts",
+        "candlestick",
+        "equity curve",
+        "drawdown analysis",
+        "return distribution",
+        "correlation heatmap",
+        "data visualization",
+        "performance reporting"
+      ],
+      "inputs": [
+        "带 DatetimeIndex 的 OHLCV DataFrame（Open/High/Low/Close/Volume 列）",
+        "权益曲线 pd.Series（组合价值时间序列）",
+        "收益率序列或收益率 DataFrame（用于分布图与相关性矩阵）",
+        "交易记录 DataFrame（entries：date/price/side；exits：date/price/pnl）"
+      ],
+      "name": "交易可视化",
+      "outputsEn": [
+        "Candlestick charts with addplot moving-average overlays and volume, exported as PNG/SVG",
+        "Equity curve with drawdown panel",
+        "Return distribution histogram with normal fit and VaR 95% line",
+        "Correlation heatmap with per-cell annotations",
+        "Price chart with entry/exit markers colored by PnL",
+        "Interactive HTML charts via plotly",
+        "Multi-chart performance report with summary statistics"
+      ],
+      "nameEn": "Trading Visualization",
+      "outputs": [
+        "K线图（含均线 addplot 叠加与成交量），导出 PNG/SVG",
+        "权益曲线+回撤双面板图",
+        "收益分布直方图（正态拟合与 VaR 95% 竖线）",
+        "带逐格注释的相关性热力图",
+        "带进出场标记的价格图（按盈亏着色）",
+        "plotly 可交互 HTML 图表",
+        "多图绩效报告（含汇总统计）"
+      ],
+      "methodEn": "Three tracks: (1) mplfinance plots candlesticks directly from a DatetimeIndex OHLCV DataFrame, overlays EMA20/EMA50 via make_addplot, and customizes dark market colors and volume colors with make_mpf_style; (2) matplotlib builds shared-x multi-panel GridSpec layouts (height ratios like [3,1,1]); drawdown is computed with cummax and shaded via fill_between; return histograms overlay a stats.norm.pdf normal fit and a VaR 95% vertical line at returns.quantile(0.05); correlation matrices use imshow with RdYlGn colormap (-1 to 1) and per-cell value annotations; entries/exits are scatter markers colored by PnL; (3) plotly go.Candlestick exports interactive HTML. A consistent dark_background theme and trading color scheme (bull green #00ff88, bear red #ff4444, etc.) is applied; export to PNG (dpi=150), SVG, or HTML.",
+      "environmentEn": "Python environment; install mplfinance, matplotlib, and plotly via uv pip, with pandas, numpy, and scipy as additional dependencies; supports inline Jupyter display (plt.show) and export to PNG/SVG/HTML. Examples use public market data such as a Token/SOL 15-minute series. The skill bundles reference docs and scripts (chart_recipes.md, styling_guide.md, chart_generator.py, performance_report.py).",
+      "notes": "本条目基于所提供的 SKILL.md 源文件审阅收录（source-checked），未实际执行代码验证（execution-unverified）。技能不包含行情数据获取功能，需自备 OHLCV、权益与交易记录数据；若数据缺失，相应图表无法生成，这属于明确的数据缺口，不应被解读为'无风险'或'无事件'。图表仅用于研究与汇报，不构成投资建议，亦不保证任何收益；分布图中的 VaR 为历史分位数近似。所引用的 references/ 与 scripts/ 文件未包含在本次提供的源文件中，未独立核验。该技能为仓库作者编写的框架，非任何投资者官方认可技能。",
+      "dependenciesEn": [
+        "Python 3 environment",
+        "mplfinance (candlesticks)",
+        "matplotlib (equity/drawdown/distribution/heatmap/markers)",
+        "plotly (interactive HTML)",
+        "pandas",
+        "numpy",
+        "scipy (normal fit)",
+        "Bundled skill files: references/chart_recipes.md, references/styling_guide.md, scripts/chart_generator.py, scripts/performance_report.py"
+      ],
+      "inputsEn": [
+        "OHLCV DataFrame with DatetimeIndex (Open/High/Low/Close/Volume columns)",
+        "Equity curve as a pd.Series of portfolio value over time",
+        "Returns series or returns DataFrame for distribution and correlation plots",
+        "Trade records DataFrames (entries: date/price/side; exits: date/price/pnl)"
+      ],
+      "summary": "面向交易研究的可视化技能：用 mplfinance/matplotlib/plotly 绘制K线图、权益曲线与回撤、收益分布、跨资产相关性热力图及交易进出场标记，支持暗色主题与多面板共享坐标轴布局，用于模式识别、策略评估与绩效汇报。",
+      "category": "quant",
+      "evidenceQuotes": [
+        "Professional trading charts including candlesticks, equity curves, drawdowns, correlation heatmaps, and return distributions",
+        "Equity curves, drawdown plots, and return distributions expose whether a strategy is robust or curve-fit."
+      ],
+      "dependencies": [
+        "Python 3 环境",
+        "mplfinance（K线图）",
+        "matplotlib（权益/回撤/分布/热力图/标记）",
+        "plotly（交互式 HTML）",
+        "pandas",
+        "numpy",
+        "scipy（正态拟合）",
+        "技能自带文件：references/chart_recipes.md、references/styling_guide.md、scripts/chart_generator.py、scripts/performance_report.py"
+      ],
+      "method": "三条主线：(1) mplfinance 直接接受带 DatetimeIndex 的 OHLCV DataFrame 绘制K线，用 make_addplot 叠加 EMA20/EMA50，用 make_mpf_style 自定义暗色市场配色与成交量颜色；(2) matplotlib 用 GridSpec 构建共享 x 轴的多面板布局（高度比 [3,1,1] 等），权益曲线以 cummax 计算回撤并用 fill_between 填充；收益分布直方图叠加 stats.norm.pdf 正态拟合与 returns.quantile(0.05) 的 VaR 95% 竖线；相关性矩阵用 imshow(RdYlGn, -1~1) 并逐格标注数值；进出场用 scatter 标记并按盈亏着色；(3) plotly go.Candlestick 输出可交互 HTML。统一 dark_background 主题与配色规范（多头绿 #00ff88、空头红 #ff4444 等），导出 PNG(dpi=150)/SVG/HTML。",
+      "environment": "Python 环境；通过 uv pip 安装 mplfinance、matplotlib、plotly，另依赖 pandas、numpy、scipy；支持 Jupyter notebook 内联显示（plt.show）与 PNG/SVG/HTML 导出。示例使用 Token/SOL 15 分钟等公开行情数据。技能自带参考文件与脚本（chart_recipes.md、styling_guide.md、chart_generator.py、performance_report.py）。",
+      "tags": [
+        "交易图表",
+        "K线图",
+        "权益曲线",
+        "回撤分析",
+        "收益分布",
+        "相关性热力图",
+        "数据可视化",
+        "绩效汇报"
+      ],
+      "summaryEn": "Visualization skill for trading research: renders candlestick charts, equity curves with drawdown panels, return distributions, cross-asset correlation heatmaps, and trade entry/exit markers using mplfinance/matplotlib/plotly, with dark theme and multi-panel shared-axis layouts for pattern recognition, strategy evaluation, and performance reporting.",
+      "example": "以某公开交易对的 15 分钟 OHLCV 数据为输入，用 mplfinance 绘制暗色主题K线并叠加 EMA20/EMA50 与成交量，导出 candles.png；再以策略权益序列生成权益+回撤双面板图（[2,1] 高度比），以收益率序列生成带正态拟合与 VaR 95% 线的分布图，以多资产收益率生成带注释的相关性热力图；进出场记录以三角/叉号标记叠加在价格图上按盈亏着色。",
+      "exampleEn": "Given 15-minute OHLCV data for a public trading pair, draw a dark-theme candlestick chart with EMA20/EMA50 overlays and volume via mplfinance, exporting candles.png; then plot an equity + drawdown two-panel figure ([2,1] ratios) from a strategy equity series, a return distribution with normal fit and VaR 95% line, and an annotated correlation heatmap from multi-asset returns; overlay entry/exit records as triangle/x markers on the price chart colored by PnL.",
+      "notesEn": "Included after review of the supplied SKILL.md source file (source-checked); code execution not verified (execution-unverified). The skill does not fetch market data - OHLCV, equity, and trade records must be supplied by the user; when data is unavailable the corresponding charts cannot be produced, which is an explicit data gap rather than a 'no risk' or 'no events' signal. Charts are for research and reporting only, not investment advice, and no returns are guaranteed; the VaR shown is a historical quantile approximation. The referenced references/ and scripts/ files were not part of the supplied source and are not independently verified. This is a repository-author framework, not an investor-endorsed official skill.",
+      "id": "skill-d1095da7e12e9742",
+      "author": "agiprolabs",
+      "originalName": "trading-visualization",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/trading-visualization/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/trading-visualization/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "tagsEn": [
+        "backtesting",
+        "quant",
+        "parameter-optimization",
+        "performance-metrics",
+        "crypto",
+        "python"
+      ],
+      "inputs": [
+        "OHLCV 价格序列(CSV 时间索引数据、Yahoo Finance 下载,或经 birdeye-api 技能获取的 Solana 代币数据)",
+        "布尔型进出场信号(可由 EMA、RSI、布林带等指标生成)",
+        "回测配置:初始资金、手续费率、滑点、仓位比例(size/size_type)、数据频率、方向、止损/止盈水平"
+      ],
+      "name": "vectorbt 向量化回测",
+      "outputsEn": [
+        "pf.stats() performance summary: total return, annualized return, annualized volatility, max drawdown, VaR, Sharpe/Sortino/Calmar/Omega ratios",
+        "Trade-level records: trade count, win rate, profit factor, expectancy, average winning/losing trade, average holding duration",
+        "Equity curve and drawdown plots; grid-search Sharpe rankings with the best parameter index"
+      ],
+      "nameEn": "vectorbt Vectorized Backtesting",
+      "outputs": [
+        "pf.stats() 绩效摘要:总收益、年化收益、年化波动率、最大回撤、VaR、Sharpe/Sortino/Calmar/Omega 比率",
+        "逐笔交易明细:交易次数、胜率、盈亏比(profit factor)、期望值、平均盈亏、平均持仓时长",
+        "权益曲线与回撤图、参数网格搜索的 Sharpe 排名及最优参数索引"
+      ],
+      "methodEn": "Express strategies as boolean entry/exit signal series (e.g., EMA crossovers, RSI overbought/oversold, Bollinger breakouts); simulate trades in parallel with vbt.Portfolio.from_signals(), setting initial cash, fees, slippage, position sizing, frequency, and stop-loss/take-profit; pass parameter arrays to test many combinations at once in a grid search, rank by Sharpe ratio, then validate the best parameters out-of-sample via a 70/30 train/test walk-forward split to guard against overfitting.",
+      "environmentEn": "Python environment; install vectorbt, pandas, and numpy via uv pip (pandas-ta optional for indicators). Load data via vbt.YFData.download (Yahoo Finance); Solana token OHLCV must be fetched through the repository's separate birdeye-api skill.",
+      "notes": "本条目为来源核对后收录,尚未实际执行验证。注意原始数据的局限:许多代币历史不足一年,短样本年化指标需谨慎解读;加密市场 24/7 交易,应使用小时/分钟频率而非工作日频率;低流动性代币滑点可达 1–5%,Solana DEX 综合费率约 0.25–1%,需按现实建模。Solana 数据获取依赖 birdeye-api 技能,若该数据源不可用属于数据缺口而非'无风险'。回测结果为历史模拟,不构成任何盈利保证;仓库另附 references/api_guide.md、references/optimization_guide.md 及示例脚本。",
+      "dependenciesEn": [
+        "Python packages: vectorbt, pandas, numpy, plotly (pulled in automatically by vectorbt)",
+        "Optional: pandas-ta for technical indicator computation",
+        "Data sources: vbt.YFData (Yahoo Finance); Solana token OHLCV depends on the repository's birdeye-api skill"
+      ],
+      "inputsEn": [
+        "OHLCV price series (CSV with timestamp index, Yahoo Finance download, or Solana token data fetched via the birdeye-api skill)",
+        "Boolean entry/exit signal arrays derived from indicators such as EMA, RSI, or Bollinger Bands",
+        "Backtest configuration: initial cash, fee rate, slippage, position sizing (size/size_type), data frequency, direction, stop-loss/take-profit levels"
+      ],
+      "summary": "基于 vectorbt 库的高性能向量化回测技能:用 NumPy/pandas 数组运算替代逐K线循环,支持参数网格搜索、组合模拟和 50+ 内置绩效指标(Sharpe、Sortino、Calmar、最大回撤、胜率等)及权益曲线/回撤图表。",
+      "category": "quant",
+      "evidenceQuotes": [
+        "running strategy simulations using NumPy/pandas array operations instead of bar-by-bar loops",
+        "Always validate optimized parameters on out-of-sample data"
+      ],
+      "dependencies": [
+        "Python 包:vectorbt、pandas、numpy、plotly(vectorbt 自动引入)",
+        "可选:pandas-ta(技术指标计算)",
+        "数据源:vbt.YFData(Yahoo Finance);Solana 代币 OHLCV 依赖仓库内 birdeye-api 技能"
+      ],
+      "method": "策略以布尔进出场信号序列表达(如 EMA 交叉、RSI 超买超卖、布林带突破);调用 vbt.Portfolio.from_signals() 并行模拟交易,可设初始资金、手续费、滑点、仓位比例、频率与止损止盈;将参数以数组传入一次测试多组组合做网格搜索,再按 Sharpe 选最优;最后强制用样本外数据(如 70/30 训练/测试切分)做 walk-forward 验证以防过拟合。",
+      "environment": "Python 环境,通过 uv pip install 安装 vectorbt、pandas、numpy(可选 pandas-ta 计算技术指标);数据可由 vbt.YFData.download(Yahoo Finance)加载,Solana 代币 OHLCV 需借助本仓库的 birdeye-api 技能获取。",
+      "tags": [
+        "回测",
+        "量化",
+        "参数优化",
+        "绩效指标",
+        "加密货币",
+        "Python"
+      ],
+      "summaryEn": "High-performance vectorized backtesting skill built on the vectorbt library: uses NumPy/pandas array operations instead of bar-by-bar loops, supports parameter grid search, portfolio simulation, 50+ built-in performance metrics (Sharpe, Sortino, Calmar, max drawdown, win rate), and equity/drawdown plotting.",
+      "example": "加载 BTC-USD 2023-01-01 至 2025-01-01 的小时级收盘价,计算 EMA12/26,快线上穿慢线进场、下穿出场;以 init_cash=10_000、fees=0.003、slippage=0.005、freq='1h' 运行回测,输出 pf.stats()、Sharpe、最大回撤、胜率、交易明细与权益曲线;再用 fast=[5,8,12,15,20]、slow=[20,26,30,40,50] 共 25 组参数做网格搜索。",
+      "exampleEn": "Load hourly BTC-USD closes (2023-01-01 to 2025-01-01) via vbt.YFData.download, compute EMA12/26, enter when the fast MA crosses above the slow MA and exit on the opposite cross; run from_signals with init_cash=10,000, fees=0.003, slippage=0.005, freq='1h', then report pf.stats(), Sharpe, max drawdown, win rate, trade records, and the equity curve; optionally grid-search 25 combinations with fast=[5,8,12,15,20] and slow=[20,26,30,40,50].",
+      "notesEn": "Included after source review; execution not verified. Respect data limitations: many tokens have under one year of history, so annualized metrics from short samples are unreliable; crypto trades 24/7, so use hourly/minute frequencies rather than business-day frequencies; low-liquidity tokens can see 1-5% slippage and Solana DEX total fees run about 0.25-1%, so model costs realistically. Solana data fetching depends on the birdeye-api skill - if that source is unavailable, it is an explicit data gap, not evidence of no risk. Backtest outputs are historical simulations and no profit is guaranteed. The repository also ships references/api_guide.md, references/optimization_guide.md, and example scripts.",
+      "id": "skill-020f30004b1453c5",
+      "author": "agiprolabs",
+      "originalName": "vectorbt",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/vectorbt/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/vectorbt/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "tagsEn": [
+        "volatility",
+        "GARCH",
+        "EWMA",
+        "volatility cones",
+        "risk modeling",
+        "crypto assets",
+        "quantitative"
+      ],
+      "inputs": [
+        "日频 OHLC 价格数据（波动率锥需至少 1 年）",
+        "回看窗口长度（5/10/20/60/120 日；策略示例用 30 日）",
+        "EWMA 衰减因子 λ（日频默认 0.94）",
+        "GARCH 参数 ω、α、β（极大似然估计）",
+        "vol 目标（如 2% 日波动率）与 ATR 周期/倍数（止损示例）"
+      ],
+      "name": "波动率建模与预测",
+      "outputsEn": [
+        "Annualized realized-vol estimates across multiple estimators",
+        "EWMA/GARCH volatility forecasts with a variance term structure",
+        "Volatility-cone percentiles and the current vol's historical percentile",
+        "Low/normal/high/crisis vol regime labels",
+        "Vol-target position weights and ATR-based stop prices"
+      ],
+      "nameEn": "Volatility Modeling and Forecasting",
+      "outputs": [
+        "多估计量年化已实现波动率估计",
+        "EWMA/GARCH 波动率预测与方差期限结构",
+        "波动率锥分位及当前波动率的历史分位",
+        "低/正常/高/危机四类波动率状态标签",
+        "vol-target 仓位权重与 ATR 止损价位"
+      ],
+      "methodEn": "Compute multiple realized-vol estimators from daily OHLC data and annualize by sqrt(365) (log-return std, Parkinson high-low, Garman-Klass OHLC, Yang-Zhang overnight+intraday, EWMA with λ=0.94, and maximum-likelihood GARCH(1,1) with α+β<1 and long-run variance V_L=ω/(1−α−β)); build volatility cones by taking 5/25/50/75/95 percentiles of rolling vol over 5/10/20/60/120-day lookbacks and overlaying the current value; EWMA's one-step forecast is the current estimate while GARCH forms a variance term structure converging as V_L+(α+β)^h·(σ²_t−V_L); classify regimes by annualized vol (<40% low, 40–80% normal, 80–120% high, >120% crisis), mapping to vol-target weights (target vol / current vol), 2x ATR stops, and percentile-threshold strategy selection.",
+      "environmentEn": "Python; the repo gives the install command uv pip install pandas numpy scipy with optional httpx for live data; it also ships references/estimators.md, references/volatility_cones.md, scripts/estimate_volatility.py, and scripts/vol_forecast.py; the ATR example code uses talib.",
+      "notes": "本条目为来源核对的目录摘要，代码与仓库内脚本未实际执行或验证。数据缺口：文件指出加密 DeFi 流动期权市场稀疏，隐含波动率主要依赖 Deribit 的 BTC/ETH 数据，无上市期权的标的无法使用该分量；波动率锥需 1 年以上日线数据。示例代码使用 talib（ATR）但安装清单未列出，需另行安装。状态区间与 α/β 典型范围为作者经验参数，不构成收益保证。",
+      "dependenciesEn": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "httpx (optional, for live data)",
+        "talib (used only in the ATR example, not in the stated install list)"
+      ],
+      "inputsEn": [
+        "Daily OHLC price data (1+ years required for volatility cones)",
+        "Lookback window lengths (5/10/20/60/120 days; 30-day in the strategy example)",
+        "EWMA decay factor λ (0.94 daily default)",
+        "GARCH parameters ω, α, β (maximum-likelihood estimated)",
+        "Vol target (e.g., 2% daily) and ATR period/multiple for the stop example"
+      ],
+      "summary": "面向加密市场的波动率估计、预测与状态分类工作流：覆盖收盘价标准差、Parkinson、Garman-Klass、Yang-Zhang、EWMA 与 GARCH(1,1) 六类估计量，波动率锥分位分析，以及基于波动率状态的仓位规模、ATR 止损与策略选择。",
+      "category": "quant",
+      "evidenceQuotes": [
+        "Volatility — the magnitude of price fluctuations — is arguably the single most",
+        "GARCH produces a term structure of variance forecasts"
+      ],
+      "dependencies": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "httpx（可选，实时数据）",
+        "talib（仅 ATR 示例使用，未列入安装清单）"
+      ],
+      "method": "以日线 OHLC 数据计算多种已实现波动率并按 √365 年化（对数收益率标准差、Parkinson 高低价、Garman-Klass OHLC、Yang-Zhang 隔夜+日内、λ=0.94 的 EWMA、极大似然估计的 GARCH(1,1)，约束 α+β<1，长期方差 V_L=ω/(1−α−β)）；对 5/10/20/60/120 日回看窗口取滚动波动率的 5/25/50/75/95 分位构建波动率锥并叠加当前值比较；EWMA 一步预测即当前估计，GARCH 按 V_L+(α+β)^h·(σ²_t−V_L) 收敛生成方差期限结构；再按年化波动率区间（<40% 低、40–80% 正常、80–120% 高、>120% 危机）划分状态，映射到 vol-target 权重（目标波动率/当前波动率）、2×ATR 止损与分位阈值策略选择。",
+      "environment": "Python；仓库给出安装命令 uv pip install pandas numpy scipy，实时行情可选 httpx；另附 references/estimators.md、references/volatility_cones.md 与 scripts/estimate_volatility.py、scripts/vol_forecast.py；ATR 示例代码使用 talib。",
+      "tags": [
+        "波动率",
+        "GARCH",
+        "EWMA",
+        "波动率锥",
+        "风险建模",
+        "加密资产",
+        "量化"
+      ],
+      "summaryEn": "A crypto-market workflow for volatility estimation, forecasting, and regime classification, covering close-to-close, Parkinson, Garman-Klass, Yang-Zhang, EWMA, and GARCH(1,1) estimators, volatility-cone percentile analysis, and vol-based position sizing, ATR stops, and strategy selection.",
+      "example": "示例（公共数据）：给定某代币 1 年以上日线 OHLC，先用 λ=0.94 计算 EWMA 日波动率并年化；波动率锥按 5/10/20/60/120 日窗口取分位，策略示例则用 30 日窗口取当前波动率历史分位：低于 25 分位输出 \"mean_reversion\"，高于 75 分位输出 \"momentum_breakout\"，否则 \"balanced\"；同时演示 vol-target 权重 = 目标波动率/当前波动率（0.02/0.05=0.40）。",
+      "exampleEn": "Example with public data: given 1+ years of daily OHLC for a token, compute the daily EWMA vol with λ=0.94 and annualize; cones take percentiles over 5/10/20/60/120-day windows while the strategy example uses a 30-day window for the current vol's historical percentile: below the 25th it outputs \"mean_reversion\", above the 75th \"momentum_breakout\", otherwise \"balanced\"; it also shows the vol-target weight = target vol / current vol (0.02/0.05 = 0.40).",
+      "notesEn": "This entry is a source-checked directory summary; the code and repository scripts were not executed or verified. Data gap: the file notes implied volatility is limited in crypto DeFi where liquid options markets are sparse, relying mainly on Deribit's BTC/ETH data, so assets without listed options cannot use that component; volatility cones require 1+ years of daily data. The examples call talib (ATR), which is absent from the stated install list and needs a separate install. Regime thresholds and typical alpha/beta ranges are author heuristics, not guarantees of profit.",
+      "id": "skill-52f51f6311c87f5b",
+      "author": "agiprolabs",
+      "originalName": "volatility-modeling",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/volatility-modeling/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/volatility-modeling/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 231,
+      "skills": 234,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -17922,7 +18188,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "1830c3f301b9ec7978b34cf9d87ac93703b71550",
+      "commit": "98386a59e162fd4666f17d15fddbb085d735f10d",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -17944,8 +18210,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--1830c3f301b9ec7978b34cf9d87ac93703b71550.zip",
-      "archiveSha256": "625c5f4d2c484cb6e41b66da2fb3f3462d2704fa273b827601ca99b699d622dc",
+      "archive": "Jeromelll--finskillhub-catalog--98386a59e162fd4666f17d15fddbb085d735f10d.zip",
+      "archiveSha256": "9d4f99530a110a55c4d6d14728d6fee087fbdfe170c333f6b2b2c76bddb5827a",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
