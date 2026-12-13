@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-13",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "98386a59e162fd4666f17d15fddbb085d735f10d",
+      "commit": "5e262a0cf46c966ed739766eca6e60ae6a2d9cf4",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "98386a59e162fd4666f17d15fddbb085d735f10d",
+      "commit": "5e262a0cf46c966ed739766eca6e60ae6a2d9cf4",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "98386a59e162fd4666f17d15fddbb085d735f10d",
+      "commit": "5e262a0cf46c966ed739766eca6e60ae6a2d9cf4",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -17957,11 +17957,465 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "summaryEn": "A time-series-aware validation framework for trading strategies and ML models covering rolling/expanding windows, purging and embargo, combinatorial purged cross-validation (CPCV), and overfit detection metrics (DSR, PBO).",
+      "method": "以时间顺序划分训练/测试窗口（滚动或扩展），在边界处清洗标签重叠样本并加入禁运缓冲，可选使用 CPCV 生成多条回测路径；用 Deflated Sharpe Ratio（按试验次数、偏度、峰度、回测长度调整）和 PBO 检测过拟合，DSR 低于 0.95 或 PBO 高于 0.50 提示过拟合。",
+      "notesEn": "This entry is a static curation from the source file; the method has not been execution-verified. The example depends on the repository's walk_forward module, whose availability is unverified. Crypto data carries survivorship bias and short-history limits (many tokens have under one year of data), which must be acknowledged explicitly; validation results imply no guarantee of profit.",
+      "dependenciesEn": [
+        "Python 3",
+        "numpy",
+        "scipy.stats",
+        "Repository walk_forward module with scripts/walk_forward.py and scripts/overfit_detector.py"
+      ],
+      "environment": "Python 3，依赖 numpy 与 scipy.stats；仓库内含 walk_forward 验证引擎与 overfit_detector 脚本，均提供 --demo 合成数据模式。",
+      "tags": [
+        "回测验证",
+        "过拟合检测",
+        "时间序列交叉验证",
+        "CPCV",
+        "加密资产",
+        "量化研究"
+      ],
+      "nameEn": "Walk-Forward Validation Framework",
+      "evidenceQuotes": [
+        "Standard cross-validation (k-fold, random splits) fails catastrophically for financial time series because it introduces lookahead bias and ignores autocorrelation.",
+        "A DSR below 0.95 suggests the observed performance is likely due to overfitting across the trials tested."
+      ],
+      "inputsEn": [
+        "Timestamped price/return series",
+        "Label computation horizon (e.g., 24h forward return)",
+        "Window parameters: train_size, test_size, step_size, embargo_size",
+        "Number of trials, skewness, kurtosis, backtest length (for DSR)"
+      ],
+      "category": "quant",
+      "exampleEn": "Configure WalkForwardConfig(train_size=90, test_size=14, step_size=14, window_type=\"rolling\", embargo_size=3, purge_horizon=1), fit and predict fold by fold on price data, then aggregate to report OOS Sharpe and the train/test Sharpe ratio.",
+      "outputs": [
+        "逐折样本外预测与绩效记录",
+        "汇总的样本外夏普比率及训练/测试夏普比值",
+        "Deflated Sharpe Ratio p值",
+        "PBO（回测过拟合概率）"
+      ],
+      "tagsEn": [
+        "backtest-validation",
+        "overfit-detection",
+        "time-series-cross-validation",
+        "CPCV",
+        "crypto",
+        "quant-research"
+      ],
+      "example": "配置 WalkForwardConfig(train_size=90, test_size=14, step_size=14, window_type=\"rolling\", embargo_size=3, purge_horizon=1)，对价格数据逐折训练并预测，最后汇总输出样本外夏普比率与训练/测试夏普比值。",
+      "name": "前向滚动验证框架",
+      "dependencies": [
+        "Python 3",
+        "numpy",
+        "scipy.stats",
+        "仓库内 walk_forward 模块与 scripts/walk_forward.py、scripts/overfit_detector.py"
+      ],
+      "notes": "本条目为基于源文件的静态整理，方法未经实际执行验证；示例依赖仓库内 walk_forward 模块，其可用性未核实。加密资产数据存在幸存者偏差与短历史限制（许多代币数据不足一年），需显式承认；验证结果不构成任何盈利保证。",
+      "methodEn": "Split train/test windows chronologically (rolling or expanding), purge label-overlapping samples and add an embargo buffer at boundaries, optionally use CPCV to generate multiple backtest paths; detect overfitting via Deflated Sharpe Ratio (adjusted for number of trials, skewness, kurtosis, backtest length) and PBO, with DSR below 0.95 or PBO above 0.50 signaling likely overfitting.",
+      "summary": "面向交易策略与机器学习模型的时间序列感知验证框架，涵盖滚动/扩展窗口、清洗与禁运期、组合清洗交叉验证（CPCV）以及过拟合检测指标（DSR、PBO）。",
+      "environmentEn": "Python 3 with numpy and scipy.stats; the repository provides a walk_forward validation engine and overfit_detector scripts, each with a --demo synthetic-data mode.",
+      "inputs": [
+        "带时间戳的价格/收益序列",
+        "标签计算视界（如24小时前瞻收益）",
+        "窗口参数：train_size、test_size、step_size、embargo_size",
+        "试验次数、偏度、峰度、回测长度（用于DSR）"
+      ],
+      "outputsEn": [
+        "Per-fold out-of-sample predictions and performance records",
+        "Aggregated OOS Sharpe ratio and train/test Sharpe ratio",
+        "Deflated Sharpe Ratio p-value",
+        "PBO (probability of backtest overfitting)"
+      ],
+      "id": "skill-168a7aa4955276d0",
+      "author": "agiprolabs",
+      "originalName": "walk-forward-validation",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/walk-forward-validation/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/walk-forward-validation/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "summaryEn": "Behavioral classification (hold time, trade size, bot/human, focus area), performance metric computation (win rate, profit factor, drawdown, Sharpe-like ratio), and risk-scored copy-trade evaluation for Solana wallets.",
+      "method": "基于已平仓交易的中位持仓时长将钱包分类为狙击者/剥头皮/日内/波段/持仓者；按中位交易规模（SOL）分层；通过交易间隔变异系数（CV<0.3）与统一仓位检测机器人；计算胜率、平均 ROI、盈亏比、总 PnL、最大回撤与年化类夏普比率；再用最低要求（≥50 笔平仓交易、活跃≥30 天、≥10 个代币）、绿旗/红旗清单和加权风险评分（0–100）评估跟单价值。",
+      "notesEn": "This entry is source-checked but execution-unverified: scripts and API calls were not run. SolanaTracker PnL data is optional (ST_API_KEY not required); without a key, granular PnL data may be unavailable and remains an explicit data gap. DexScreener provides no wallet-level PnL and is only usable for price validation at trade timestamps. Metrics are historical and not a guarantee of future returns.",
+      "dependenciesEn": [
+        "httpx",
+        "SolanaTracker PnL API (optional, requires ST_API_KEY)",
+        "Helius API (via helius-api skill)",
+        "Birdeye API (via birdeye-api skill)",
+        "DexScreener (free fallback)"
+      ],
+      "environment": "Python 3，安装 httpx（uv pip install httpx）；可选环境变量 ST_API_KEY（SolanaTracker API key）；脚本支持 --demo 模式。",
+      "tags": [
+        "Solana",
+        "钱包分析",
+        "跟单",
+        "行为分类",
+        "绩效指标",
+        "风险评估",
+        "链上数据"
+      ],
+      "nameEn": "Solana Wallet Profiling and Copy-Trade Evaluation",
+      "evidenceQuotes": [
+        "Classification is based on the **median hold time** across all closed trades",
+        "Minimum 30 trades for statistical significance. A 60% win rate across 200 trades is far more meaningful than 80% across 10 trades."
+      ],
+      "inputsEn": [
+        "Solana wallet address(es), single or comma-separated list",
+        "SolanaTracker PnL API response (per-token realized/unrealized/num_buys/num_sells)",
+        "Helius parsed transaction history (timestamps, amounts, program interactions)",
+        "Birdeye trader endpoint data",
+        "DexScreener token prices for trade-timestamp validation"
+      ],
+      "category": "quant",
+      "exampleEn": "Set WALLET_ADDRESS to a target wallet and run python scripts/profile_wallet.py to get style classification, performance metrics, and a risk score; or set WALLET_ADDRESSES to a comma-separated list and run compare_wallets.py for side-by-side ranking.",
+      "outputs": [
+        "钱包交易风格分类（狙击/剥头皮/日内/波段/持仓者）",
+        "规模分层（鲸鱼/大/中/小）与行为类型（机器人/人类/MEV）",
+        "绩效指标：胜率、平均 ROI、盈亏比、总 PnL、最大回撤、类夏普比率",
+        "活动指标：日均交易数、平均持仓、代币多样性、高峰时段",
+        "跟单评估：绿旗/红旗清单与 0–100 风险评分",
+        "多钱包对比排名"
+      ],
+      "tagsEn": [
+        "Solana",
+        "wallet analysis",
+        "copy-trading",
+        "behavioral classification",
+        "performance metrics",
+        "risk assessment",
+        "on-chain data"
+      ],
+      "example": "设置 WALLET_ADDRESS 为目标钱包地址后运行 python scripts/profile_wallet.py，输出该钱包的交易风格分类、绩效指标与风险评分；或设置 WALLET_ADDRESSES 为逗号分隔的多个地址，运行 compare_wallets.py 进行横向对比排名。",
+      "name": "Solana 钱包行为画像与跟单评估",
+      "dependencies": [
+        "httpx",
+        "SolanaTracker PnL API（可选，需 ST_API_KEY）",
+        "Helius API（经 helius-api skill）",
+        "Birdeye API（经 birdeye-api skill）",
+        "DexScreener（免费回退）"
+      ],
+      "notes": "本条目为源文件核对后的目录收录，未实际执行脚本或调用 API，执行结果未经验证。SolanaTracker PnL 数据为可选依赖（ST_API_KEY 非必需），无密钥时细粒度 PnL 数据可能缺失，属于明确的数据缺口；DexScreener 不提供钱包级 PnL，仅可用于交易时点价格验证。指标基于历史数据，不构成对未来收益的保证。",
+      "methodEn": "Classify wallets by median closed-trade hold time (sniper/scalper/day/swing/position), tier by median trade size in SOL, detect bots via inter-trade timing coefficient of variation (CV<0.3) and uniform sizing, compute win rate, average ROI, profit factor, total PnL, max drawdown, and annualized Sharpe-like ratio, then apply a copy-trade framework with minimum requirements (>=50 closed trades, >=30 days active, >=10 unique tokens), green/red flag lists, and a weighted 0-100 risk score.",
+      "summary": "对 Solana 钱包进行行为分类（持仓时长、交易规模、机器人/人类、专注领域）、绩效指标计算（胜率、盈亏比、最大回撤、类夏普比率）以及跟单前的风险评分评估。",
+      "environmentEn": "Python 3 with httpx installed (uv pip install httpx); optional ST_API_KEY environment variable for SolanaTracker; scripts support a --demo mode.",
+      "inputs": [
+        "Solana 钱包地址（单个或逗号分隔列表）",
+        "SolanaTracker PnL API 响应（每代币 realized/unrealized/num_buys/num_sells 等）",
+        "Helius 解析后的交易历史（时间戳、金额、程序交互）",
+        "Birdeye 交易者端点数据",
+        "DexScreener 代币价格（用于交易时点验证）"
+      ],
+      "outputsEn": [
+        "Trading style classification (sniper/scalper/day/swing/position)",
+        "Size tier (whale/large/medium/small) and behavior type (bot/human/MEV)",
+        "Performance metrics: win rate, average ROI, profit factor, total PnL, max drawdown, Sharpe-like ratio",
+        "Activity metrics: trades per day, average hold time, token diversity, peak hours",
+        "Copy-trade evaluation: green/red flag list and 0-100 risk score",
+        "Multi-wallet comparison ranking"
+      ],
+      "id": "skill-5799d404ab49e3a8",
+      "author": "agiprolabs",
+      "originalName": "wallet-profiling",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/wallet-profiling/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/wallet-profiling/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "summaryEn": "Monitors on-chain behavior of large Solana wallets to detect accumulation, distribution, and smart money movements, producing composite whale signals as one input to broader analysis.",
+      "method": "结合绝对阈值（交易规模/持仓规模，如100-1000 SOL为鲸鱼级）与相对阈值（持仓>2%供应量、单笔>5%日成交量、Top10集中度>50%）对钱包分级；用启发式评分（买入次数比、7日持仓变化、交易所转入、DCA模式等）计算accumulation_score与distribution_score，≥4判定吸筹或派发；再按方向、规模、胜率与多鲸共振加权生成复合信号。",
+      "notesEn": "Signals are informational inputs, not standalone trading advice; privacy wallets/mixers can evade tracking, whales may fake visible accumulation to attract followers, self-transfers between a whale's own wallets cause false positives, exchange hot-wallet flows are not individual whale activity, and price impact may already be priced in upon detection. This entry is source-checked but execution-unverified: methods and script descriptions come from the repository file and were not actually run or validated against live data sources.",
+      "dependenciesEn": [
+        "Python 3",
+        "Helius API key",
+        "SolanaTracker API key",
+        "Birdeye API key",
+        "Solana RPC endpoint",
+        "scripts/track_whales.py",
+        "scripts/whale_alerts.py"
+      ],
+      "environment": "Python 3；Solana RPC公共端点；Helius API（webhook与交易历史，需API key，有免费层）；SolanaTracker与Birdeye API（需认证）用于顶级交易者与持仓排名。",
+      "tags": [
+        "链上分析",
+        "鲸鱼追踪",
+        "聪明钱",
+        "Solana",
+        "信号生成",
+        "风险管理"
+      ],
+      "nameEn": "Solana Whale Tracking and Smart Money Monitoring",
+      "evidenceQuotes": [
+        "Whale tracking monitors the on-chain behavior of large wallets to detect accumulation, distribution, and smart money movements before they become visible in price action.",
+        "Whale signals are one input to a broader decision framework, not standalone trading triggers."
+      ],
+      "inputsEn": [
+        "Target token or wallet addresses",
+        "Whale watchlist (addresses, tags, historical win rates)",
+        "On-chain transaction history (SWAP/TRANSFER)",
+        "Holder distribution and daily volume data",
+        "Known exchange deposit address list"
+      ],
+      "category": "quant",
+      "exampleEn": "Query getTokenLargestAccounts for a Solana token's top-20 holders, build a whale watchlist (address, win rate, tags like sniper/insider); detect three high-win-rate wallets buying in tranches during dips with accumulation_score=6, output a medium-confidence bullish signal, and note that liquidity analysis is needed to estimate price impact.",
+      "outputs": [
+        "鲸鱼活动报告（吸筹/派发/持有分类）",
+        "accumulation_score与distribution_score",
+        "复合鲸鱼信号（分数、方向、置信度）",
+        "跨代币资金流向与共振信号",
+        "大额交易实时告警"
+      ],
+      "tagsEn": [
+        "on-chain analysis",
+        "whale tracking",
+        "smart money",
+        "Solana",
+        "signal generation",
+        "risk management"
+      ],
+      "example": "对某Solana代币调用getTokenLargestAccounts获取Top20持有人，建立鲸鱼观察名单（含地址、胜率、标签如sniper/insider）；检测到3个高胜率钱包在价格下跌期间分批买入且accumulation_score=6，输出中等置信度看涨信号，并提示需结合流动性分析评估价格冲击。",
+      "name": "Solana巨鲸追踪与筹码分布监测",
+      "dependencies": [
+        "Python 3",
+        "Helius API key",
+        "SolanaTracker API key",
+        "Birdeye API key",
+        "Solana RPC端点",
+        "scripts/track_whales.py",
+        "scripts/whale_alerts.py"
+      ],
+      "notes": "信号仅为分析输入，非独立交易建议；隐私钱包/混币器可规避追踪，鲸鱼可制造虚假吸筹引诱跟单，自身钱包间转账会被误判为买卖，交易所热钱包流量非个体鲸鱼行为，检测到时价格影响可能已被消化。本条目为来源核验、未经验证执行：方法与脚本描述来自仓库文件，未实际运行或验证数据源可用性。",
+      "methodEn": "Classify wallets using absolute thresholds (trade/portfolio size, e.g., 100-1,000 SOL = whale) and relative thresholds (>2% supply, >5% of daily volume, top-10 concentration >50%); compute accumulation_score and distribution_score via heuristics (buy/sell count ratio, 7-day position change, exchange transfers, DCA patterns) with >=4 flagging accumulation or distribution; generate a composite signal weighted by direction, size, whale win rate, and multi-whale convergence.",
+      "summary": "通过监控Solana大额钱包的链上行为，识别吸筹、派发与聪明钱动向，生成复合鲸鱼信号供投资分析参考。",
+      "environmentEn": "Python 3; Solana RPC public endpoints; Helius API (webhooks and transaction history, API key required, free tier available); SolanaTracker and Birdeye APIs (auth required) for top-trader and holder rankings.",
+      "inputs": [
+        "目标代币地址或钱包地址",
+        "鲸鱼观察名单（地址、标签、历史胜率）",
+        "链上交易历史（SWAP/TRANSFER）",
+        "持有人分布与日成交量数据",
+        "已知交易所充值地址清单"
+      ],
+      "outputsEn": [
+        "Whale activity report (accumulating/distributing/holding classification)",
+        "accumulation_score and distribution_score",
+        "Composite whale signal (score, direction, confidence)",
+        "Cross-token capital flow and convergence signals",
+        "Real-time large-transaction alerts"
+      ],
+      "id": "skill-0f498f703b59ebcf",
+      "author": "agiprolabs",
+      "originalName": "whale-tracking",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/whale-tracking/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/whale-tracking/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "summaryEn": "Subscribe to push streams of Solana transactions, account updates, slots and blocks via the Yellowstone gRPC Geyser plugin, replacing REST polling for low-latency on-chain data collection and trading monitoring.",
+      "outputsEn": [
+        "Real-time transaction updates (signature, slot, instructions, post_token_balances)",
+        "Account change data (with optional data slices)",
+        "slot/block/block_meta/entry streams",
+        "transaction status updates"
+      ],
+      "example": "订阅 PumpFun 程序地址 6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P 的非投票、非失败交易流（PROCESSED commitment），实时解析每笔交易的指令与代币余额变化，用于 DEX swap 监控；或按账户订阅 Raydium 池地址以跟踪储备变化。",
+      "notesEn": "This entry is source-checked but execution-unverified; latency figures (e.g., ~5ms slot latency) are file claims not independently validated. gRPC access requires paid provider credentials, an external data dependency; if credentials or endpoints are unavailable, stream data is missing and must be treated as a data gap, not as no events. The file references references/providers.md, subscription_filters.md, proto_reference.md, performance.md and example scripts, whose contents are not included here.",
+      "inputsEn": [
+        "gRPC endpoint and x-token credential",
+        "SubscribeRequest filters (program addresses, account lists, vote/failed flags)",
+        "commitment level choice",
+        "proto files (yellowstone-grpc-proto)"
+      ],
+      "evidenceQuotes": [
+        "Stream every transaction, account update, slot, and block on Solana in real-time using Yellowstone gRPC.",
+        "Sending a new `SubscribeRequest` **replaces** all previous filters"
+      ],
+      "inputs": [
+        "gRPC 端点与 x-token 凭证",
+        "SubscribeRequest 过滤条件（程序地址、账户列表、vote/failed 标志）",
+        "commitment 级别选择",
+        "proto 文件（yellowstone-grpc-proto）"
+      ],
+      "environmentEn": "Python (grpcio, grpcio-tools, protobuf, base58, solders), Rust (yellowstone-grpc-client 6.0.0, tokio) or TypeScript (@triton-one/yellowstone-grpc); requires a gRPC-enabled RPC provider endpoint and x-token credential (e.g., Shyft, Helius, Triton One).",
+      "environment": "Python（grpcio、grpcio-tools、protobuf、base58、solders）或 Rust（yellowstone-grpc-client 6.0.0、tokio）或 TypeScript（@triton-one/yellowstone-grpc）；需 gRPC-enabled RPC 供应商端点与 x-token 凭证（如 Shyft、Helius、Triton One 等）。",
+      "exampleEn": "Subscribe to non-vote, non-failed transactions for the PumpFun program 6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P at PROCESSED commitment, parsing each transaction's instructions and token balance changes for DEX swap monitoring; or subscribe by account to Raydium pool addresses to track reserve changes.",
+      "category": "data",
+      "methodEn": "Establish an authenticated TLS channel to a gRPC-enabled RPC provider, build SubscribeRequest filters by program address, accounts and vote/failed flags for transaction and account streams; choose a commitment level (PROCESSED/CONFIRMED/FINALIZED) trading speed against rollback risk; parse signatures, instructions and post_token_balances; in production use a bounded channel to decouple I/O from processing, exponential-backoff reconnects, from_slot resume, periodic pings, vote filtering and a raised max_receive_message_length.",
+      "name": "Yellowstone gRPC 实时 Solana 数据流",
+      "notes": "本条目为源文件核对整理，未实际执行或验证连接；延迟数字（~5ms slot latency 等）为文件声称，未经独立验证。gRPC 访问需付费供应商凭证，属外部数据依赖；若凭证或端点不可用，流数据不可得，应视为数据缺口而非无事件。文件引用 references/providers.md、subscription_filters.md、proto_reference.md、performance.md 及示例脚本，但未随本文件提供内容。",
+      "dependenciesEn": [
+        "grpcio",
+        "grpcio-tools",
+        "protobuf",
+        "base58",
+        "solders",
+        "python-dotenv",
+        "gRPC-enabled RPC provider (Shyft/Helius/Triton One/QuickNode/Chainstack/Alchemy)"
+      ],
+      "method": "向 gRPC-enabled RPC 供应商建立 TLS 认证通道，构造 SubscribeRequest 按程序地址、账户、投票/失败标志过滤交易与账户流；选择 commitment 级别（PROCESSED/CONFIRMED/FINALIZED）权衡速度与回滚风险；解析交易签名、指令、post_token_balances；生产环境使用有界通道解耦 I/O 与处理、指数退避重连、from_slot 断点续传、定期 ping、过滤 vote 交易并调大 max_receive_message_length。",
+      "dependencies": [
+        "grpcio",
+        "grpcio-tools",
+        "protobuf",
+        "base58",
+        "solders",
+        "python-dotenv",
+        "gRPC-enabled RPC 供应商（Shyft/Helius/Triton One/QuickNode/Chainstack/Alchemy）"
+      ],
+      "tags": [
+        "Solana",
+        "gRPC",
+        "实时数据流",
+        "链上数据",
+        "Geyser",
+        "低延迟",
+        "加密资产"
+      ],
+      "summary": "通过 Yellowstone gRPC（Geyser 插件）订阅 Solana 的交易、账户、slot 与区块推送流，替代 REST 轮询，用于低延迟链上数据采集与交易监控。",
+      "tagsEn": [
+        "Solana",
+        "gRPC",
+        "real-time streaming",
+        "on-chain data",
+        "Geyser",
+        "low latency",
+        "crypto"
+      ],
+      "nameEn": "Yellowstone gRPC Real-Time Solana Streaming",
+      "outputs": [
+        "实时交易更新（签名、slot、指令、post_token_balances）",
+        "账户变更数据（可配 data slice）",
+        "slot/block/block_meta/entry 流",
+        "交易状态更新"
+      ],
+      "id": "skill-dd3b6dc728e719f1",
+      "author": "agiprolabs",
+      "originalName": "yellowstone-grpc",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/yellowstone-grpc/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/yellowstone-grpc/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "summaryEn": "Decomposes nominal DeFi APY into fee APR, token emissions, lending interest and staking rewards, then computes real yield net of impermanent loss, gas, rebalancing costs and emission-token depreciation, with sustainability metrics and a risk-adjusted comparison framework.",
+      "outputsEn": [
+        "Fee APR and effective emission APR",
+        "Real yield net of all costs",
+        "Sustainability metrics (P/E, revenue-to-emission ratio, token velocity) and red-flag list",
+        "Risk-adjusted yield ranking and same-asset strategy comparison table",
+        "Break-even and sensitivity analysis"
+      ],
+      "example": "SOL-USDC 池显示名义 APY 45%：费用 APR 18%，排放 APR 30%（RAY），RAY 30 日贬值 40% 故有效排放 18%，无常损失约 12%，Gas+再平衡 1%，真实收益 = 18% + 18% − 12% − 1% = 23%。",
+      "notesEn": "Source-checked but execution-unverified: this entry documents the method described in the file; scripts and API calls were not run. IL estimation depends on the impermanent-loss skill and CLMM fee math on the lp-math skill, both simplified. Emission depreciation is an estimated input, not a guarantee; failed API access or missing data must be treated as a data gap, not as no risk or no events. Examples use public pool data with no sensitive information.",
+      "inputsEn": [
+        "Pool fee rate and daily volume",
+        "Pool TVL and your liquidity share",
+        "Daily emission token quantity and token price",
+        "Estimated emission-token depreciation rate",
+        "Estimated impermanent loss, gas and rebalancing costs",
+        "Protocol FDV, annual protocol revenue, annual emission value",
+        "DeFiLlama Yields API pool data (tvlUsd, apy, apyBase, apyReward, il7d)"
+      ],
+      "evidenceQuotes": [
+        "real_yield = fee_apr\n           + emission_apr × (1 - emission_depreciation)\n           - il_cost\n           - gas_cost\n           - rebalancing_cost",
+        "P/E < 20 and sustainability > 1.0: Likely sustainable yield"
+      ],
+      "inputs": [
+        "池费率与日交易量",
+        "池 TVL 与自身流动性份额",
+        "日排放代币数量与代币价格",
+        "排放代币贬值率估计",
+        "无常损失、Gas 与再平衡成本估计",
+        "协议 FDV、年协议收入、年排放价值",
+        "DeFiLlama Yields API 池数据（tvlUsd, apy, apyBase, apyReward, il7d）"
+      ],
+      "environmentEn": "Python 3 with httpx for the DeFiLlama Yields API and Raydium/Orca APIs; Marginfi data requires on-chain account reads via a Solana RPC endpoint.",
+      "environment": "Python 3，使用 httpx 访问 DeFiLlama Yields API 及 Raydium/Orca API；Marginfi 数据需通过 Solana RPC 读取链上账户。",
+      "exampleEn": "A SOL-USDC pool shows 45% nominal APY: fee APR 18%, emission APR 30% (RAY), RAY down 40% over 30d so effective emission 18%, IL cost ~12%, gas + rebalance 1%; real yield = 18% + 18% − 12% − 1% = 23%.",
+      "category": "fixedincome",
+      "methodEn": "1) Compute fee APR as fee_rate × daily volume / TVL × 365 (CLMM adjusted for in-range volume); 2) estimate emission APR as daily emission tokens × token price × 365 / TVL, discounted by (1 − emission depreciation); 3) real yield = fee_apr + emission_apr × (1 − depreciation) − il_cost − gas_cost − rebalancing_cost; 4) assess emission sustainability via protocol P/E (FDV / annual revenue), revenue-to-emission ratio (>1.0 sustainable) and token velocity, flagging death-spiral red flags; 5) compare strategies on a same-asset basis, risk-adjusted yield (net_apr / weighted risk score) and total-cost accounting.",
+      "name": "DeFi 收益率分析",
+      "notes": "来源已核对但未经验证执行：本条目仅整理文件所述方法，未实际运行脚本或调用 API。无常损失估算依赖 impermanent-loss 技能，CLMM 费用计算依赖 lp-math 技能，均为简化口径。排放代币贬值率为估计输入，非保证值；API 失败或数据缺失时应视为数据缺口，而非无风险或无事件。示例使用公开池数据，不含敏感信息。",
+      "dependenciesEn": [
+        "httpx",
+        "DeFiLlama Yields API",
+        "Raydium API v3",
+        "Orca mainnet API",
+        "Solana RPC (Marginfi on-chain data)",
+        "lp-math skill (CLMM math)",
+        "impermanent-loss skill"
+      ],
+      "method": "1) 用 fee_apr = fee_rate × 日交易量 / TVL × 365 计算费用收益（CLMM 需按区间内交易量调整）；2) 用 emission_apr = 日排放代币 × 代币价格 × 365 / TVL 估算排放收益，并乘以 (1 − 排放代币贬值率) 得有效排放收益；3) 真实收益 = fee_apr + emission_apr × (1 − 贬值率) − il_cost − gas_cost − rebalancing_cost；4) 用 P/E（FDV/年协议收入）、收入/排放比（>1.0 可持续）、代币换手速度评估排放可持续性并识别死亡螺旋红旗；5) 跨策略按同资产基准、风险调整收益（net_apr / 加权风险分）与总成本口径比较。",
+      "dependencies": [
+        "httpx",
+        "DeFiLlama Yields API",
+        "Raydium API v3",
+        "Orca mainnet API",
+        "Solana RPC（Marginfi 链上数据）",
+        "lp-math 技能（CLMM 数学）",
+        "impermanent-loss 技能"
+      ],
+      "tags": [
+        "DeFi",
+        "收益率分析",
+        "真实收益",
+        "排放可持续性",
+        "无常损失",
+        "Solana",
+        "流动性挖矿"
+      ],
+      "summary": "将 DeFi 名义 APY 分解为费用 APR、代币排放、借贷利息与质押奖励，扣除无常损失、Gas、再平衡成本与排放代币贬值后计算真实收益，并用可持续性指标与风险调整框架比较收益机会。",
+      "tagsEn": [
+        "DeFi",
+        "yield analysis",
+        "real yield",
+        "emission sustainability",
+        "impermanent loss",
+        "Solana",
+        "liquidity mining"
+      ],
+      "nameEn": "DeFi Yield Analysis",
+      "outputs": [
+        "费用 APR 与有效排放 APR",
+        "扣除全部成本后的真实收益",
+        "可持续性指标（P/E、收入/排放比、代币换手速度）与红旗清单",
+        "风险调整收益排名与同资产策略比较表",
+        "盈亏平衡与敏感性分析"
+      ],
+      "id": "skill-4c12a0a1a64a00bc",
+      "author": "agiprolabs",
+      "originalName": "yield-analysis",
+      "repository": "https://github.com/agiprolabs/claude-trading-skills",
+      "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+      "sourcePath": "skills/yield-analysis/SKILL.md",
+      "sourceUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/yield-analysis/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 234,
+      "skills": 239,
       "repositories": 8,
       "executionTestsRun": 0
     },
@@ -18188,7 +18642,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "98386a59e162fd4666f17d15fddbb085d735f10d",
+      "commit": "5e262a0cf46c966ed739766eca6e60ae6a2d9cf4",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -18210,8 +18664,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--98386a59e162fd4666f17d15fddbb085d735f10d.zip",
-      "archiveSha256": "9d4f99530a110a55c4d6d14728d6fee087fbdfe170c333f6b2b2c76bddb5827a",
+      "archive": "Jeromelll--finskillhub-catalog--5e262a0cf46c966ed739766eca6e60ae6a2d9cf4.zip",
+      "archiveSha256": "6e669b0dd64d86cc89e82b7a16c2c79932cb2f2d45b036062c8c4a99ff8a11ff",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },

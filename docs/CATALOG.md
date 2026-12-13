@@ -2,7 +2,7 @@
 
 Generated from the public website catalog at `https://finskillhub.com/data/catalog.json`.
 
-234 skills · 8 source repositories · 2026-12-09
+239 skills · 8 source repositories · 2026-12-13
 
 Catalog inclusion records source and license review. Execution in a host environment is not implied.
 
@@ -24,8 +24,8 @@ Catalog inclusion records source and license review. Execution in a host environ
 | [论点跟踪器](<https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/equity-research/skills/thesis-tracker/SKILL.md>)<br>Thesis Tracker | [anthropics](<https://github.com/anthropics/financial-services>) | Apache-2.0 |
 | [竞争格局分析框架](<https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/financial-analysis/skills/competitive-analysis/SKILL.md>)<br>Competitive Landscape Analysis Framework | [anthropics](<https://github.com/anthropics/financial-services>) | Apache-2.0 |
 | [IB 演示文稿质检](<https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/financial-analysis/skills/ib-check-deck/SKILL.md>)<br>IB Deck Checker | [anthropics](<https://github.com/anthropics/financial-services>) | Apache-2.0 |
-| [增量业务收入与利润测算](<https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/incremental-business-sizing/SKILL.md>)<br>Incremental business revenue and profit sizing | [Jeromelll](<https://github.com/Jeromelll/finskillhub-catalog>) | MIT |
-| [新股票快速初步研究](<https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/pre-trade-quick-brief/SKILL.md>)<br>Quick initial research for a new stock | [Jeromelll](<https://github.com/Jeromelll/finskillhub-catalog>) | MIT |
+| [增量业务收入与利润测算](<https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/incremental-business-sizing/SKILL.md>)<br>Incremental business revenue and profit sizing | [Jeromelll](<https://github.com/Jeromelll/finskillhub-catalog>) | MIT |
+| [新股票快速初步研究](<https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/pre-trade-quick-brief/SKILL.md>)<br>Quick initial research for a new stock | [Jeromelll](<https://github.com/Jeromelll/finskillhub-catalog>) | MIT |
 | [Discord 只读金融社群研读](<https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/social-readers/skills/discord-reader/SKILL.md>)<br>Discord Read-Only Financial Community Reader | [himself65](<https://github.com/himself65/finance-skills>) | MIT |
 | [LinkedIn只读金融研究阅读](<https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/social-readers/skills/linkedin-reader/SKILL.md>)<br>LinkedIn Read-Only Financial Research | [himself65](<https://github.com/himself65/finance-skills>) | MIT |
 | [ESG与负责任投资筛选器](<https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/China-market/esg-screener/SKILL.md>)<br>ESG & Responsible Investment Screener | [Geeksfino](<https://github.com/Geeksfino/finskills>) | Apache-2.0 |
@@ -168,7 +168,7 @@ Catalog inclusion records source and license review. Execution in a host environ
 | [基金账户余额期间滚动](<https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/fund-admin/skills/roll-forward/SKILL.md>)<br>Balance-Sheet Account Roll-Forward | [Anthropic](<https://github.com/anthropics/financial-services>) | Apache-2.0 |
 | [预算与实际差异说明](<https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/fund-admin/skills/variance-commentary/SKILL.md>)<br>Financial-Statement Flux Commentary | [Anthropic](<https://github.com/anthropics/financial-services>) | Apache-2.0 |
 | [电子表格与财务模型审计](<https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/financial-analysis/skills/audit-xls/SKILL.md>)<br>Spreadsheet & Financial Model Audit | [anthropics](<https://github.com/anthropics/financial-services>) | Apache-2.0 |
-| [测算表与敏感性矩阵](<https://github.com/Jeromelll/finskillhub-catalog/blob/98386a59e162fd4666f17d15fddbb085d735f10d/skills/sellside-model-exhibits/SKILL.md>)<br>Financial model exhibits and sensitivity tables | [Jeromelll](<https://github.com/Jeromelll/finskillhub-catalog>) | MIT |
+| [测算表与敏感性矩阵](<https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/sellside-model-exhibits/SKILL.md>)<br>Financial model exhibits and sensitivity tables | [Jeromelll](<https://github.com/Jeromelll/finskillhub-catalog>) | MIT |
 | [KYC 开户文件结构化解析](<https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/operations/skills/kyc-doc-parse/SKILL.md>)<br>KYC Onboarding Document Parsing | [anthropics](<https://github.com/anthropics/financial-services>) | Apache-2.0 |
 | [KYC规则网格评分与处置路由](<https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/operations/skills/kyc-rules/SKILL.md>)<br>KYC Rules Grid Scoring & Disposition Routing | [anthropics](<https://github.com/anthropics/financial-services>) | Apache-2.0 |
 | [并购后价值创造计划](<https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/private-equity/skills/value-creation-plan/SKILL.md>)<br>Post-Acquisition Value Creation Plan | [anthropics](<https://github.com/anthropics/financial-services>) | Apache-2.0 |
@@ -205,6 +205,7 @@ Catalog inclusion records source and license review. Execution in a host environ
 | [ShredStream：Solana 预执行交易流接入与解析](<https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/shredstream/SKILL.md>)<br>ShredStream: Pre-Execution Solana Transaction Streaming & Parsing | [agiprolabs](<https://github.com/agiprolabs/claude-trading-skills>) | MIT |
 | [Solana RPC 直连链上交互](<https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/solana-rpc/SKILL.md>)<br>Solana RPC Direct Blockchain Interaction | [agiprolabs](<https://github.com/agiprolabs/claude-trading-skills>) | MIT |
 | [SolanaTracker API 链上代币与钱包分析](<https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/solanatracker-api/SKILL.md>)<br>SolanaTracker API On-Chain Token & Wallet Analytics | [agiprolabs](<https://github.com/agiprolabs/claude-trading-skills>) | MIT |
+| [Yellowstone gRPC 实时 Solana 数据流](<https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/yellowstone-grpc/SKILL.md>)<br>Yellowstone gRPC Real-Time Solana Streaming | [agiprolabs](<https://github.com/agiprolabs/claude-trading-skills>) | MIT |
 
 ## Macro & markets / 宏观与市场
 
@@ -282,6 +283,9 @@ Catalog inclusion records source and license review. Execution in a host environ
 | [交易可视化](<https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/trading-visualization/SKILL.md>)<br>Trading Visualization | [agiprolabs](<https://github.com/agiprolabs/claude-trading-skills>) | MIT |
 | [vectorbt 向量化回测](<https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/vectorbt/SKILL.md>)<br>vectorbt Vectorized Backtesting | [agiprolabs](<https://github.com/agiprolabs/claude-trading-skills>) | MIT |
 | [波动率建模与预测](<https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/volatility-modeling/SKILL.md>)<br>Volatility Modeling and Forecasting | [agiprolabs](<https://github.com/agiprolabs/claude-trading-skills>) | MIT |
+| [前向滚动验证框架](<https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/walk-forward-validation/SKILL.md>)<br>Walk-Forward Validation Framework | [agiprolabs](<https://github.com/agiprolabs/claude-trading-skills>) | MIT |
+| [Solana 钱包行为画像与跟单评估](<https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/wallet-profiling/SKILL.md>)<br>Solana Wallet Profiling and Copy-Trade Evaluation | [agiprolabs](<https://github.com/agiprolabs/claude-trading-skills>) | MIT |
+| [Solana巨鲸追踪与筹码分布监测](<https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/whale-tracking/SKILL.md>)<br>Solana Whale Tracking and Smart Money Monitoring | [agiprolabs](<https://github.com/agiprolabs/claude-trading-skills>) | MIT |
 
 ## Fixed income / 固收与信用
 
@@ -289,4 +293,5 @@ Catalog inclusion records source and license review. Execution in a host environ
 | --- | --- | --- |
 | [久期、曲线与信用相对价值](<https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/skills/gundlach-bonds/SKILL.md>)<br>Fixed-income relative value: duration, curve and credit | [Bob Xu](<https://github.com/questflowai/investorskills>) | MIT |
 | [固定收益债券计算器](<https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/fixed-income/SKILL.md>)<br>Fixed Income Bond Calculator | [agiprolabs](<https://github.com/agiprolabs/claude-trading-skills>) | MIT |
+| [DeFi 收益率分析](<https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/yield-analysis/SKILL.md>)<br>DeFi Yield Analysis | [agiprolabs](<https://github.com/agiprolabs/claude-trading-skills>) | MIT |
 
