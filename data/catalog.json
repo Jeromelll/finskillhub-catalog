@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "5e262a0cf46c966ed739766eca6e60ae6a2d9cf4",
+      "commit": "0ee1ddb8586763d6051fb587350a26b13ce4d910",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0ee1ddb8586763d6051fb587350a26b13ce4d910/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0ee1ddb8586763d6051fb587350a26b13ce4d910/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "5e262a0cf46c966ed739766eca6e60ae6a2d9cf4",
+      "commit": "0ee1ddb8586763d6051fb587350a26b13ce4d910",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0ee1ddb8586763d6051fb587350a26b13ce4d910/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0ee1ddb8586763d6051fb587350a26b13ce4d910/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "5e262a0cf46c966ed739766eca6e60ae6a2d9cf4",
+      "commit": "0ee1ddb8586763d6051fb587350a26b13ce4d910",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0ee1ddb8586763d6051fb587350a26b13ce4d910/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/5e262a0cf46c966ed739766eca6e60ae6a2d9cf4/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0ee1ddb8586763d6051fb587350a26b13ce4d910/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -18411,12 +18411,303 @@
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "environment": "Python 脚本环境，依赖目录中声明的计算与解读脚本；输入支持 CSV、JSON、纯文本和 Excel 形式的财务报表数据；脚本是否实际存在及可执行未经本目录验证。",
+      "summary": "从利润表、资产负债表和现金流量表数据计算并解读关键财务比率，覆盖盈利能力、流动性、杠杆、运营效率、估值倍数与每股指标，并在有数据时提供行业基准比较和多期趋势分析。",
+      "environmentEn": "Python script environment relying on the calculation and interpretation scripts declared in the skill directory; inputs accepted as CSV, JSON, plain text, and Excel financial statement data; whether those scripts actually exist and run has not been verified by this directory.",
+      "name": "财务报表比率分析",
+      "summaryEn": "Calculates and interprets key financial ratios from income statement, balance sheet, and cash flow data, covering profitability, liquidity, leverage, efficiency, valuation multiples, and per-share metrics, with benchmark comparison and multi-period trend analysis only where such data is supplied.",
+      "dependencies": [
+        "calculate_ratios.py（技能声明的比率计算脚本，可用性未验证）",
+        "interpret_ratios.py（技能声明的解读与基准比较脚本，可用性未验证）",
+        "CSV、JSON、文本与 Excel 文件的读取能力",
+        "可选的外部行业基准数据（技能未随附）",
+        "财务报表原始数据（公司公开披露文件等）"
+      ],
+      "example": "输入某上市公司公开年报中的营业收入、营业成本、净利润、流动资产、流动负债、存货与总资产数据，并指定计算全部比率，可得毛利率、净利率、流动比率、速动比率与资产周转率及其解读；若同时提供上一年度数据，可附加趋势比较。",
+      "category": "research",
+      "nameEn": "Financial Statement Ratio Analysis",
+      "exampleEn": "Given public annual-report figures for revenue, cost of revenue, net income, current assets, current liabilities, inventory, and total assets, and a request for all ratios, the skill returns gross margin, net margin, current ratio, quick ratio, and asset turnover with interpretation; supplying prior-year figures adds a trend comparison.",
+      "outputsEn": [
+        "Computed values for each requested ratio",
+        "Industry benchmark comparison (produced only when benchmark data is supplied)",
+        "Multi-period trend analysis (produced only when multiple periods are supplied)",
+        "Ratio interpretation and explanatory insights",
+        "Flags for unusual or noteworthy ratios",
+        "Formatted Excel report (if the execution environment supports it)"
+      ],
+      "tags": [
+        "财务分析",
+        "比率分析",
+        "基本面研究",
+        "盈利能力",
+        "流动性",
+        "杠杆",
+        "运营效率",
+        "估值倍数",
+        "每股指标",
+        "财务报表"
+      ],
+      "inputsEn": [
+        "Income statement line items (e.g., revenue, cost of revenue, net income)",
+        "Balance sheet line items (e.g., current assets, current liabilities, inventory, total assets, debt and equity)",
+        "Cash flow statement line items (needed for some coverage and debt-service metrics)",
+        "Per-share and market inputs such as share price, share count, and earnings per share",
+        "Ratio selection list, either specific ratios or \"all\"",
+        "Industry benchmark data (optional, must be user-supplied)",
+        "Multi-period historical financial data (optional, used only for trend analysis)",
+        "Input formats: CSV, JSON, plain text, or Excel financial statements"
+      ],
+      "outputs": [
+        "计算得到的各比率数值",
+        "行业基准比较结果（仅在提供基准数据时输出）",
+        "多期趋势分析（仅在提供多个期间时输出）",
+        "比率解读与要点说明",
+        "异常或值得关注比率的标记",
+        "格式化 Excel 报告（如执行环境支持）"
+      ],
+      "inputs": [
+        "利润表科目数据（如营业收入、营业成本、净利润）",
+        "资产负债表科目数据（如流动资产、流动负债、存货、总资产、负债与权益）",
+        "现金流量表科目数据（部分覆盖率与偿债指标所需）",
+        "股价、股数、每股收益等每股市值与估值指标输入",
+        "比率选择清单（指定比率或 all）",
+        "行业基准数据（可选，需由使用者提供）",
+        "多期历史财务数据（可选，仅用于趋势分析）",
+        "输入格式：CSV、JSON、纯文本或 Excel 财务报表"
+      ],
+      "methodEn": "First validate data completeness and line-item definitions, then map required line items from the income statement, balance sheet, and cash flow statement; compute each ratio only when its numerator and denominator inputs are both present, marking absent items as explicit data gaps rather than treating them as zero; compare results against any supplied industry benchmarks and run multi-period trend comparison when multiple periods are provided; finally produce ratio interpretations, industry-context caveats, flags on unusual ratios, and a formatted report.",
+      "dependenciesEn": [
+        "calculate_ratios.py (ratio calculation engine declared by the skill; availability unverified)",
+        "interpret_ratios.py (interpretation and benchmarking script declared by the skill; availability unverified)",
+        "Ability to read CSV, JSON, plain text, and Excel files",
+        "Optional external industry benchmark data (not bundled with the skill)",
+        "Source financial statement data (such as company public disclosures)"
+      ],
+      "notes": "本条目基于源文件内容整理，属来源核对、执行未验证：文件中提到的 calculate_ratios.py 与 interpret_ratios.py 未在本目录中确认存在或可运行。行业基准比较仅在提供基准数据时成立，多期趋势分析仅在提供多期数据时成立；缺少基准、缺少科目或未提供历史期间都属于显式数据缺口，不得以默认值、猜测或零值替代。行业基准本身仅作一般性参考，比率适用性因行业而异，历史数据不保证未来表现。",
+      "tagsEn": [
+        "financial-analysis",
+        "ratio-analysis",
+        "fundamental-research",
+        "profitability",
+        "liquidity",
+        "leverage",
+        "efficiency",
+        "valuation-multiples",
+        "per-share-metrics",
+        "financial-statements"
+      ],
+      "notesEn": "This entry is compiled from the source file and is source-checked but execution-unverified: the scripts calculate_ratios.py and interpret_ratios.py mentioned in the file were not confirmed to exist or run in this directory. Benchmark comparison holds only when benchmark data is supplied and trend analysis only when multiple periods are supplied; missing benchmarks, missing line items, or absent historical periods are explicit data gaps that must not be filled with defaults, guesses, or zeros. Benchmarks are general guidelines only, ratio applicability varies by industry, and historical data does not guarantee future performance.",
+      "method": "先校验财务数据的完整性与科目口径，按利润表、资产负债表、现金流量表分别归集所需科目；对每个比率仅在分子分母科目齐备时计算，缺失科目须明确标记为数据缺口而非按零处理；将计算结果与所提供行业基准比较，并用多期数据做趋势对比；最后给出比率解读、行业背景提示与异常比率标记，输出格式化报告。",
+      "evidenceQuotes": [
+        "- **Profitability Ratios**: ROE, ROA, Gross Margin, Operating Margin, Net Margin",
+        "1. **Input Data**: Provide financial statement data (income statement, balance sheet, cash flow)",
+        "- Industry benchmark comparisons (when available)"
+      ],
+      "id": "skill-3c75a9dd2a2182d0",
+      "author": "HHFinAi",
+      "originalName": "analyzing-financial-statements",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/analyzing-financial-statements/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/analyzing-financial-statements/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "environment": "需具备生成 PowerPoint 幻灯片的演示文稿工具（文中指定 pptx skill）和 Word/Markdown 文档撰写环境；需联网检索能力（web_search）补充公开信息；需可读取仓库内 references/analysis_framework.md 作为完整方法论文档。评分与风险结论以可获得的公开文件与数据为基础，信息不完整时须标注为数据缺口。",
+      "summary": "一套用于评估公司竞争地位的系统化十一维框架，覆盖市场结构与定位、护城河、波特五力、价值链与成本地位、战略定位、创新与适应性、运营竞争力、财务竞争力、脆弱性、前瞻指标与地缘政治供应链韧性，并输出一页可视化图示摘要与逐节详细研究报告。",
+      "environmentEn": "Requires a presentation toolchain able to generate PowerPoint slides (the skill names the pptx skill) and a Word/Markdown document authoring environment; web access (web_search) to supplement public information; and access to references/analysis_framework.md in the repository as the full methodology document. Scores and risk conclusions rest on available public filings and data, and incomplete information must be flagged as a data gap.",
+      "name": "竞争优势分析",
+      "summaryEn": "A systematic 11-dimension framework for assessing a company's competitive position — market structure and positioning, moat, Porter's Five Forces, value chain and cost position, strategic positioning, innovation and adaptability, operational competitiveness, financial competitiveness, vulnerabilities, forward-looking indicators and geopolitical supply-chain resilience — outputting a one-page visual summary plus a detailed section-by-section research report.",
+      "dependencies": [
+        "web_search（公开信息检索）",
+        "pptx skill 或等效演示文稿生成工具",
+        "Word/Markdown 文档撰写环境",
+        "references/analysis_framework.md（仓库内 11 节方法论细则）"
+      ],
+      "example": "以公开年度报告（如 10-K）、投资者演示与行业报告的上市公司为输入：先输出含 11 维雷达评分与关键指标面板的一页幻灯片，再生成执行摘要与 11 章节详细分析，给出 1–10 竞争力评分、无/窄/宽护城河评级及其久期，并列出前三项竞争优势与前三项脆弱点及估值含义。",
+      "category": "research",
+      "nameEn": "Competitive Analysis",
+      "exampleEn": "Using a listed company's public annual report (e.g., a 10-K), investor presentation and industry reports as inputs: first produce a one-page slide with an 11-dimension radar score and key-metrics panel, then an executive summary plus 11 detailed sections giving a 1–10 competitiveness score, a None/Narrow/Wide moat rating with durability horizon, and the top three advantages and vulnerabilities with valuation implications.",
+      "outputsEn": [
+        "One-page slide infographic summary (11-dimension radar/scorecard and key metrics)",
+        "Overall 1–10 competitiveness score with justification",
+        "Moat rating (None/Narrow/Wide) with durability assessment",
+        "Executive summary and 11-section detailed analysis document",
+        "Ranked top three competitive advantages and top three vulnerabilities",
+        "Investment implications: valuation multiple support, growth sustainability, downside scenarios and recommended action",
+        "Appendices: data tables, peer comparisons and geographic exposure information"
+      ],
+      "tags": [
+        "竞争分析",
+        "护城河",
+        "波特五力",
+        "价值链",
+        "供应链韧性",
+        "地缘政治风险",
+        "同业对标",
+        "投资研究"
+      ],
+      "inputsEn": [
+        "Company name, ticker symbol and business description",
+        "Recent financial filings (10-K, 10-Q, investor presentations)",
+        "Industry reports and competitive landscape data",
+        "Customer and supplier relationships and dependencies",
+        "Management commentary and strategic initiatives",
+        "Peer company public disclosures (for benchmarking)"
+      ],
+      "outputs": [
+        "一页幻灯片信息图摘要（11 维雷达图/计分卡与关键指标）",
+        "1–10 总体竞争力评分及理由",
+        "护城河评级（无/窄/宽）与久期判断",
+        "执行摘要与 11 章节详细分析文档",
+        "前三项竞争优势与前三项脆弱点排序",
+        "投资含义：估值倍数支撑、增长可持续性、下行情景与建议动作",
+        "附录：数据表、同业比较与地理敞口信息"
+      ],
+      "inputs": [
+        "公司名称、股票代码与业务描述",
+        "近期财务文件（10-K、10-Q、投资者演示）",
+        "行业报告与竞争格局数据",
+        "客户与供应商关系及依赖度",
+        "管理层表述与战略举措",
+        "同业公司公开披露数据（用于对标）"
+      ],
+      "methodEn": "Five-step workflow: (1) collect company name, ticker, business description, recent filings (10-K, 10-Q, investor presentations), industry and competitive-landscape reports, customer/supplier dependencies and management strategic commentary, prioritizing user-supplied documents and otherwise using web_search; (2) first build a one-page infographic with a presentation tool (the pptx skill), containing an 11-dimension radar/scorecard, 4–5 key metrics, green/yellow/red grading, moat indicator, supply-chain geographic exposure cues and an overall 1–10 competitiveness score, and present it first; (3) complete the 11 dimensions one by one per the methodology in references/analysis_framework.md, giving quantified metrics, trend direction, peer benchmarking, strengths/vulnerabilities and investment implications in each section; (4) synthesize a competitiveness score, moat rating (None/Narrow/Wide) with durability horizon (5/10/15+ years), top three advantages and top three vulnerabilities, valuation multiple support, growth sustainability, downside scenarios and recommended action; (5) deliver a professional-format output of an infographic cover page plus a detailed document (executive summary, 11 sections and appendices with data tables, peer comparisons and geographic exposure maps).",
+      "dependenciesEn": [
+        "web_search (public information retrieval)",
+        "pptx skill or an equivalent presentation-generation tool",
+        "Word/Markdown document authoring environment",
+        "references/analysis_framework.md (in-repository methodology detail for the 11 sections)"
+      ],
+      "notes": "本条目来源为仓库技能文件，已做来源核对，但未执行或验证其中任何步骤（source-checked, execution-unverified）。该框架为仓库作者提出的研究框架，并非任何投资者、机构或数据提供方的官方方法或背书。若用户未提供文件且公开检索不可得，相应维度必须明确写为数据缺口，不得将缺失数据默认为中性结论或无风险；评分与护城河评级应说明证据基础与置信度限制。文中提及的“2026 年”地缘政治环境假设属于作者设定，需按实际时点复核。",
+      "tagsEn": [
+        "competitive analysis",
+        "moat",
+        "Porter's Five Forces",
+        "value chain",
+        "supply-chain resilience",
+        "geopolitical risk",
+        "peer benchmarking",
+        "investment research"
+      ],
+      "notesEn": "This entry is derived from a repository skill file; it is source-checked but execution-unverified — no step was run or validated. The framework is the repository author's research framework, not an official method or endorsement of any investor, institution or data provider. Where user documents are not supplied and public retrieval is unavailable, the affected dimensions must be recorded as explicit data gaps; missing data must not be treated as a neutral conclusion or as absence of risk, and scores and moat ratings should state the evidentiary basis and confidence limits. The document's '2026 environment' geopolitical premise is the author's assumption and should be re-checked against the actual date.",
+      "method": "五步流程：（1）收集公司名称、股票代码、业务描述、近期文件（10-K、10-Q、投资者演示）、行业与竞争格局报告、客户/供应商依赖关系及管理层战略表述，用户提供的文件优先，否则用 web_search 补充；（2）先用演示文稿工具（pptx skill）制作一页信息图，含 11 维评分雷达图/计分卡、4–5 项关键指标、绿黄红分级、护城河评级标识、供应链地理敞口提示与总体 1–10 竞争力评分，并先行呈现；（3）按 references/analysis_framework.md 的完整方法论逐节完成 11 个维度的评估，每节给出定量指标、趋势判断、同业对标、优势与脆弱点及投资含义；（4）汇总竞争力评分、护城河评级（无/窄/宽）及久期（5/10/15 年以上）、前三项优势与前三项脆弱点、估值倍数支撑、增长可持续性、下行情景与建议动作；（5）以专业版式输出信息图首页加详细分析文档（执行摘要、11 节正文与附录数据表/同业比较/地理敞口）。",
+      "evidenceQuotes": [
+        "This skill provides a systematic 11-section framework for analyzing company competitiveness, producing institutional-quality investment research.",
+        "If the user provides specific documents or filings, prioritize those. Otherwise, use web_search to gather current information."
+      ],
+      "id": "skill-17c07a2eb20de387",
+      "author": "HHFinAi",
+      "originalName": "competitive-analysis",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/competitive-analysis/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/competitive-analysis/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "environment": "Python 环境；claude.ai 内联 show_widget/Visualizer 工具或本地文件渲染；需安装 pandas、loguru、pyecharts。",
+      "summary": "创建金融逻辑图与图表，包括投资传导链、Draw.io 流程图、情绪趋势图、ISQ 雷达图和 OHLCV K 线图，用于投资研究与信号映射。",
+      "environmentEn": "Python environment; claude.ai inline show_widget/Visualizer tool or local file rendering; requires pandas, loguru, pyecharts.",
+      "name": "复杂逻辑可视化",
+      "summaryEn": "Creates finance logic diagrams and charts such as transmission graphs, Draw.io flowcharts, sentiment trend charts, ISQ radar charts, and OHLCV candlestick charts for investment research and signal mapping.",
+      "dependencies": [
+        "pandas",
+        "loguru",
+        "pyecharts",
+        "scripts/visualizer.py",
+        "references/PROMPTS.md",
+        "show_widget/Visualizer 工具",
+        "present_files 工具"
+      ],
+      "example": "输入节点：Fed Rate Cut（Positive，逻辑：Lower real yields → risk-on）→ USD Weakens（Positive，逻辑：Dollar index falls as rate differential narrows）→ Gold Rallies（Positive，逻辑：Inverse USD relationship + safe haven demand）；调用 generate_transmission_graph 生成传播图，再以 render_chart_to_file 输出 output/chain.html。",
+      "category": "research",
+      "nameEn": "Complex Logic Visualizer",
+      "exampleEn": "Input nodes: Fed Rate Cut (Positive, logic: Lower real yields -> risk-on) -> USD Weakens (Positive, logic: Dollar index falls as rate differential narrows) -> Gold Rallies (Positive, logic: Inverse USD relationship + safe haven demand); call generate_transmission_graph to build the transmission graph, then render_chart_to_file to save output/chain.html.",
+      "outputsEn": [
+        "HTML files for interactive transmission graphs, Draw.io diagrams, sentiment trend charts, ISQ radar charts, or candlestick charts",
+        "downloadable or inline SVG/HTML charts"
+      ],
+      "tags": [
+        "投资逻辑",
+        "传导链",
+        "可视化",
+        "情绪分析",
+        "ISQ",
+        "K线图",
+        "Draw.io",
+        "HTML"
+      ],
+      "inputsEn": [
+        "investment logic description or node data (node_name, impact_type, logic, id, parent_id)",
+        "sentiment history data (date, score)",
+        "ISQ five-dimension scores (sentiment, confidence, intensity, expectation_gap, timeliness)",
+        "OHLCV pandas DataFrame (date, open, close, low, high, volume)",
+        "Draw.io mxGraphModel XML"
+      ],
+      "outputs": [
+        "HTML 文件（交互式传播图、Draw.io 图、情绪趋势图、ISQ 雷达图或 K 线图）",
+        "可下载或内嵌展示的 SVG/HTML 图表"
+      ],
+      "inputs": [
+        "投资逻辑描述或节点数据（node_name、impact_type、logic、id、parent_id）",
+        "情绪历史数据（date、score）",
+        "ISQ 五维评分（sentiment、confidence、intensity、expectation_gap、timeliness）",
+        "OHLCV pandas DataFrame（date、open、close、low、high、volume）",
+        "Draw.io mxGraphModel XML"
+      ],
+      "methodEn": "Workflow: parse the investment logic and extract nodes, links, and impact types; choose a chart type using the decision guide; structure inputs as a nodes_data list of dictionaries or a DataFrame; call the relevant VisualizerTools method (generate_transmission_graph, render_drawio_to_html, generate_sentiment_trend_chart, generate_isq_radar_chart, generate_stock_chart); save HTML with render_chart_to_file or render_drawio_to_html; present the file via present_files.",
+      "dependenciesEn": [
+        "pandas",
+        "loguru",
+        "pyecharts",
+        "scripts/visualizer.py",
+        "references/PROMPTS.md",
+        "show_widget/Visualizer tool",
+        "present_files tool"
+      ],
+      "notes": "该技能进行图表渲染与逻辑映射，不验证节点逻辑、情绪分数、ISQ 评分或行情数据的真实性；若输入数据缺失，应明确标注为数据缺口，不能以空图或缺口推断无事件、无风险或保证收益。技能说明来自仓库文件，属于来源已核验、执行未验证。",
+      "tagsEn": [
+        "investment logic",
+        "transmission chain",
+        "visualization",
+        "sentiment analysis",
+        "ISQ",
+        "candlestick chart",
+        "Draw.io",
+        "HTML"
+      ],
+      "notesEn": "This skill renders charts and maps logic; it does not validate node logic, sentiment scores, ISQ scores, or market data. If input data is missing, it must be explicitly labeled as a data gap; an empty chart or gap must not be used to infer no events, no risk, or guaranteed returns. The skill description is source-checked and execution-unverified.",
+      "method": "工作流：解析投资逻辑并提取节点、连线、影响类型；按决策表选择图表类型；把输入整理为 nodes_data 字典列表或 DataFrame；调用 VisualizerTools 对应方法（generate_transmission_graph、render_drawio_to_html、generate_sentiment_trend_chart、generate_isq_radar_chart、generate_stock_chart）；用 render_chart_to_file 或 render_drawio_to_html 保存 HTML；通过 present_files 呈现。",
+      "evidenceQuotes": [
+        "Renders an interactive force-directed graph via pyecharts. Nodes are colour-coded by impact type:",
+        "Rendering time-series output from the alphaear-sentiment skill — showing sentiment score evolution over time."
+      ],
+      "id": "skill-d0de342e5c6d92ec",
+      "author": "HHFinAi",
+      "originalName": "complex-logic-visualizer",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/complex-logic-visualizer/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/complex-logic-visualizer/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 239,
-      "repositories": 8,
+      "skills": 242,
+      "repositories": 9,
       "executionTestsRun": 0
     },
     "method": "Pinned original files and retained licenses; execution is unverified."
@@ -18642,7 +18933,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "5e262a0cf46c966ed739766eca6e60ae6a2d9cf4",
+      "commit": "0ee1ddb8586763d6051fb587350a26b13ce4d910",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -18664,8 +18955,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--5e262a0cf46c966ed739766eca6e60ae6a2d9cf4.zip",
-      "archiveSha256": "6e669b0dd64d86cc89e82b7a16c2c79932cb2f2d45b036062c8c4a99ff8a11ff",
+      "archive": "Jeromelll--finskillhub-catalog--0ee1ddb8586763d6051fb587350a26b13ce4d910.zip",
+      "archiveSha256": "2abe93abf480a27d7f34e24ffa3a2e05fb5caececafb849c94315ba0622da05b",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
@@ -18685,6 +18976,23 @@
       "archiveSha256": "fab97c8582ee3f233bcd9ec6269b2dda86540d87ae2451ab005c94387b6c60fa",
       "description": "来自 agiprolabs/claude-trading-skills 的金融投研技能，保留原始方法与依赖。",
       "descriptionEn": "Finance and investment research skills from agiprolabs/claude-trading-skills, with original methods and dependencies retained."
+    },
+    {
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseFile": "/licenses/HHFinAi--Institutional-Growth-Equity-Skills--LICENSE",
+      "licenseFiles": [
+        {
+          "sourcePath": "LICENSE",
+          "file": "/licenses/HHFinAi--Institutional-Growth-Equity-Skills--LICENSE"
+        }
+      ],
+      "archive": "HHFinAi--Institutional-Growth-Equity-Skills--30286e07965a8036696604c8db0116da53f5d800.zip",
+      "archiveSha256": "20f250514277f18cd3de831a8547c2932d281e782cebdf91a5d355be264c5339",
+      "description": "来自 HHFinAi/Institutional-Growth-Equity-Skills 的金融投研技能，保留原始方法与依赖。",
+      "descriptionEn": "Finance and investment research skills from HHFinAi/Institutional-Growth-Equity-Skills, with original methods and dependencies retained."
     }
   ]
 }
