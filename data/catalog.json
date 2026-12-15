@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "0ee1ddb8586763d6051fb587350a26b13ce4d910",
+      "commit": "0b55e94b9b278b4046ee270bc9407648565cb96a",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0ee1ddb8586763d6051fb587350a26b13ce4d910/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0b55e94b9b278b4046ee270bc9407648565cb96a/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0ee1ddb8586763d6051fb587350a26b13ce4d910/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0b55e94b9b278b4046ee270bc9407648565cb96a/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "0ee1ddb8586763d6051fb587350a26b13ce4d910",
+      "commit": "0b55e94b9b278b4046ee270bc9407648565cb96a",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0ee1ddb8586763d6051fb587350a26b13ce4d910/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0b55e94b9b278b4046ee270bc9407648565cb96a/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0ee1ddb8586763d6051fb587350a26b13ce4d910/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0b55e94b9b278b4046ee270bc9407648565cb96a/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "0ee1ddb8586763d6051fb587350a26b13ce4d910",
+      "commit": "0b55e94b9b278b4046ee270bc9407648565cb96a",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0ee1ddb8586763d6051fb587350a26b13ce4d910/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0b55e94b9b278b4046ee270bc9407648565cb96a/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0ee1ddb8586763d6051fb587350a26b13ce4d910/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0b55e94b9b278b4046ee270bc9407648565cb96a/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -18702,11 +18702,302 @@
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "tags": [
+        "企业网络",
+        "供应链动量",
+        "董事联结",
+        "网络中心性",
+        "SEC申报文件",
+        "尽职调查",
+        "合规"
+      ],
+      "outputsEn": [
+        "Network map: tabular or visual representation of company relationships",
+        "Signal summary: ranked opportunities with confidence scores",
+        "Due-diligence notes: verification status for each relationship",
+        "Risk factors: data-quality issues, concentration risk, compliance flags",
+        "Data-gap disclosure and compliance review notes"
+      ],
+      "exampleEn": "Example using only public, non-sensitive inputs: take one listed industrial manufacturer's public 10-K and extract disclosed customers and suppliers above 5% revenue materiality; pull directors' other board seats from its DEF 14A; supplement with institutional and insider holdings from 13F/Form 4. Build the weighted graph, compute degree and betweenness centrality, and test the customer-momentum ranking using revenue-weighted 12-month customer returns. Explicitly record data gaps: SEC rules require disclosure only of customers above 10% of revenue, some firms strategically withhold customer names, and director data carries survivorship bias.",
+      "notes": "已核对源文件内容，未执行任何步骤（source-checked, execution-unverified）：未验证EDGAR实时访问、检索结果或任何计算。源文件为仓库作者的研究框架，非任何投资机构或学者的官方技能或背书；文中的学术引用（Cohen & Frazzini 2008、Ali & Hirshleifer 2020、Larcker/So/Wang 2013、Cai & Sevilir 2012）及alpha数值为文献引用，不构成收益保证。数据缺口必须显式保留：SEC仅披露>10%收入客户、客户名称可能被隐去、董事数据存在幸存者偏差、已发表的alpha随扩散衰减；某一日无新闻或抓取失败不等于无重大事件或无风险。源文件引用的references目录文档未随本条目提供，需另行核对。合规边界以持牌法律意见为准，禁止使用重要非公开信息。",
+      "nameEn": "Corporate Network Analysis",
+      "evidenceQuotes": [
+        "Exploit slow information diffusion through supply chain relationships and director interlocks to identify predictable stock returns.",
+        "SEC disclosures only capture >10% revenue customers",
+        "Board data has survivorship bias (failed firms disappear)"
+      ],
+      "environment": "研究环境，需可访问公开的SEC EDGAR申报文件（10-K、DEF 14A、Form 3/4/5、13D/13G、13F）及用于客户加权动量的历史价格/收益数据；另需关系图构建与中心性计算的分析环境。源文件未指定具体软件或数据供应商。",
+      "name": "企业网络分析",
+      "dependencies": [
+        "SEC EDGAR 公开申报文件及其全文检索（10-K、DEF 14A、Form 3/4/5、13D/13G、13F）",
+        "仓库内引用文档：references/sec-data-guide.md、network-metrics.md、signal-generation.md、compliance-guide.md、academic-papers.md",
+        "关系图构建与度/介数/接近中心性计算的分析环境（源文件未指定具体工具）",
+        "历史价格/收益数据（用于客户动量排序，源文件未指定供应商）"
+      ],
+      "summaryEn": "Builds a corporate network from public SEC filings (supplier-customer links, shared directors, executive overlaps, cross-insider holdings) and derives research leads from network centrality and customer-momentum signals, with due-diligence and compliance review steps included.",
+      "example": "示例（仅用公开非敏感输入）：选取一家工业制造上市公司的公开10-K，提取其披露的、占收入>5%的主要客户与供应商；从DEF 14A提取董事在其他公司董事会的任职；从13F/Form 4补充机构与内部人持仓。据此构建加权关系图，计算度/介数中心性，并按主要客户加权12个月收益检验客户动量排序。同时显式记录数据缺口：SEC仅要求披露>10%收入客户、部分公司策略性隐去客户名称、董事数据存在幸存者偏差。",
+      "inputs": [
+        "目标公司或股票池名单",
+        "公开SEC申报文件：10-K（Item 1/7）、DEF 14A、Form 3/4/5、13D/13G、13F",
+        "客户加权动量的历史价格/收益数据（源文件未指定供应商）",
+        "公开财报电话会与新闻稿（用于合规范围内的信息整合）"
+      ],
+      "summary": "基于公开SEC申报文件构建企业间网络（供应商—客户、董事兼任、高管交叉任职、内部人交叉持股），通过网络中心性指标与客户动量等信号，识别信息扩散缓慢带来的研究线索，并附带尽职调查与合规审查步骤。",
+      "environmentEn": "Research environment with access to public SEC EDGAR filings (10-K, DEF 14A, Forms 3/4/5, 13D/13G, 13F) plus historical price/return data for weighting customer momentum; also requires a graph-analysis environment to construct the network and compute centrality. The source file specifies no particular software or data vendor.",
+      "outputs": [
+        "网络图谱（表格或可视化形式的企业关系表示）",
+        "信号摘要：带置信度排序的机会清单",
+        "尽职调查记录：每条关系的核验状态",
+        "风险因素：数据质量问题、集中度风险、合规标记",
+        "数据缺口与合规审查说明"
+      ],
+      "notesEn": "Source-checked, execution-unverified: no steps were run and no EDGAR live access, search results, or calculations were validated. This is the repository author's research framework, not an official skill or endorsement by any institution or cited academic; the cited papers (Cohen & Frazzini 2008, Ali & Hirshleifer 2020, Larcker/So/Wang 2013, Cai & Sevilir 2012) and alpha figures are literature references, not profit guarantees. Data gaps must stay explicit: SEC disclosure covers only customers above 10% of revenue, customer names may be withheld, director data has survivorship bias, and published alpha decays. A quiet news day or a failed retrieval must not be read as no material events or no risk. The referenced files under references/ are not included with this entry and need separate verification. Compliance boundaries require licensed legal advice; MNPI is prohibited.",
+      "methodEn": "Six-phase process: (1) identify the target company's network — supplier-customer links (>5% revenue materiality), directors' other directorships, executive cross-company positions, and insider holdings across connected firms; (2) collect public data in priority order: suppliers/customers from 10-K Item 1/7 (EDGAR full-text search), directors from DEF 14A, insider transactions from Forms 3/4/5, beneficial ownership from 13D/13G, institutional holdings from 13F; (3) build a weighted network graph (customer-supplier links weighted by revenue share, first- and second-degree director ties, executive overlaps, cross-holdings) and compute degree, betweenness and closeness centrality; (4) generate signals — rank the universe by revenue-weighted 12-month returns of major customers and go long the top quintile / short the bottom quintile, and flag new shared directors, clustered director buying, and high centrality combined with adverse events; (5) run the due-diligence checklist (multi-source confirmation, revenue materiality, relationship lasting >2 years, information asymmetry, liquidity, no material non-public information exposure); (6) compliance review — use only public filings, public calls/press releases and mosaic-style synthesis of immaterial public information; no MNPI and no shadow trading.",
+      "inputsEn": [
+        "Target company or stock-universe list",
+        "Public SEC filings: 10-K (Item 1/7), DEF 14A, Forms 3/4/5, 13D/13G, 13F",
+        "Historical price/return data for weighting customer momentum (vendor unspecified in source file)",
+        "Public earnings calls and press releases (for synthesis within compliance limits)"
+      ],
+      "method": "六阶段流程：1）识别目标公司网络，梳理供应商—客户关系（收入重要性>5%）、董事其他任职、高管跨公司职位及关联企业内部人持股；2）按优先级采集公开数据：供应商/客户取10-K Item 1/7（EDGAR全文检索），董事取DEF 14A，内部人交易取Form 3/4/5，受益所有权取13D/13G，机构持仓取13F；3）构建加权网络图（客户—供应商按收入占比加权、一度/二度董事联结、高管重叠、交叉持股），计算度中心性、介数中心性与接近中心性；4）生成信号：按主要客户加权12个月收益排序，做多前五分位、做空后五分位；关注新增共同董事、董事集中买入、高中心性叠加负面事件；5）按清单做尽职调查（多源确认、收入重要性、关系持续>2年、信息不对称、流动性、是否涉及重要非公开信息）；6）合规审查，仅使用公开申报、公开电话会与新闻稿及马赛克式信息整合，禁止使用重要非公开信息与影子交易。",
+      "tagsEn": [
+        "corporate networks",
+        "supply chain momentum",
+        "board interlocks",
+        "network centrality",
+        "SEC filings",
+        "due diligence",
+        "compliance"
+      ],
+      "dependenciesEn": [
+        "Public SEC EDGAR filings and their full-text search (10-K, DEF 14A, Forms 3/4/5, 13D/13G, 13F)",
+        "Repository-referenced documents: references/sec-data-guide.md, network-metrics.md, signal-generation.md, compliance-guide.md, academic-papers.md",
+        "Graph-analysis environment for building the network and computing degree/betweenness/closeness centrality (no specific tool named in the source file)",
+        "Historical price/return data for customer-momentum ranking (vendor unspecified in source file)"
+      ],
+      "category": "research",
+      "id": "skill-24466b8516a2a997",
+      "author": "HHFinAi",
+      "originalName": "corporate-network-analysis",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/corporate-network-analysis/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/corporate-network-analysis/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "tags": [
+        "DCF",
+        "估值",
+        "敏感性分析",
+        "蒙特卡洛",
+        "情景规划",
+        "风险评估",
+        "财务建模"
+      ],
+      "outputsEn": [
+        "Complete financial projections and free cash flow calculations",
+        "Terminal value, enterprise value, and equity value summary",
+        "Implied valuation multiples",
+        "Excel workbook containing the full model",
+        "Sensitivity tables, tornado charts, break-even analysis, and relationship charts",
+        "Valuation probability distribution, 90%/95% confidence intervals, mean/median/standard deviation, VaR, and probability of loss",
+        "Scenario comparison table, probability-weighted expected values, decision tree, and risk-return profiles"
+      ],
+      "exampleEn": "Use five years of public financial statements for a hypothetical company to build a base-case DCF with a 9% WACC and 2% perpetual growth, test sensitivity to growth and WACC, and run 5,000 Monte Carlo iterations to compare best, base, and worst scenarios.",
+      "notes": "已核对源文件，未执行其中脚本或验证输出结果。模型结论取决于假设质量，不能替代专业财务建议；源文件未提供具体公司财务数据、市场参数、概率分布、相关性假设或脚本依赖细节，使用时必须显式补充并说明这些数据缺口。该技能属于仓库作者的方法框架，不代表任何投资者或机构背书。",
+      "nameEn": "Financial Modeling Suite",
+      "evidenceQuotes": [
+        "Build complete DCF models with multiple growth scenarios",
+        "Run thousands of scenarios with probability distributions"
+      ],
+      "environment": "需要可运行随附 Python 脚本 dcf_model.py 和 sensitivity_analysis.py 的环境，并提供历史财务数据、折现率参数、概率分布与场景假设；源文件未说明具体操作系统、Python 版本、第三方库或数据源。",
+      "name": "财务建模套件",
+      "dependencies": [
+        "随附脚本 dcf_model.py",
+        "随附脚本 sensitivity_analysis.py",
+        "历史财务数据和市场参数输入",
+        "蒙特卡洛概率分布、相关性和迭代设置",
+        "用于生成 Excel 工作簿的电子表格工具（源文件未指定具体软件或库）"
+      ],
+      "summaryEn": "A financial modeling workflow for investment analysis, valuation, and risk assessment covering DCF, sensitivity analysis, Monte Carlo simulation, and scenario planning, with emphasis on documenting assumptions, model structure, and interpretation.",
+      "example": "使用一家虚构公司的五年公开财务报表构建基准 DCF：WACC 设为 9%，永续增长率为 2%，测试增长率与 WACC 的敏感性，并运行 5,000 次蒙特卡洛迭代，比较最佳、基准和最差情景。",
+      "inputs": [
+        "3-5 年历史财务报表",
+        "收入增长、营业利润率、资本开支和营运资金假设",
+        "终值增长率或退出倍数",
+        "折现率组成部分：无风险利率、贝塔、市场风险溢价",
+        "敏感性分析的基准模型、变量区间和跟踪指标",
+        "蒙特卡洛模拟的变量概率分布、相关性假设和迭代次数",
+        "情景定义、情景概率权重和关键绩效指标"
+      ],
+      "summary": "用于投资分析、估值与风险评估的财务建模工作流，覆盖 DCF、敏感性分析、蒙特卡洛模拟和情景规划，强调输入假设、模型结构与结果解释的透明记录。",
+      "environmentEn": "Requires an environment capable of running the included Python scripts dcf_model.py and sensitivity_analysis.py, plus historical financial data, discount-rate inputs, probability distributions, and scenario assumptions. The source file does not specify the operating system, Python version, third-party libraries, or data sources.",
+      "outputs": [
+        "完整财务预测与自由现金流计算",
+        "终值、企业价值和股权价值汇总",
+        "隐含估值倍数",
+        "包含完整模型的 Excel 工作簿",
+        "敏感性表、龙卷风图、盈亏平衡分析和关系图",
+        "估值概率分布、90%/95% 置信区间、均值/中位数/标准差及 VaR 和亏损概率",
+        "情景比较表、概率加权期望值、决策树和风险收益画像"
+      ],
+      "notesEn": "Source-checked, execution-unverified. Model conclusions depend on assumption quality and are not a substitute for professional financial advice. The source file does not provide company-specific financial statements, market parameters, probability distributions, correlation assumptions, or script dependency details; these data gaps must be explicitly supplied and documented. This is a repository-author framework, not an investor- or institution-endorsed skill.",
+      "methodEn": "Build multi-year projections from historical financial statements, calculate free cash flow, WACC, and terminal value, and derive enterprise and equity values. Test key variable ranges from a base case to produce sensitivity tables and tornado charts. Run Monte Carlo simulation with probability distributions, correlation assumptions, and iteration counts to produce valuation distributions, confidence intervals, and VaR. Build best/base/worst scenarios and compare probability-weighted outcomes.",
+      "inputsEn": [
+        "3-5 years of historical financial statements",
+        "Revenue growth, operating margin, capital expenditure, and working capital assumptions",
+        "Terminal growth rate or exit multiple",
+        "Discount-rate components: risk-free rate, beta, and market risk premium",
+        "Base-case model, variable ranges, and tracked metrics for sensitivity analysis",
+        "Probability distributions for uncertain variables, correlation assumptions, and iteration count for Monte Carlo simulation",
+        "Scenario definitions, probability weights, and key performance indicators"
+      ],
+      "method": "基于历史财务报表构建多年预测，计算自由现金流、WACC 与终值，得到企业价值和股权价值；以基准模型测试关键变量区间并生成敏感性表与龙卷风图；对不确定变量设定概率分布、相关性及迭代次数进行蒙特卡洛模拟，输出估值分布、置信区间与 VaR；再构建最佳/基准/最差情景并按概率加权比较。",
+      "tagsEn": [
+        "DCF",
+        "valuation",
+        "sensitivity analysis",
+        "Monte Carlo",
+        "scenario planning",
+        "risk assessment",
+        "financial modeling"
+      ],
+      "dependenciesEn": [
+        "Included script dcf_model.py",
+        "Included script sensitivity_analysis.py",
+        "Historical financial data and market-parameter inputs",
+        "Monte Carlo probability distributions, correlations, and iteration settings",
+        "Spreadsheet tooling for Excel workbook output (specific software or library not specified in the source file)"
+      ],
+      "category": "valuation",
+      "id": "skill-d1be8e911db5b82a",
+      "author": "HHFinAi",
+      "originalName": "creating-financial-models",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/creating-financial-models/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/creating-financial-models/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "tags": [
+        "DCF",
+        "估值",
+        "股权稀释",
+        "库存股法",
+        "假设转换法",
+        "SBC调整",
+        "Excel建模",
+        "敏感性分析",
+        "情景分析",
+        "上市公司"
+      ],
+      "outputsEn": [
+        "An Excel workbook with CoverSheet, IS, BS, CF, DCF, Diluted_Shares, Reverse_DCF, Sensitivity, Scenarios, and Trading_Comps tabs",
+        "Calculations for UFCF, SBC-adjusted FCF, WACC, terminal value, enterprise value, and equity value",
+        "A basic-to-fully-diluted share bridge and per-share value comparison",
+        "Sensitivity tables for revenue growth versus terminal assumptions and revenue growth versus EBIT margin",
+        "Bull/base/bear probability-weighted scenarios and reverse DCF results",
+        "A record of key assumptions and dilution inputs with source citations"
+      ],
+      "exampleEn": "Example: a user asks to build a DCF model for a listed company. The workflow identifies the ticker and sector; pulls about five years of historical statements; extracts basic shares, RSUs, options, warrants, convertibles, PSUs, and SBC disclosures from 10-K/10-Q filings; selects a two-stage, three-stage, or sum-of-the-parts structure; builds revenue, margin, capex, working capital, and SBC forecasts; calculates UFCF, SBC-adjusted FCF, WACC, and terminal value; constructs the dilution bridge and basic versus fully diluted per-share values; and outputs a multi-tab Excel workbook with assumptions, sensitivities, scenarios, and trading comparables.",
+      "notes": "本条目已依据提供的SKILL.md做来源核对，但执行未验证：未运行代码，也未验证模型输出。数据依赖Yahoo Finance与SEC EDGAR；接口失败、字段缺失或披露不完整时，必须保留为明确数据缺口，不能据此视为没有稀释或没有相关事项。文中对Rosenbaum & Pearl、Damodaran和McKinsey的方法引用仅为来源说明，不表示其认可或背书。输出为分析模型，不构成投资建议或收益保证。",
+      "nameEn": "DCF Valuation with Share Dilution Analysis",
+      "evidenceQuotes": [
+        "Build professional DCF valuation models for publicly traded companies with institutional-grade share dilution analysis following Rosenbaum & Pearl's \"Investment Banking: Valuation, LBOs, M&A, and IPOs\" methodology.",
+        "**Network Requirements**: Requires access to Yahoo Finance (`query1.finance.yahoo.com`, `query2.finance.yahoo.com`) and SEC EDGAR (`data.sec.gov`, `www.sec.gov`)."
+      ],
+      "environment": "需要访问Yahoo Finance（query1.finance.yahoo.com、query2.finance.yahoo.com）和SEC EDGAR（data.sec.gov、www.sec.gov），使用Python及yfinance读取数据，并遵循xlsx格式规范生成Excel工作簿；若无法联网或披露不完整，相关输入必须标注为数据缺口。",
+      "name": "DCF估值与股权稀释分析",
+      "dependencies": [
+        "Python与yfinance",
+        "Yahoo Finance网络访问（query1.finance.yahoo.com、query2.finance.yahoo.com）",
+        "SEC EDGAR网络访问（data.sec.gov、www.sec.gov）",
+        "公司10-K/10-Q及招股书等披露文件",
+        "xlsx格式规范",
+        "Share_Dilution_Analysis_Knowledge.md项目知识文件",
+        "Rosenbaum & Pearl、Damodaran和McKinsey的方法参考"
+      ],
+      "summaryEn": "A discounted cash flow valuation workflow for public companies that combines historical financials, revenue and margin forecasts, WACC, terminal value, scenarios, and sensitivity analysis with share dilution treatment using the treasury stock method, if-converted method, RSU/PSU dilution, and SBC-adjusted FCF, producing a multi-tab Excel model.",
+      "example": "示例：用户要求“为某上市公司搭建DCF模型”。流程：确定股票代码与行业；拉取约5年历史报表；从10-K/10-Q提取基本股数、RSU、期权、认股权证、可转债、PSU和SBC披露；选择两阶段、三阶段或分部加总模型；构建收入、利润率、资本开支、营运资金与SBC预测；计算UFCF、SBC调整后FCF、WACC与终值；生成稀释桥及基本/完全稀释每股价值；输出含假设、敏感性、情景和同业比较的多工作表Excel。",
+      "inputs": [
+        "股票代码、公司名称与当前市场价格",
+        "行业、子行业及商业模式",
+        "约5年历史利润表、资产负债表和现金流量表",
+        "10-K/10-Q中的基本股数、RSU、期权、认股权证、可转债、PSU及SBC披露",
+        "无风险利率、Beta、股权风险溢价、税率与债务成本等WACC参数",
+        "用户可覆盖的收入增长、EBIT利润率、资本开支、营运资金、SBC占比、终值增长或退出倍数及情景概率",
+        "同业公司估值倍数与必要的分部数据"
+      ],
+      "summary": "面向上市公司的现金流折现估值工作流，结合历史财务数据、收入与利润率预测、WACC、终值、情景和敏感性分析，并用库存股法、假设转换法、RSU/PSU及SBC调整处理股权稀释，输出多工作表Excel模型。",
+      "environmentEn": "Requires access to Yahoo Finance (query1.finance.yahoo.com, query2.finance.yahoo.com) and SEC EDGAR (data.sec.gov, www.sec.gov), Python with yfinance for data retrieval, and xlsx formatting conventions for the Excel workbook; if network access fails or disclosures are incomplete, the affected inputs must be marked as data gaps.",
+      "outputs": [
+        "包含CoverSheet、IS、BS、CF、DCF、Diluted_Shares、Reverse_DCF、Sensitivity、Scenarios和Trading_Comps工作表的Excel工作簿",
+        "UFCF、SBC调整后FCF、WACC、终值、企业价值与股权价值计算",
+        "基本股数与完全稀释股数的稀释桥及每股价值对比",
+        "收入增长与终值、收入增长与EBIT利润率等敏感性表",
+        "牛/基准/熊概率加权情景及反推DCF结果",
+        "带来源引用的关键假设和稀释输入记录"
+      ],
+      "notesEn": "Source-checked against the supplied SKILL.md; execution-unverified: no code was run and no model output was validated. Data depend on Yahoo Finance and SEC EDGAR; failed access, missing fields, or incomplete disclosures must remain explicit data gaps and must not be treated as no dilution or no relevant event. Method references to Rosenbaum & Pearl, Damodaran, and McKinsey are citations, not endorsements. The output is an analytical model, not investment advice or a guarantee of returns.",
+      "methodEn": "Identify ticker, sector, and business model; pull about five years of historical financials from Yahoo Finance and supplement with SEC EDGAR 10-K/10-Q disclosures on segments, SBC, and dilution; select a two-stage, three-stage, or sum-of-the-parts structure; forecast revenue, EBIT margin, tax rate, D&A, capex, working capital, and SBC; calculate UFCF and SBC-adjusted FCF; build WACC with CAPM and compute terminal value via Gordon growth or exit multiple; construct a dilution bridge using basic shares, RSUs, in-the-money options and warrants under the treasury stock method, in-the-money convertibles under the if-converted method, and probability-weighted PSUs; remove in-the-money convertible debt from EV to avoid double counting; report both basic and fully diluted per-share values; and produce reverse DCF, sensitivity tables, bull/base/bear scenarios, and trading comparables with citations such as 10-K page references.",
+      "inputsEn": [
+        "Ticker, company name, and current market price",
+        "Sector, sub-sector, and business model",
+        "About five years of historical income statement, balance sheet, and cash flow data",
+        "10-K/10-Q disclosures for basic shares, RSUs, options, warrants, convertibles, PSUs, and SBC",
+        "WACC inputs including risk-free rate, beta, equity risk premium, tax rate, and cost of debt",
+        "User-overridable assumptions for revenue growth, EBIT margin, capex, working capital, SBC percentage, terminal growth or exit multiple, and scenario probabilities",
+        "Peer valuation multiples and required segment data"
+      ],
+      "method": "识别股票代码、行业与商业模式；从Yahoo Finance拉取约5年历史财务数据，并用SEC EDGAR的10-K/10-Q补充分部、SBC及稀释披露；按公司特征选择两阶段、三阶段或分部加总模型；预测收入、EBIT利润率、税率、折旧摊销、资本开支、营运资金和SBC；计算UFCF及SBC调整后FCF；用CAPM构建WACC并计算Gordon增长或退出倍数终值；建立基本股数、RSU、价内期权和认股权证的库存股法、价内可转债的假设转换法及概率加权PSU的稀释桥；将价内可转债从EV中剔除以避免重复计算；同时输出基本与完全稀释每股价值，并制作反推DCF、敏感性表、牛/基准/熊情景和同业比较，附10-K页码等来源引用。",
+      "tagsEn": [
+        "DCF",
+        "valuation",
+        "share dilution",
+        "treasury stock method",
+        "if-converted method",
+        "SBC adjustment",
+        "Excel modeling",
+        "sensitivity analysis",
+        "scenario analysis",
+        "public companies"
+      ],
+      "dependenciesEn": [
+        "Python and yfinance",
+        "Yahoo Finance network access (query1.finance.yahoo.com, query2.finance.yahoo.com)",
+        "SEC EDGAR network access (data.sec.gov, www.sec.gov)",
+        "Company 10-K/10-Q and prospectus disclosures",
+        "xlsx formatting conventions",
+        "The Share_Dilution_Analysis_Knowledge.md project knowledge file",
+        "Method references from Rosenbaum & Pearl, Damodaran, and McKinsey"
+      ],
+      "category": "valuation",
+      "id": "skill-3ae9579b55339c50",
+      "author": "HHFinAi",
+      "originalName": "dcf-valuation",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/dcf-valuation/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/dcf-valuation/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 242,
+      "skills": 245,
       "repositories": 9,
       "executionTestsRun": 0
     },
@@ -18933,7 +19224,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "0ee1ddb8586763d6051fb587350a26b13ce4d910",
+      "commit": "0b55e94b9b278b4046ee270bc9407648565cb96a",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -18955,8 +19246,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--0ee1ddb8586763d6051fb587350a26b13ce4d910.zip",
-      "archiveSha256": "2abe93abf480a27d7f34e24ffa3a2e05fb5caececafb849c94315ba0622da05b",
+      "archive": "Jeromelll--finskillhub-catalog--0b55e94b9b278b4046ee270bc9407648565cb96a.zip",
+      "archiveSha256": "85df5ecd43e408af72611842e0f20ce3f2a92aed3bae5c0c9fad995f23b8dd5f",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
