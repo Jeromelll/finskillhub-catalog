@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "0b55e94b9b278b4046ee270bc9407648565cb96a",
+      "commit": "ad7f280115a8d3962d1061bbf80a97caeedbbd3f",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0b55e94b9b278b4046ee270bc9407648565cb96a/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/ad7f280115a8d3962d1061bbf80a97caeedbbd3f/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0b55e94b9b278b4046ee270bc9407648565cb96a/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/ad7f280115a8d3962d1061bbf80a97caeedbbd3f/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "0b55e94b9b278b4046ee270bc9407648565cb96a",
+      "commit": "ad7f280115a8d3962d1061bbf80a97caeedbbd3f",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0b55e94b9b278b4046ee270bc9407648565cb96a/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/ad7f280115a8d3962d1061bbf80a97caeedbbd3f/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0b55e94b9b278b4046ee270bc9407648565cb96a/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/ad7f280115a8d3962d1061bbf80a97caeedbbd3f/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "0b55e94b9b278b4046ee270bc9407648565cb96a",
+      "commit": "ad7f280115a8d3962d1061bbf80a97caeedbbd3f",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0b55e94b9b278b4046ee270bc9407648565cb96a/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/ad7f280115a8d3962d1061bbf80a97caeedbbd3f/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/0b55e94b9b278b4046ee270bc9407648565cb96a/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/ad7f280115a8d3962d1061bbf80a97caeedbbd3f/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -18993,11 +18993,291 @@
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "tagsEn": [
+        "earnings-analysis",
+        "equity-research",
+        "quarterly-results",
+        "financial-statements",
+        "earnings-call",
+        "10-Q",
+        "investment-research"
+      ],
+      "example": "用某上市公司公开的 Q2 10-Q、财报新闻稿、电话会记录、上一季度与上年同期数据及可获得的卖方一致预期，按 Parse→Compare→Diagnose→Decide 流程生成一页速览或完整备忘录，并显式列出缺失的一致预期或电话会数据。",
+      "inputsEn": [
+        "Company name/ticker, sector, and market capitalization",
+        "Fiscal quarter and reporting date to analyze",
+        "Uploaded or retrieved earnings releases/8-Ks, 10-Q/10-K filings, and call transcripts",
+        "Consensus estimates (revenue, EPS, margins, etc.)",
+        "Prior-quarter and prior-year financial data",
+        "Stock context (trailing 12-month return, recovery from 52-week low, drawdown from all-time high, post-print reaction)"
+      ],
+      "dependencies": [
+        "Python 打分脚本 `scripts/score_earnings.py`",
+        "参考文档 `references/scoring-engine.md` 与 `references/parsing-checklist.md`",
+        "上传文件读取能力（`pdf-reading`、`file-reading`）",
+        "Word 文档生成能力（`docx`）",
+        "Web 搜索与公开或可访问数据源（公司公告、Yahoo Finance、Visible Alpha、Seeking Alpha 等）"
+      ],
+      "evidenceQuotes": [
+        "The skill is a four-layer analytical framework (Parse → Compare → Diagnose → Decide) anchored by a Python scoring engine at `scripts/score_earnings.py` that produces a mechanical composite verdict, flag inventory, and expectations regime classification.",
+        "Missing inputs are not blockers. The scorer accepts partial input and applies neutral defaults for anything not passed."
+      ],
+      "method": "按四层框架 Parse→Compare→Diagnose→Decide 执行：先核验并解析财报新闻稿/8-K、10-Q/10-K 与电话会；再与上一季度、上年同期、一致预期、同业及估值历史比较；在 Compare 末尾运行 `scripts/score_earnings.py` 取得评分、结论层级、flag 与预期状态；随后逐项解释增长、利润率、现金质量、资产负债表及叙事变化并回应所有 flag；最后给出情景、重定价路径、仓位动作与可监控的失效条件，并按打分器路由生成交付物。",
+      "name": "季度财报分析",
+      "summaryEn": "A quarterly earnings research workflow for public equities: parse earnings releases, 10-Q/10-K filings, and call transcripts; compare results across QoQ, YoY, consensus, peers, and valuation history; run a scoring engine for a mechanical verdict; diagnose growth, margins, cash quality, balance sheet, and narrative shifts; and produce an earnings sheet, full memo, risk map, or trade note.",
+      "nameEn": "earnings-analysis",
+      "notesEn": "Source-checked, execution-unverified: this entry describes the skill in the source file; the scorer, file readers, Word document builder, and web searches were not executed. If consensus estimates, call transcripts, stock context, prior-period data, or search access are missing, they must be recorded as explicit data gaps; neutral scorer defaults must not be read as no risk or no material events. Outputs are research workflow artifacts and do not guarantee profit.",
+      "summary": "面向公开股票的季度财报研究工作流：解析财报新闻稿、10-Q/10-K 与电话会记录，进行环比、同比、一致预期、同业和估值比较，运行打分器生成机械结论，再诊断增长、利润率、现金质量、资产负债表与叙事变化，最终输出财报速览、完整备忘录、风险地图或交易提示。",
+      "outputs": [
+        "一页财报速览（Word）",
+        "完整财报备忘录（Word，4–6页）",
+        "风险地图（Markdown 表格或 React 组件）",
+        "交易提示（3–5段，按用户要求）",
+        "打分器输出的综合评分、结论层级、预期状态与 flag 清单"
+      ],
+      "exampleEn": "Using a public company's Q2 10-Q, earnings release, call transcript, prior-quarter and prior-year data, and any available consensus estimates, run the Parse → Compare → Diagnose → Decide workflow to produce a one-page earnings sheet or full memo, explicitly listing any missing consensus or transcript data.",
+      "category": "earnings",
+      "environmentEn": "An analysis environment with access to uploaded source files or web search; when using uploads, read from `/mnt/user-data/uploads/` and rely on the public `pdf-reading`, `file-reading`, and `docx` skills; running the scorer requires Python. Without files, rely on web search and public/accessible sources; unavailable access must be recorded as a data gap.",
+      "outputsEn": [
+        "One-page earnings sheet (Word)",
+        "Full earnings memo (Word, 4–6 pages)",
+        "Risk map (Markdown table or React component)",
+        "Trade note (3–5 paragraphs, on user request)",
+        "Scorer output with composite score, verdict tier, expectations regime, and flag inventory"
+      ],
+      "inputs": [
+        "公司名称/股票代码、行业与市值",
+        "待分析财季与报告日期",
+        "上传或检索到的财报新闻稿/8-K、10-Q/10-K 与电话会记录",
+        "市场一致预期（收入、EPS、利润率等）",
+        "上一季度及上年同期财务数据",
+        "股价背景（12个月回报、52周低点回升、历史高点回撤、财报后反应）"
+      ],
+      "tags": [
+        "财报分析",
+        "股票研究",
+        "季度业绩",
+        "财务报表",
+        "电话会",
+        "10-Q",
+        "投资研究"
+      ],
+      "notes": "来源核对、执行未验证：本条目描述源文件所述技能，未执行打分器、文件读取器、Word 文档生成器或 Web 搜索。若一致预期、电话会记录、股价背景、历史季度数据或搜索访问缺失，必须记录为明确数据缺口；打分器的中性默认值不能被解读为无风险或无重大事件。输出为研究流程产物，不构成收益保证。",
+      "dependenciesEn": [
+        "Python scoring script `scripts/score_earnings.py`",
+        "Reference documents `references/scoring-engine.md` and `references/parsing-checklist.md`",
+        "Uploaded-file readers (`pdf-reading`, `file-reading`)",
+        "Word document generation (`docx`)",
+        "Web search and public/accessible data sources (company releases, Yahoo Finance, Visible Alpha, Seeking Alpha, etc.)"
+      ],
+      "methodEn": "Follow the four-layer framework Parse → Compare → Diagnose → Decide: first validate and parse earnings releases/8-Ks, 10-Q/10-K filings, and call transcripts; then compare against the prior quarter, prior-year period, consensus, peers, and valuation history; at the end of Compare, run `scripts/score_earnings.py` to obtain a composite score, verdict tier, flag inventory, and expectations regime; then diagnose growth, margins, cash quality, balance sheet, and narrative shifts and address every fired flag; finally provide scenarios, repricing path, position actions, and monitorable invalidation conditions, and produce deliverables according to the scorer's routing.",
+      "environment": "需要可访问上传原始文件或 Web 搜索能力的分析环境；若使用上传文件，读取 `/mnt/user-data/uploads/`，并依赖 `pdf-reading`、`file-reading` 与 `docx` 公共技能；运行打分器需要 Python。无文件时依赖 Web 搜索与公开或可访问来源；无法访问时记录数据缺口。",
+      "id": "skill-4612e94d6a4b66b6",
+      "author": "HHFinAi",
+      "originalName": "earnings-analysis",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/earnings-analysis/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/earnings-analysis/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "tagsEn": [
+        "financial analysis",
+        "valuation",
+        "DCF",
+        "ratio analysis",
+        "sensitivity analysis"
+      ],
+      "example": "使用一家非敏感上市公司的公开年报、同业公开数据和先例交易公开信息，按本流程完成比率分析、DCF 与可比公司估值，并给出基准、乐观和悲观情景下的估值区间及数据缺口。",
+      "inputsEn": [
+        "Historical income statements, balance sheets, and cash flow statements",
+        "Peer company financial and valuation multiple data",
+        "Public precedent transaction information",
+        "Valuation assumptions including growth rates, discount rates, and margins",
+        "Qualitative factors and risk information"
+      ],
+      "dependencies": [
+        "历史财务报表与公开披露文件",
+        "同业与先例交易数据来源",
+        "关键估值假设与折现率输入",
+        "财务建模环境，具体工具未指定"
+      ],
+      "evidenceQuotes": [
+        "Gather historical financial statements (income statement, balance sheet, cash flow)",
+        "Perform scenario analysis (base case, bull case, bear case)"
+      ],
+      "method": "先收集并核验利润表、资产负债表和现金流量表，识别异常与缺失数据；再计算盈利能力、流动性、杠杆与效率比率；随后构建 DCF、可比公司分析和先例交易分析模型；通过基准、乐观和悲观情景测试增长率、折现率和利润率等关键假设；最后交叉验证多种估值方法，记录假设依据、风险因素和数据缺口，并输出结论。",
+      "name": "财务分析",
+      "summaryEn": "A systematic financial analysis workflow for companies and investment opportunities, covering financial statement data verification, ratio analysis, DCF, comparable company and precedent transaction valuation, scenario sensitivity analysis, and investment conclusions.",
+      "nameEn": "Financial Analysis",
+      "notesEn": "This entry is compiled from the supplied SKILL.md text and is source-checked but execution-unverified; no live data interfaces or tool execution validation are provided. Missing data must be recorded as explicit data gaps and must not be interpreted as absence of risk or events.",
+      "summary": "提供公司及投资机会的系统化财务分析流程，覆盖财报数据核验、财务比率分析、DCF、可比公司与先例交易估值、情景敏感性分析以及投资结论输出。",
+      "outputs": [
+        "研究发现执行摘要",
+        "包含假设的详细财务模型",
+        "带有敏感性分析的估值区间",
+        "包含风险评估的投资建议",
+        "支持图表与可视化"
+      ],
+      "exampleEn": "Use public annual reports, peer public data, and public precedent transaction information for a non-sensitive listed company to complete ratio analysis, DCF and comparable company valuation, and report valuation ranges under base, bull, and bear scenarios together with data gaps.",
+      "category": "valuation",
+      "environmentEn": "An analyst research environment for assembling historical financial statements and building valuation models; the source does not specify particular software, live data interfaces, or automation tools.",
+      "outputsEn": [
+        "Executive summary of findings",
+        "Detailed financial model with assumptions",
+        "Valuation range with sensitivity analysis",
+        "Investment recommendation with risk assessment",
+        "Supporting charts and visualizations"
+      ],
+      "inputs": [
+        "历史利润表、资产负债表和现金流量表",
+        "同业公司财务与估值倍数数据",
+        "先例交易公开信息",
+        "估值假设，包括增长率、折现率和利润率等",
+        "定性因素与风险信息"
+      ],
+      "tags": [
+        "财务分析",
+        "估值",
+        "DCF",
+        "比率分析",
+        "敏感性分析"
+      ],
+      "notes": "本条目依据所给 SKILL.md 文本整理，属来源已核对、执行未验证；未提供实时数据接口或工具执行验证，缺失数据须显式列为数据缺口，不得视作无风险或无事件。",
+      "dependenciesEn": [
+        "Historical financial statements and public disclosures",
+        "Peer and precedent transaction data sources",
+        "Key valuation assumptions and discount rate inputs",
+        "Financial modeling environment; specific tools are not specified"
+      ],
+      "methodEn": "Collect and verify income statements, balance sheets, and cash flow statements, identifying anomalies and missing data; calculate profitability, liquidity, leverage, and efficiency ratios; build DCF, comparable company, and precedent transaction models; test key assumptions such as growth rates, discount rates, and margins under base, bull, and bear scenarios; cross-validate multiple valuation methods, document assumptions and risk factors, and report conclusions and data gaps.",
+      "environment": "财务研究分析环境，用于整理历史财报并构建估值模型；来源未指定具体软件、实时数据接口或自动化工具。",
+      "id": "skill-ff2c7f6192abcf65",
+      "author": "HHFinAi",
+      "originalName": "financial-analysis",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/financial-analysis/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/financial-analysis/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "tagsEn": [
+        "growth equities",
+        "competitive moat",
+        "capital allocation",
+        "technology adoption",
+        "platform strategy",
+        "narrative analysis",
+        "investment thesis",
+        "qualitative research"
+      ],
+      "example": "以一家公开上市的高增长软件公司为例，输入其年报、投资者材料、行业报告及可观察的留存和定价数据，绘制7 Powers护城河、评分资本配置、识别叙事与反身性，并输出含数据缺口和买入/持有/卖出触发条件的投资论点。",
+      "inputsEn": [
+        "Company name, ticker or identifier, and research scope",
+        "Public disclosures, financial statements, and investor materials",
+        "TAM/SAM and market-growth assumptions",
+        "Market-share, competitive landscape, ROIC, and cost-of-capital evidence",
+        "CAC, LTV, payback, gross margin, cash flow, and capex data",
+        "Management capital-allocation record, ownership, compensation, and M&A history",
+        "Technology-adoption stage, platform-ecosystem, and narrative evidence",
+        "Industry reports, news, and other verifiable materials supplied by the analyst"
+      ],
+      "dependencies": [
+        "技术采用周期、竞争战略、平台战略、叙事经济学与资本配置等13项参考框架",
+        "公司披露文件与财务报表",
+        "行业、市场及竞争数据",
+        "管理层与资本配置记录",
+        "分析师的定性判断与可核验证据",
+        "未指定实时行情、数据库、代码执行或外部API"
+      ],
+      "evidenceQuotes": [
+        "This skill provides a structured methodology for analyzing growth stocks by integrating insights from 13 foundational sources on competitive strategy, technology adoption, narrative economics, and capital allocation.",
+        "The framework helps identify companies with durable competitive advantages positioned to compound value over extended periods."
+      ],
+      "method": "按六步流程执行：1）评估TAM/SAM、可持续增长、技术采用周期及是否处于超高速增长阶段；2）界定竞争场域，检验市场份额稳定性和持续高于资本成本的回报，识别7 Powers壁垒类型、强度与耐久性；3）分析CAC、LTV/CAC、回收期、毛利率、经营杠杆、现金流转化、营运资本、资本开支和ROIC等业务质量指标；4）按有机投资、并购纪律、股利、资产负债表、回购时机和薪酬等维度评估管理层资本配置与股东一致性；5）审视主导叙事、被定价程度、反身性及可能改变叙事的事件；6）记录机会、护城河、业务、管理层、叙事、关键风险及买入/持有/卖出触发条件，并明确数据缺口。",
+      "name": "成长股分析框架",
+      "summaryEn": "A structured research workflow for growth equities covering market opportunity, competitive moats, business quality, management capital allocation, narrative perception, and valuation context. It produces an investment thesis, key risks, and buy/hold/sell triggers. The framework emphasizes qualitative judgment and durability of competitive advantage rather than precise intrinsic-value calculation.",
+      "nameEn": "Growth Stock Analysis Framework",
+      "notesEn": "Source-checked, execution-unverified: based only on the supplied framework text; no code was run, no live data or database was accessed, and analyst execution was not verified. The method is qualitative rather than a precise valuation; missing financial, market, competitive, or management data must remain explicit gaps and must not be treated as absence of risk or material events. Cited authors and frameworks are repository-author organizing frameworks, not official skills endorsed by those authors or investors.",
+      "summary": "一套结构化的成长股研究工作流，围绕市场机会、竞争壁垒、商业模式质量、管理层资本配置、叙事认知与估值背景展开分析，并输出投资论点、关键风险与买卖持有触发条件。该框架强调定性判断和竞争优势的耐久性，不提供精确内在价值计算。",
+      "outputs": [
+        "成长股投资论点文档",
+        "市场机会与采用阶段评估",
+        "护城河类型、强度与耐久性判断",
+        "业务质量与单位经济分析",
+        "管理层资本配置评分与红旗清单",
+        "叙事、市场认知与定价背景评估",
+        "关键风险、数据缺口与买入/持有/卖出触发条件"
+      ],
+      "exampleEn": "For a listed high-growth software company, supply its annual report, investor materials, industry reports, and observable retention and pricing evidence; map its 7 Powers moat, score capital allocation, assess narrative and reflexivity, and output a thesis with explicit data gaps and buy/hold/sell triggers.",
+      "category": "research",
+      "environmentEn": "Suitable for an LLM research assistant or analyst desktop environment; requires company disclosures and industry/market evidence to be supplied. The source specifies no code execution, database, live quotes, financial-data terminal, or external API dependency.",
+      "outputsEn": [
+        "Growth-stock investment thesis document",
+        "Market-opportunity and adoption-stage assessment",
+        "Moat type, intensity, and durability assessment",
+        "Business-quality and unit-economics analysis",
+        "Management capital-allocation score and red-flag list",
+        "Narrative, market-perception, and valuation-context assessment",
+        "Key risks, data gaps, and buy/hold/sell triggers"
+      ],
+      "inputs": [
+        "公司名称、证券代码及研究范围",
+        "公开披露文件、财务报表与投资者材料",
+        "TAM/SAM及市场增长假设",
+        "市场份额、竞争格局、ROIC与资本成本证据",
+        "CAC、LTV、回收期、毛利率、现金流与资本开支数据",
+        "管理层资本配置、ownership、薪酬与并购记录",
+        "技术采用阶段、平台生态与叙事证据",
+        "分析师提供的行业报告、新闻及其他可核验材料"
+      ],
+      "tags": [
+        "成长股",
+        "竞争壁垒",
+        "资本配置",
+        "技术采用",
+        "平台战略",
+        "叙事分析",
+        "投资论点",
+        "定性研究"
+      ],
+      "notes": "已做来源核对但未验证执行：仅依据所提供框架文本，未运行代码、未接入实时数据或数据库，也未验证分析师执行结果。该方法偏重定性判断而非精确估值；缺失的财务、市场、竞争或管理层数据必须保留为明确数据缺口，不能视为无风险或无重大事件。文中引用的作者与框架属于仓库作者的研究组织方式，不是原作者或投资者背书的官方技能。",
+      "dependenciesEn": [
+        "The 13 referenced frameworks on technology adoption, competitive strategy, platform strategy, narrative economics, and capital allocation",
+        "Company disclosures and financial statements",
+        "Industry, market, and competitive data",
+        "Management and capital-allocation records",
+        "Analyst qualitative judgment and verifiable evidence",
+        "No live quotes, database, code execution, or external API is specified"
+      ],
+      "methodEn": "Use a six-step workflow: 1) assess TAM/SAM, sustainable growth, technology-adoption stage, and whether the market is in hypergrowth; 2) define the competitive arena, test for market-share stability and sustained returns above the cost of capital, and identify the 7 Powers barrier type, intensity, and durability; 3) analyze business quality through CAC, LTV/CAC, payback, gross-margin trajectory, operating leverage, cash-flow conversion, working-capital intensity, capex, and ROIC; 4) evaluate management capital allocation and shareholder alignment across organic investment, M&A discipline, dividends, balance sheet, buyback timing, and compensation; 5) examine the dominant narrative, how much is priced in, reflexivity, and events that could change it; 6) document opportunity, moat, business, management, narrative, key risks, and buy/hold/sell triggers, while explicitly recording data gaps.",
+      "environment": "适用于LLM研究助手或分析师桌面环境；需要提供公司披露、行业与市场证据。文件未指定代码执行、数据库、实时行情、财务数据终端或外部API依赖。",
+      "id": "skill-512d53be921b22cb",
+      "author": "HHFinAi",
+      "originalName": "growth-stock-analysis",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/growth-stock-analysis/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/growth-stock-analysis/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 245,
+      "skills": 248,
       "repositories": 9,
       "executionTestsRun": 0
     },
@@ -19224,7 +19504,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "0b55e94b9b278b4046ee270bc9407648565cb96a",
+      "commit": "ad7f280115a8d3962d1061bbf80a97caeedbbd3f",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -19246,8 +19526,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--0b55e94b9b278b4046ee270bc9407648565cb96a.zip",
-      "archiveSha256": "85df5ecd43e408af72611842e0f20ce3f2a92aed3bae5c0c9fad995f23b8dd5f",
+      "archive": "Jeromelll--finskillhub-catalog--ad7f280115a8d3962d1061bbf80a97caeedbbd3f.zip",
+      "archiveSha256": "decff4f05dfed965ee323d88ea773032c8cc9e2003b04c3febc9648afe4fa1fe",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
