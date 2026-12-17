@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5635,9 +5635,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "ad7f280115a8d3962d1061bbf80a97caeedbbd3f",
+      "commit": "62e72275988c9ee7dcf392b87e41ea3b7ab7415c",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/ad7f280115a8d3962d1061bbf80a97caeedbbd3f/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/62e72275988c9ee7dcf392b87e41ea3b7ab7415c/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5646,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/ad7f280115a8d3962d1061bbf80a97caeedbbd3f/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/62e72275988c9ee7dcf392b87e41ea3b7ab7415c/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5705,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "ad7f280115a8d3962d1061bbf80a97caeedbbd3f",
+      "commit": "62e72275988c9ee7dcf392b87e41ea3b7ab7415c",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/ad7f280115a8d3962d1061bbf80a97caeedbbd3f/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/62e72275988c9ee7dcf392b87e41ea3b7ab7415c/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5716,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/ad7f280115a8d3962d1061bbf80a97caeedbbd3f/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/62e72275988c9ee7dcf392b87e41ea3b7ab7415c/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5777,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "ad7f280115a8d3962d1061bbf80a97caeedbbd3f",
+      "commit": "62e72275988c9ee7dcf392b87e41ea3b7ab7415c",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/ad7f280115a8d3962d1061bbf80a97caeedbbd3f/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/62e72275988c9ee7dcf392b87e41ea3b7ab7415c/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5788,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/ad7f280115a8d3962d1061bbf80a97caeedbbd3f/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/62e72275988c9ee7dcf392b87e41ea3b7ab7415c/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -19273,11 +19273,275 @@
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "environment": "本地 Python 环境：PyPI 安装 matplotlib、pillow、numpy；需加载仓库内的 scripts/generate_infographic.py，references/ 下的图表示例、配色、字体和网格文档为可选参考。无网络或数据源依赖，也没有数据校验环节。",
+      "method": "五步工作流：1) 数据评估，明确单一主叙事、3-5 个支撑指标、对比维度（时间序列/同业/分类拆分）与视觉层级；2) 版式选择，在 Hero 指标、四象限、流程、仪表盘、A/B 对比五种结构中选择；3) 视觉组件选择，从瀑布图、横向条形图、环形图、面积折线图、子弹图、热力图、迷你 KPI 卡片、小型对比表、RAG 状态中挑选用法；4) 应用排版规范，12×12 网格定位以避免重叠，边距不低于 0.5 英寸、区块间距 0.25 英寸、白底留白 ≥30%，并统一字号层级与配色；5) 强制加入执行摘要标题、3-4 条要点框、来源与数据截止日期戳及可选的保密/草稿标记。实现方式为 Python 调用 PIL/Pillow 与 matplotlib，按尺寸预设产出 PNG 或 PDF。",
+      "exampleEn": "Build a competitive-analysis one-pager from public filings: headline states revenue growth is accelerating at +23% year over year, supporting metrics are USD 847m revenue, 1,662 customers and 118% net revenue retention, using a hero-metric layout with a revenue waterfall bridge and a three-row comparison table, rendered as a 1920x1080 transparent PNG with a footer reading source and data as of 30 September 2024.",
+      "inputs": [
+        "结构化财务数据与关键指标（如收入、EBITDA、客户数、净收入留存率）",
+        "分析结论与单句主叙事（so-what）",
+        "对比维度数据（时间序列、同业对比、分类拆分）",
+        "数据来源与数据截止日期",
+        "输出规格（尺寸预设、是否透明背景、PNG 或 PDF）"
+      ],
+      "notesEn": "This entry is source-checked against the supplied SKILL.md text but execution-unverified: the referenced scripts/generate_infographic.py, the IBCharts and InfographicCanvas classes and the references/ files were not read or run here, so their existence and behaviour are unconfirmed. The reference to Goldman, Morgan Stanley or JP Morgan visual standards is the repository author's own wording, not an official standard or endorsement by those firms. All figures are illustrative examples; where sources, dates or supporting metrics are missing, the data gap must be flagged explicitly rather than filled by interpolation or guesswork, and conclusions must not be reverse-engineered from a desired layout.",
+      "environmentEn": "Local Python environment: matplotlib, pillow and numpy installed from PyPI; requires the repository file scripts/generate_infographic.py, with the references/ documents on chart gallery, colour systems, typography and grids as optional support. No network or data-feed dependency and no built-in data validation step.",
+      "dependencies": [
+        "Python 3",
+        "matplotlib",
+        "pillow (PIL)",
+        "numpy",
+        "仓库内脚本 scripts/generate_infographic.py",
+        "仓库内 references/ 文档（chart-gallery.md、color-systems.md、typography-guide.md、layout-grids.md，可选）"
+      ],
+      "outputsEn": [
+        "One-page infographic PNG (default 1920x1080 transparent background, optionally 3840x2160 or print sizes)",
+        "Optional PDF print-ready output",
+        "Finished layout containing executive headline, 3-4 takeaway bullets, comparison table and source/date stamp"
+      ],
+      "dependenciesEn": [
+        "Python 3",
+        "matplotlib",
+        "pillow (PIL)",
+        "numpy",
+        "Repository script scripts/generate_infographic.py",
+        "Repository references/ documents (chart-gallery.md, color-systems.md, typography-guide.md, layout-grids.md; optional)"
+      ],
+      "inputsEn": [
+        "Structured financial data and key metrics (e.g. revenue, EBITDA, customer count, net revenue retention)",
+        "Analytical conclusions and a one-sentence primary narrative",
+        "Comparison dimensions (time series, peer comparison, category breakdown)",
+        "Data sources and data-as-of date",
+        "Output specification (size preset, transparent background, PNG or PDF)"
+      ],
+      "name": "投行风格一页式信息图生成",
+      "nameEn": "Investment Banking One-Pager Infographic",
+      "tags": [
+        "信息图",
+        "一页式摘要",
+        "数据可视化",
+        "投行版式",
+        "研究报告",
+        "版面网格",
+        "matplotlib"
+      ],
+      "summaryEn": "Turns financial data, metrics and analytical conclusions into a one-page institutional-style infographic: it first frames the primary narrative and supporting metrics, then selects a layout and chart components, applies a consistent typography, palette and grid system, and requires an executive headline, a key-takeaways box and a source/date stamp, producing a transparent PNG or a PDF.",
+      "example": "用公开财报数据制作竞争分析一页式信息图：主叙事为“收入增长加速，同比 +23%”，支撑指标为收入 8.47 亿美元、客户数 1,662、净收入留存率 118%，版式选用 Hero 指标加瀑布桥图与三行对比表，输出 1920×1080 透明背景 PNG，页脚标注“来源：公开财报｜数据截至 2024 年 9 月 30 日”。",
+      "tagsEn": [
+        "infographic",
+        "one-pager",
+        "data-visualization",
+        "banking-format",
+        "research-report",
+        "layout-grid",
+        "matplotlib"
+      ],
+      "summary": "将财务数据、指标和分析结论组织成一页式机构风格信息图：先梳理主叙事与支撑指标，再选择版式与图表组件，按统一的字体、配色和网格规范排版，并强制加入执行摘要标题、要点框与来源日期戳，最终输出透明背景 PNG 或 PDF。",
+      "evidenceQuotes": [
+        "Before creating, identify:\n1. **Primary narrative** – What's the single most important insight?\n2. **Supporting data points** – 3-5 key metrics that reinforce the narrative",
+        "Generated via Python using `PIL/Pillow` and `matplotlib` with grid-based layout to prevent overlapping."
+      ],
+      "notes": "本条目已对照所提供 SKILL.md 文本核实，但未执行验证：仓库内提到的 scripts/generate_infographic.py、IBCharts/InfographicCanvas 类及各 references/ 文件本次未读取或运行，其存在性与行为未经确认。文中“Goldman/Morgan Stanley/JP Morgan 视觉标准”属仓库作者自述，并非这些机构的官方标准或背书。所有数字均为示例；若来源、日期或支撑指标缺失，必须显式标注数据缺口，不得以插值或推测填充，也不得以版面需要倒推结论。",
+      "methodEn": "Five-step workflow: 1) data assessment to fix a single primary narrative, 3-5 supporting metrics, comparison dimensions (time series, peer, category) and visual hierarchy; 2) layout selection among hero-metric, quadrant, flow, dashboard and A/B comparison structures; 3) visual component selection from waterfall, horizontal bar, donut, line-with-area, bullet, heatmap, mini KPI cards, compact comparison tables and RAG status; 4) applying typography and layout rules on a 12x12 grid to prevent overlap, with margins of at least 0.5 inch, 0.25 inch gutters, at least 30% white space, consistent type hierarchy and a fixed colour palette; 5) mandatory executive headline, 3-4 bullet takeaways box, source and data-as-of date stamp, plus optional confidentiality or draft mark. Implemented in Python with PIL/Pillow and matplotlib, rendering PNG or PDF at preset sizes.",
+      "outputs": [
+        "单页信息图 PNG（默认 1920×1080 透明背景，可选 3840×2160 或打印尺寸）",
+        "可选的 PDF 打印版输出",
+        "包含执行摘要标题、3-4 条要点框、对比表与来源日期戳的版式成品"
+      ],
+      "category": "research",
+      "id": "skill-590c6237cfe56a49",
+      "author": "HHFinAi",
+      "originalName": "ib-infographic",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/ib-infographic/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/ib-infographic/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "environment": "Node.js环境，需安装docx包（npm install -g docx）；用于生成Word文档。",
+      "method": "识别文件类型后，依次设置页面布局、样式主题、页眉页脚、字体与段落、表格与数字格式、目录与交叉引用、域和自动化、修订与批注，最后通过docx-js生成.docx；同时提供SEC/EDGAR和FINRA披露格式检查要点。",
+      "exampleEn": "Example: input a valuation-report draft containing a comparable-companies table, a DCF sensitivity table and header/footer requirements; apply US Letter page setup, styles, table borders and number formats, and generate a .docx file.",
+      "inputs": [
+        "文件类型（Pitch Book、CIM、公允意见书、估值报告、发行备忘录等）",
+        "待排版的文本、表格、图表和披露内容",
+        "页面、样式、页眉页脚、目录和域等格式要求",
+        "可选：机构格式规范或SEC/EDGAR/FINRA披露要求"
+      ],
+      "notesEn": "This is a document-formatting workflow; it does not validate underlying financial data, valuation assumptions or legal/compliance conclusions. SEC/EDGAR, FINRA and firm-style references (e.g., Goldman Sachs, Morgan Stanley, JP Morgan) are repository-author conventions, not official skills or endorsements by those firms. Outputs require human review. Source-checked, execution-unverified.",
+      "environmentEn": "Node.js environment with the docx package installed (npm install -g docx); used to generate Word documents.",
+      "dependencies": [
+        "Node.js",
+        "docx（npm包）",
+        "Word或兼容的.docx查看/编辑工具"
+      ],
+      "outputsEn": [
+        "Formatted .docx financial document",
+        "Applied page setup, styles, tables, headers/footers, TOC and fields for the document type",
+        "Optional tracked changes/comments and SEC/EDGAR formatting check results"
+      ],
+      "dependenciesEn": [
+        "Node.js",
+        "docx (npm package)",
+        "Word or compatible .docx viewer/editor"
+      ],
+      "inputsEn": [
+        "Document type (pitch book, CIM, fairness opinion, valuation report, offering memorandum, etc.)",
+        "Text, tables, charts and disclosure content to be formatted",
+        "Formatting requirements for page setup, styles, headers/footers, TOC and fields",
+        "Optional: firm formatting standards or SEC/EDGAR/FINRA disclosure requirements"
+      ],
+      "name": "投行报告排版",
+      "nameEn": "IB Report Formatting",
+      "tags": [
+        "投行文档",
+        "Word排版",
+        "docx",
+        "SEC/EDGAR",
+        "FINRA披露",
+        "估值报告",
+        "发行备忘录"
+      ],
+      "summaryEn": "A Word formatting workflow for investment-banking documents such as pitch books, CIMs, fairness opinions, valuation reports and offering memoranda; it applies a 12-step process for page setup, styles, tables, headers/footers, TOC, fields and collaboration features, then outputs a .docx file.",
+      "example": "示例：输入一份含可比公司表、DCF敏感性表和页眉页脚要求的估值报告草稿；按流程设置US Letter页面、样式、表格边框与数字格式，生成.docx文件。",
+      "tagsEn": [
+        "investment banking documents",
+        "Word formatting",
+        "docx",
+        "SEC/EDGAR",
+        "FINRA disclosures",
+        "valuation reports",
+        "offering memoranda"
+      ],
+      "summary": "面向投行文件（Pitch Book、CIM、公允意见书、估值报告、发行备忘录等）的Word排版工作流，按12步流程设置页面、样式、表格、页眉页脚、目录、域与协作功能，并生成.docx文件。",
+      "evidenceQuotes": [
+        "Comprehensive formatting for institutional-quality financial documents covering all 200+ Word formatting capabilities across 11 categories.",
+        "1. **Identify document type** – Pitch book, CIM, fairness opinion, valuation report, offering memo"
+      ],
+      "notes": "本技能为文档排版工作流，不验证底层财务数据、估值假设或法律/合规结论；SEC/EDGAR、FINRA及高盛/摩根士丹利/摩根大通等格式名称来自仓库作者的规范整理，不代表这些机构的官方技能或背书。输出需人工复核；源文件已核对，执行未验证。",
+      "methodEn": "Identify the document type, then set page layout, styles/themes, headers and footers, typography and paragraphs, tables and number formats, TOC and cross-references, fields and automation, track changes and comments, and finally generate a .docx via docx-js; includes SEC/EDGAR and FINRA disclosure formatting checkpoints.",
+      "outputs": [
+        "格式化的.docx金融文档",
+        "按文档类型应用的页面、样式、表格、页眉页脚、目录和域设置",
+        "可选的修订/批注与SEC/EDGAR格式检查结果"
+      ],
+      "category": "operations",
+      "id": "skill-2b5ce3744f68d7b2",
+      "author": "HHFinAi",
+      "originalName": "ib-report-formatting",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/ib-report-formatting/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/ib-report-formatting/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "environment": "本地或上下文 PDF 环境。本地 PDF 使用 pdfinfo、pdftotext、pdfimages、pdfplumber、pdftoppm 与 view 工具；以 document 块传入的 PDF 已含可视层，可跳过栅格化但仍可用工具抽取表格。",
+      "method": "按四阶段执行：1）用 pdfinfo 与首页文本分诊报告类型、日期、评级/目标价与页数；2）用 pdftotext 抽取叙述内容，用 pdfplumber 抽取财务与预测表格；3）对矢量图表页用 pdftoppm 栅格化后逐项读取标题、坐标轴、系列、标注与来源；4）按用户要求输出摘要、问答、结构化表格或多报告比较。多报告时比较目标价、参考价日期、预测轨迹、估值口径与覆盖缺口，并明确标注缺失报告、基准未核实及数据缺口；不得把无法访问或缺失数据解释为没有重大事件或风险。",
+      "exampleEn": "Public example: upload a 20-page sell-side company update and a sector report, ask for the rating, price target, reference-price date, and forecast tables, and compare the two. The output should include page-cited points, extracted tables, chart observations, a coverage-gap matrix, and data-gap notes.",
+      "inputs": [
+        "投资研究报告 PDF（卖方报告、年报/10-K、基金说明书、宏观展望等）",
+        "用户查询（摘要、定向问答、提取、比较、目标价等）",
+        "可选：公司名称、股票代码、报告日期、关注主题",
+        "多报告堆栈（≥2 份）"
+      ],
+      "notesEn": "Source-checked but execution-unverified; actual results depend on PDF readability, tool availability, and report completeness. The source requires page citations, report dates and reference-price dates, and explicit flags for missing reports, unverified definitions, and unreadable charts; no investment return is guaranteed.",
+      "environmentEn": "Local or in-context PDF environment. Local PDFs use pdfinfo, pdftotext, pdfimages, pdfplumber, pdftoppm, and a view tool; PDFs supplied as document blocks already include the visual layer, so rasterization can be skipped while table extraction tools remain available.",
+      "dependencies": [
+        "PDF 文件（本地路径或上下文 document 块）",
+        "pdfinfo",
+        "pdftotext",
+        "pdfimages",
+        "pdfplumber",
+        "pdftoppm",
+        "view 工具（读取栅格化页面）",
+        "pdfdetach（可选）",
+        "pdf-reading 技能（可选，用于 OCR、加密 PDF 等更深层机制）"
+      ],
+      "outputsEn": [
+        "Page-cited summaries or targeted Q&A",
+        "Extracted tables or structured data (tables/CSV/JSON)",
+        "Exhibit-by-exhibit notes on charts and visual exhibits",
+        "Multi-report comparison: side-by-side tables, estimate trajectories, coverage-gap matrix, and synthesized risks",
+        "Notes on data gaps, missing reports, and unverified bases"
+      ],
+      "dependenciesEn": [
+        "PDF files (local path or in-context document block)",
+        "pdfinfo",
+        "pdftotext",
+        "pdfimages",
+        "pdfplumber",
+        "pdftoppm",
+        "view tool (for reading rasterized pages)",
+        "pdfdetach (optional)",
+        "pdf-reading skill (optional, for deeper PDF mechanics such as OCR and encrypted PDFs)"
+      ],
+      "inputsEn": [
+        "Investment research report PDFs (sell-side notes, annual reports/10-Ks, fund factsheets, macro outlooks, etc.)",
+        "User queries (summaries, targeted Q&A, extraction, comparisons, price targets, etc.)",
+        "Optional: company name, ticker, report date, topics of interest",
+        "Multi-report stack (2 or more reports)"
+      ],
+      "name": "投资报告阅读器",
+      "nameEn": "Investment Report Reader",
+      "tags": [
+        "PDF解析",
+        "投研报告",
+        "卖方研究",
+        "年报",
+        "多报告比较",
+        "图表提取",
+        "数据抽取"
+      ],
+      "summaryEn": "A workflow for reading PDF investment research reports: triage report type and structure, extract narrative text, tables, and vector charts, then produce a targeted answer, structured dataset, or multi-report triangulation.",
+      "example": "公开示例：上传一份 20 页卖方公司更新和一份行业报告，要求提取评级、目标价、参考价日期及财务预测表，并比较两份报告。输出应给出带页码的要点、提取表格、图表观察、覆盖缺口矩阵和缺失数据说明。",
+      "tagsEn": [
+        "PDF parsing",
+        "investment research",
+        "sell-side research",
+        "annual reports",
+        "multi-report comparison",
+        "chart extraction",
+        "data extraction"
+      ],
+      "summary": "一套面向 PDF 投资研究报告的解析工作流：先分诊报告类型与结构，再抽取正文、表格与矢量图表，并按单报告问答、结构化数据导出或多报告三角验证输出结果。",
+      "evidenceQuotes": [
+        "Investment reports are **hybrid documents**. The thesis is in the prose, but the *evidence* is almost always in charts and tables — and most of those charts are vector graphics that `pdfimages` will silently miss.",
+        "When the user uploads two or more reports covering the same company, fund, or theme, do **not** treat them as independent summaries."
+      ],
+      "notes": "本技能已按源文件核对，但未执行验证；实际结果取决于 PDF 可读性、工具可用性和报告完整性。源文件明确要求保留页码引用、报告日期与参考价日期，并对缺失报告、未验证口径和不可读图表作显式说明；不保证投资收益。",
+      "methodEn": "Run a four-stage workflow: (1) use pdfinfo and cover-page text to triage report type, date, rating/target, and length; (2) use pdftotext for narrative and pdfplumber for financial and forecast tables; (3) rasterize vector-chart pages with pdftoppm and read title, axes, series, annotations, and source exhibit by exhibit; (4) output a summary, targeted answer, structured table, or multi-report comparison per request. For multiple reports, compare targets, reference-price dates, estimate trajectories, valuation bases, and coverage gaps; explicitly flag missing reports, unverified bases, and data gaps; never treat failed access or absent data as no material events or no risk.",
+      "outputs": [
+        "带页码引用的摘要或定向问答",
+        "提取的表格或结构化数据（表格/CSV/JSON）",
+        "图表与视觉展品的逐项说明",
+        "多报告比较：并列表、预测轨迹、覆盖缺口矩阵与风险综合",
+        "数据缺口、缺失报告与未验证基准备注"
+      ],
+      "category": "research",
+      "id": "skill-35b111df7f343df6",
+      "author": "HHFinAi",
+      "originalName": "investment-report-reader",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/investment-report-reader/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/investment-report-reader/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 248,
+      "skills": 251,
       "repositories": 9,
       "executionTestsRun": 0
     },
@@ -19504,7 +19768,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "ad7f280115a8d3962d1061bbf80a97caeedbbd3f",
+      "commit": "62e72275988c9ee7dcf392b87e41ea3b7ab7415c",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -19526,8 +19790,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--ad7f280115a8d3962d1061bbf80a97caeedbbd3f.zip",
-      "archiveSha256": "decff4f05dfed965ee323d88ea773032c8cc9e2003b04c3febc9648afe4fa1fe",
+      "archive": "Jeromelll--finskillhub-catalog--62e72275988c9ee7dcf392b87e41ea3b7ab7415c.zip",
+      "archiveSha256": "80d53a1b6b3fe5e003d326a5847a43e1a23b7f07384a5eb8065a76bd12dd4660",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
