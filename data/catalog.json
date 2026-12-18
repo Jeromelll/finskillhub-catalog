@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -575,7 +575,9 @@
         "workstream checklist",
         "red flags",
         "data room"
-      ]
+      ],
+      "seoTitle": "Operational Due Diligence Checklist: Workstreams & Red Flags",
+      "seoDescription": "Operational due diligence checklist covering financial, commercial, legal, operational and people workstreams, with priorities, owners and red flags."
     },
     {
       "id": "portfolio-monitoring",
@@ -3167,7 +3169,9 @@
         "gl recon",
         "operations",
         "Reconcile general ledger to subledger for a trad"
-      ]
+      ],
+      "seoTitle": "General Ledger Reconciliation: What It Is, Process & Policy",
+      "seoDescription": "What general ledger reconciliation is, how the GL-to-subledger process works, and how to match positions, classify breaks, and keep an audit trail."
     },
     {
       "id": "nav-tieout",
@@ -3605,7 +3609,9 @@
         "ic memo",
         "deals",
         "Draft a structured investment committee memo for"
-      ]
+      ],
+      "seoTitle": "Private Equity Investment Committee Memo: IC Memo Template & Example",
+      "seoDescription": "Private equity investment committee memo template and example: structure deal terms, diligence findings, returns, risks and a clear IC recommendation."
     },
     {
       "id": "geek-cn-financial-statement",
@@ -5635,9 +5641,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "62e72275988c9ee7dcf392b87e41ea3b7ab7415c",
+      "commit": "be5ef650cd41a3076b1f5b2c1d4f30bd2014e599",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/62e72275988c9ee7dcf392b87e41ea3b7ab7415c/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/be5ef650cd41a3076b1f5b2c1d4f30bd2014e599/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5646,7 +5652,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/62e72275988c9ee7dcf392b87e41ea3b7ab7415c/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/be5ef650cd41a3076b1f5b2c1d4f30bd2014e599/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5705,9 +5711,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "62e72275988c9ee7dcf392b87e41ea3b7ab7415c",
+      "commit": "be5ef650cd41a3076b1f5b2c1d4f30bd2014e599",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/62e72275988c9ee7dcf392b87e41ea3b7ab7415c/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/be5ef650cd41a3076b1f5b2c1d4f30bd2014e599/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5716,7 +5722,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/62e72275988c9ee7dcf392b87e41ea3b7ab7415c/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/be5ef650cd41a3076b1f5b2c1d4f30bd2014e599/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5777,9 +5783,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "62e72275988c9ee7dcf392b87e41ea3b7ab7415c",
+      "commit": "be5ef650cd41a3076b1f5b2c1d4f30bd2014e599",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/62e72275988c9ee7dcf392b87e41ea3b7ab7415c/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/be5ef650cd41a3076b1f5b2c1d4f30bd2014e599/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5788,7 +5794,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/62e72275988c9ee7dcf392b87e41ea3b7ab7415c/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/be5ef650cd41a3076b1f5b2c1d4f30bd2014e599/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -19537,11 +19543,307 @@
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "inputsEn": [
+        "Target company and company type (equipment, memory, foundry, fabless, or IDM)",
+        "Financial statements, segment data, share counts, and notes from SEC 10-K/10-Q filings",
+        "RSU, option, warrant, convertible, and PSU details",
+        "Public market prices, shares outstanding, debt, cash, and capex",
+        "Cycle indicators such as capacity, utilization, ASP, inventory, TAM, and spot prices",
+        "Historical valuation multiples, China/Taiwan exposure, and scenario probability assumptions"
+      ],
+      "evidenceQuotes": [
+        "Expert-level semiconductor industry valuation for institutional investment research.",
+        "Net New Shares = Options × (1 - Strike Price / Current Price)"
+      ],
+      "dependencies": [
+        "Yahoo Finance市场数据",
+        "SEC 10-K/10-Q申报文件及附件",
+        "SemiAnalysis及其他行业来源（作者列为高置信度，需独立核验）",
+        "Excel工作簿生成或查看环境"
+      ],
+      "environment": "电子表格建模环境；需要可读取公开SEC申报文件、市场数据和行业来源，并生成多工作表Excel模型。数据访问失败或字段缺失时必须记录数据缺口。",
+      "exampleEn": "For ASML, input public 10-K/10-Q share counts, RSUs, options, convertibles, revenue, capex, and segment data plus public market prices and cycle indicators; output a multi-tab equipment model, cycle-peak P/E valuation, TSM dilution bridge, SBC-adjusted free cash flow, and sensitivity tables. All inputs are public or non-sensitive.",
+      "methodEn": "Identify company type and select the valuation method, then gather market and SEC filing data and build segment revenue, margin, capex, and free cash flow projections using equipment, memory, foundry, or fabless templates. Build a fully diluted share bridge using Treasury Stock Method for in-the-money options and warrants, If-Converted Method for in-the-money convertibles, RSUs, and probability-weighted PSUs. Subtract stock-based compensation from unlevered free cash flow, calculate basic and diluted per-share value, and add China export-control, Taiwan-risk, cycle-position, and bull/base/bear sensitivity analysis.",
+      "category": "valuation",
+      "nameEn": "Semiconductor DCF Modeler",
+      "summaryEn": "A semiconductor equity research valuation workflow that selects cycle-peak P/E, SOTP, P/BV, residual income, or forward P/E by company type, and requires a TSM/If-Converted dilution bridge, SBC-adjusted free cash flow, and scenario/sensitivity analysis.",
+      "notesEn": "Source-checked but execution-unverified: no model was run and no live data was validated. If Yahoo Finance, SEC, or SemiAnalysis access fails, record explicit data gaps and do not interpret failed access or missing data as no material events or no risk. Model parameters and multiples are author-provided framework examples and must be checked against current public filings and market prices. References to Dr. Walden Rhines constants and SemiAnalysis are repository-author attributions, not independent verification or endorsement.",
+      "tags": [
+        "半导体",
+        "DCF",
+        "估值",
+        "股权研究",
+        "半导体周期",
+        "稀释分析",
+        "股权激励调整",
+        "情景分析"
+      ],
+      "dependenciesEn": [
+        "Yahoo Finance market data",
+        "SEC 10-K/10-Q filings and exhibits",
+        "SemiAnalysis and other industry sources (author-labelled high-confidence; independently verify)",
+        "Excel workbook creation or viewing environment"
+      ],
+      "outputs": [
+        "按公司类型组织的多工作表Excel估值模型",
+        "DCF、SOTP、P/BV、剩余收益或远期市盈率估值结果",
+        "TSM/If-Converted完全稀释股数桥和稀释百分比",
+        "SBC调整自由现金流及基本/稀释每股价值",
+        "Bull/Base/Bear情景、敏感性表、假设来源和模型检查清单",
+        "明确列示的数据缺口与来源限制"
+      ],
+      "environmentEn": "Spreadsheet modeling environment; requires access to public SEC filings, market data, and industry sources, and produces a multi-tab Excel model. Data gaps must be recorded when access fails or fields are missing.",
+      "name": "半导体DCF建模器",
+      "summary": "面向半导体股权研究的估值建模工作流，按设备、存储、晶圆代工、无晶圆厂和IDM类型选择周期峰值市盈率、分部加总、市净率、剩余收益或远期市盈率方法，并强制构建TSM/If-Converted稀释桥、SBC调整自由现金流及情景敏感性分析。",
+      "example": "以ASML为例，输入公开10-K/10-Q中的股本、RSU、期权、可转债、营收、资本开支和分部数据，以及公开市场价格与周期指标；输出设备类多表模型、周期峰值市盈率估值、TSM稀释桥、SBC调整自由现金流和敏感性表。所有输入均来自公开或非敏感来源。",
+      "method": "先识别公司类型并选择方法，再收集市场数据与SEC申报数据，按设备、存储、晶圆代工或无晶圆厂模板建立分部收入、利润率、资本开支和自由现金流预测；随后用库存股法处理价内期权与认股权证、用If-Converted法处理价内可转债，纳入RSU和概率加权PSU，形成完全稀释股数桥；从无杠杆自由现金流中扣除股权激励费用，输出基本与稀释每股价值，并加入中国出口管制、台湾风险、周期定位和Bull/Base/Bear敏感性分析。",
+      "tagsEn": [
+        "semiconductors",
+        "DCF",
+        "valuation",
+        "equity research",
+        "semiconductor cycle",
+        "dilution analysis",
+        "SBC adjustment",
+        "scenario analysis"
+      ],
+      "outputsEn": [
+        "Multi-tab Excel valuation model organized by company type",
+        "DCF, SOTP, P/BV, residual income, or forward P/E valuation results",
+        "TSM/If-Converted fully diluted share bridge and dilution percentage",
+        "SBC-adjusted free cash flow and basic/diluted per-share value",
+        "Bull/base/bear scenarios, sensitivity tables, sourced assumptions, and model checklist",
+        "Explicitly listed data gaps and source limitations"
+      ],
+      "inputs": [
+        "目标公司及公司类型（设备、存储、晶圆代工、无晶圆厂或IDM）",
+        "SEC 10-K/10-Q中的财务报表、分部数据、股本和附注",
+        "RSU、期权、认股权证、可转债和PSU明细",
+        "公开市场价格、流通股数、债务、现金及资本开支",
+        "产能、利用率、ASP、库存、TAM、现货价格等周期指标",
+        "历史估值倍数、China/Taiwan敞口和情景概率假设"
+      ],
+      "notes": "本条目已做来源核对，但未执行模型或验证数据，属于执行未验证。若Yahoo Finance、SEC或SemiAnalysis无法访问，应明确标记数据缺口，不得将访问失败或数据缺失解释为没有重大事件或没有风险。模型参数和倍数属于作者示例框架，需以最新公开申报和市场价格复核。文中对Dr. Walden Rhines常数及SemiAnalysis的引用是仓库作者标注，不构成独立验证或背书。",
+      "id": "skill-f6a45573f4eb94d3",
+      "author": "HHFinAi",
+      "originalName": "semi-dcf-modeler",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/semi-dcf-modeler/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/semi-dcf-modeler/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "inputsEn": [
+        "The secular trend or macro driver to analyse, with its quantifiable magnitude and timeframe",
+        "Coverage geography and investment-universe constraints (market cap, ADV, tradeable listing venue)",
+        "Optional list of target companies or sub-sectors",
+        "Accessible earnings-call transcripts, 10-K/20-F segment disclosures and investor-day materials",
+        "Regional or tiered pricing differences, where they exist"
+      ],
+      "evidenceQuotes": [
+        "Nodes with high trend pass-through and low value capture are the canonical trap. Flag every node on both axes.",
+        "Demand at least **two items from tiers 1–4** per company. Prepared-remarks narrative alone is unsubstantiated."
+      ],
+      "dependencies": [
+        "web_search / web_fetch 访问公开财报电话会记录与监管文件",
+        "10-K/20-F 分部与产品收入披露、投资者日材料",
+        "可选 Daloopa MCP（结构化历史财务）",
+        "可选 places_search / conversation_search（陌生子行业检索）",
+        "python-docx 或 ib-report-formatting 技能（生成 Word 备忘录）",
+        "可选 alphaear-logic-visualizer 技能（产业链图）",
+        "相邻技能：bg-lens、earnings-analysis、competitive-analysis、regime-map、thematic-investment-research"
+      ],
+      "environment": "公开网络检索与网页抓取（财报电话会记录、10-K/20-F、业绩材料与投资者日幻灯片）；可选 Daloopa MCP 获取结构化历史财务；可选 places_search / conversation_search 补充陌生子行业；用 python-docx 或 ib-report-formatting 技能生成 Word 备忘录；可选 alphaear-logic-visualizer 生成产业链图；与 bg-lens、earnings-analysis、competitive-analysis、regime-map、thematic-investment-research 等相邻技能配套。",
+      "exampleEn": "Worked example with public, non-sensitive inputs: theme 'rare-earth permanent magnets', driver stated as 2025 Chinese heavy-rare-earth export controls plus Western reshoring of separation capacity, universe limited to US/Australian listings above USD 2bn market cap and USD 20m ADV. Output: Phase 0 single-mechanism verdict, layered chain map with the vertical-integration collapse note, captive-capacity subtraction, cost-bearer exclusion list (EV and auto OEMs), candidate universe, per-company product/segment theme-exposure table, earnings-call evidence extracts tagged T1-T4, contractual/structural/positional value-capture verdicts, a falsification watchlist with numeric thresholds, and the memo SCPT_RareEarth_YYYYMMDD.docx.",
+      "methodEn": "Gated seven-phase workflow: Phase 0 theme-decomposition gate (single causal mechanism check, correlation of sub-drivers, shared customer base; tag each sub-theme evidence-positive, evidence-negative, evidence-mixed, already-falsified or no-listed-pure-play, dropping falsified and no-pure-play rows from analysis but keeping them in the output); Phase 1 states the trend as a quantified mechanism, not a narrative (driver with magnitude and timeframe, physical/economic mechanism, binding constraint, structural-events subphase covering M&A, government intervention, regulatory shocks, IP cliffs, price floors/ceilings, captive capacity, competitive exits and category rebrands; bifurcated regional pricing check; numeric falsification thresholds); Phase 2 builds the chain layer by layer (L1 primary, L2 pick-and-shovel, L3 enablers, L4 second-order; one causal sentence per layer or the node is dropped; vertical-integration collapse check; captive-capacity subtraction; cost-bearer flagging); Phase 3 populates candidates and screens on liquidity, pure-play exposure (>=25% of revenue or a discrete reportable segment) and listing access with ADR/non-US flags; Phase 4 maps product/segment-level theme exposure inward from L2/L3, sourced to 10-K segment disclosures, investor-day or latest earnings materials, or explicitly flagged as unsourced; Phase 5 extracts earnings-call evidence ranked by an evidence hierarchy (hard order-book data > guidance raises attributed to the trend > quantified mix shift or category rebrand > Q&A admissions > prepared-remarks narrative), requiring at least two tier 1-4 items per company and flagging stale (>4 months) or missing evidence; Phase 6 runs the value-capture test (customer concentration, supplier power, substitutability, pricing and gross-margin trajectory, competitive structure) and grades capture as contractual, structural or positional; Phase 7 outputs the memo: executive summary, rejected sub-themes, mechanism, structural events, chain table, candidate universe, per-company evidence pages, portfolio shape and weights, falsification watchlist, saved as SCPT_<trend>_<YYYYMMDD>.docx.",
+      "category": "research",
+      "nameEn": "Supply Chain Pass-Through",
+      "summaryEn": "Decomposes a secular driver into a layered supply chain, substantiates each node with hard evidence from the last two to four earnings calls (backlog, book-to-bill, guidance raises, structural customer/product mix shifts, Q&A admissions), and classifies every node as value captor, volume taker, optionality or cost bearer. Multi-mechanism bundles are forced through sub-theme decomposition first, vertical integration and captive capacity are collapsed and subtracted, and the output is an investment-committee-defensible thematic memo.",
+      "notesEn": "This entry is a research workflow curated by the repository author; it is not endorsed or certified by any named investor, company or institution. Company, deal and price examples in the source (e.g. Novo-Catalent, MP Materials and the DoW price-protection agreement, Lattice, Ambarella, Catalent) are the author's illustrative cases and must be re-verified against primary disclosures. The workflow is source-checked but execution-unverified: its outputs were not actually run or validated here, and nothing in it is investment advice. Hard limits: every quantitative claim must trace to a specific call date or filing; missing or inaccessible transcripts and segment data must remain an explicit data gap and never be filled by estimation; a last relevant call older than four months must be flagged as stale; and a genuinely quiet, source-verified period must be distinguished from unavailable or failed data access, which can never be read as no material events or no risk.",
+      "tags": [
+        "主题研究",
+        "产业链映射",
+        "价值捕获",
+        "财报电话会证据",
+        "证据核验",
+        "成本承担方识别",
+        "投委会备忘录"
+      ],
+      "dependenciesEn": [
+        "web_search / web_fetch access to public earnings-call transcripts and regulatory filings",
+        "10-K/20-F segment and product revenue disclosures plus investor-day materials",
+        "Optional Daloopa MCP for structured historical financials",
+        "Optional places_search / conversation_search for unfamiliar sub-sectors",
+        "python-docx or the ib-report-formatting skill to produce the Word memo",
+        "Optional alphaear-logic-visualizer skill for the chain diagram",
+        "Adjacent skills: bg-lens, earnings-analysis, competitive-analysis, regime-map, thematic-investment-research"
+      ],
+      "outputs": [
+        "子主题分解表与被剔除子主题的状态说明",
+        "机制的量化描述、约束瓶颈、结构性事件清单与可证伪阈值",
+        "分层产业链表（含垂直整合坍缩与自有产能扣除观察）",
+        "成本承担方剔除清单",
+        "候选公司池及三筛结果（流动性/纯正度/上市地）",
+        "每家公司产品/分部级主题敞口表",
+        "按 T1–T4 分级、带日期来源的电话会证据摘录",
+        "价值捕获判定与捕获类型（契约型/结构型/位置型）及走量者/期权型分类",
+        "组合形态与 5–8 只标的的权重逻辑",
+        "证伪观察清单与公司级红旗指标",
+        "备忘录文件 SCPT_<trend>_<YYYYMMDD>.docx"
+      ],
+      "environmentEn": "Public web search and page fetching (earnings-call transcripts, 10-K/20-F filings, earnings decks and investor-day materials); optional Daloopa MCP for structured historical financials; optional places_search / conversation_search for unfamiliar sub-sectors; python-docx or the ib-report-formatting skill to render the Word memo; optional alphaear-logic-visualizer for the chain diagram; pairs with adjacent skills bg-lens, earnings-analysis, competitive-analysis, regime-map and thematic-investment-research.",
+      "name": "供应链传导与价值捕获分析",
+      "summary": "从宏观驱动因素出发，把长期趋势机械拆解为分层产业链，逐节点用近2–4次财报电话会的硬证据（订单簿、book-to-bill、指引上调、结构性客户/产品结构位移、Q&A 承认）加以验证，并将每个节点分类为价值捕获者、走量者、期权型或成本承担方；对多机制捆绑主题强制先做子主题分解，对垂直整合与自有产能做坍缩与扣除处理，最终产出可在投委会上辩护的主题备忘录。",
+      "example": "示例（公开、非敏感输入）：主题为“稀土永磁”，驱动写为“2025年中国重稀土出口管制 + 西方重建分离产能”，投资范围限定美股/澳股、市值>20亿美元、日均成交额>2000万美元。输出包含：Phase 0 单一机制判定、分层产业链与垂直整合坍缩说明、自有产能扣除、成本承担方剔除清单（电动车与整车厂）、候选池、每家公司的产品/分部主题敞口表、按 T1–T4 标注的电话会证据摘录、契约型/结构型/位置型价值捕获判定、带数值阈值的证伪观察清单，以及备忘录 SCPT_RareEarth_YYYYMMDD.docx。",
+      "method": "门控式七阶段流程：Phase 0 子主题分解门（单一因果机制校验、子驱动相关性、客户群重叠；为每个子主题标注 evidence-positive / evidence-negative / evidence-mixed / already-falsified / no-listed-pure-play，剔除伪证与无纯正标的行但仍保留在输出中）；Phase 1 把趋势写成机制而非叙事（计量化驱动+时间窗、物理/经济机制、约束瓶颈、结构性事件子阶段：并购、政府干预、监管冲击、专利悬崖、价格上下限、自有产能、竞争退出、品类更名；区域/分级定价检查；数值化可证伪阈值）；Phase 2 分层产业链（L1 主源、L2 铲子、L3 使能、L4 二阶；每层一句因果句，写不出则剔除；垂直整合坍缩检查；自有产能扣除；成本承担方标记）；Phase 3 候选池与三筛（流动性、纯正度≥25%收入或有单独可披露分部、可交易上市地，ADR/非美上市须标注）；Phase 4 从 L2/L3 向内做产品/分部级主题敞口映射，须引述 10-K 分部披露、投资者日或最新业绩材料，无来源即声明无来源；Phase 5 电话会证据提取并按证据层级排序（硬订单簿数据 > 主题归因的指引上调 > 量化结构位移/品类更名 > Q&A 承认 > 准备好的讲稿叙事），每家公司至少两条来自第1–4级，证据过时（>4个月）或缺失必须明示；Phase 6 价值捕获测试（客户集中度、供应商议价、可替代性、定价与毛利率走势、竞争结构），并区分契约型/结构型/位置型价值捕获；Phase 7 输出备忘录：执行摘要、被剔除子主题、机制、结构性事件、产业链表、候选池、单公司证据页、组合形态与权重、证伪观察清单，文件命名 SCPT_<trend>_<YYYYMMDD>.docx。",
+      "tagsEn": [
+        "thematic research",
+        "supply chain mapping",
+        "value capture",
+        "earnings call evidence",
+        "evidence verification",
+        "cost-bearer screening",
+        "investment committee memo"
+      ],
+      "outputsEn": [
+        "Sub-theme decomposition table with status of excluded sub-themes",
+        "Mechanism statement, binding constraint, structural-events list and falsification thresholds",
+        "Layered supply-chain table with vertical-integration collapse and captive-capacity notes",
+        "Cost-bearer exclusion list",
+        "Candidate universe with liquidity, pure-play and listing screen results",
+        "Per-company product/segment theme-exposure table",
+        "Dated, T1-T4-tagged earnings-call evidence extracts",
+        "Value-capture verdicts typed contractual, structural or positional, plus volume-taker and optionality classifications",
+        "Portfolio shape with weighting logic for the 5-8 names carrying the thesis",
+        "Falsification watchlist and company-level red-flag indicators",
+        "Memo file SCPT_<trend>_<YYYYMMDD>.docx"
+      ],
+      "inputs": [
+        "待分析的长期趋势或宏观驱动因素，及其可计量规模与时间窗",
+        "覆盖地域、投资范围约束（市值、日均成交额、可交易上市地）",
+        "目标公司或子行业名单（可选）",
+        "可获取的财报电话会记录、10-K/20-F 分部披露与投资者日材料",
+        "区域或分级定价差异信息（若存在）"
+      ],
+      "notes": "本条目为仓库作者整理的投研工作流框架，非任何具名投资者、公司或机构的官方认可或背书；文中公司、交易与价格示例（如 Novo–Catalent、MP Materials 与 DoW 价格保护协议、Lattice、Ambarella、Catalent 等）仅为作者的示例性引用，需以原始披露复核。流程为来源核对的框架，执行结果未经实际运行验证（source-checked, execution-unverified），不构成投资建议。硬性限制：所有量化结论必须回溯到具体电话会日期或文件；电话会记录或分部数据缺失、无法访问时，必须保留为显式数据缺口，不得用估算补齐；最后一条相关电话会超过4个月须标注证据陈旧；真实“平淡期”与数据源不可用必须区分，访问失败或数据缺失绝不能被解读为无重大事件或无风险。",
+      "id": "skill-806f4bf2e4ac9cc7",
+      "author": "HHFinAi",
+      "originalName": "supply-chain-pass-through",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/supply-chain-pass-through/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/supply-chain-pass-through/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "inputsEn": [
+        "Research question and theme hypothesis to validate",
+        "Macro, industry, regulatory and adoption data",
+        "Company filings, segment data, earnings calls and governance materials",
+        "Value-chain, competitive landscape and customer/supplier information",
+        "Scenario assumptions, valuation parameters and portfolio constraints",
+        "Available industry, expert and alternative data, subject to access authorization"
+      ],
+      "evidenceQuotes": [
+        "Thematic investing identifies structural, long-duration trends reshaping economies and captures value across industries united by common secular drivers.",
+        "Execute phases sequentially, with gate reviews between major phases:"
+      ],
+      "dependencies": [
+        "研究仓库中的 references/ 与 assets/ 模板",
+        "公开监管披露与公司财报",
+        "市场数据终端：Bloomberg、FactSet、Capital IQ、Refinitiv、PitchBook",
+        "行业研究：Gartner、IDC、IHS Markit、Wood Mackenzie、IQVIA、BloombergNEF",
+        "替代数据：Google Trends、SimilarWeb、Glassdoor、Orbital Insight、Thinknum",
+        "专家网络、学术期刊、专利数据库、会议论文、VC 资金流与招聘数据"
+      ],
+      "environment": "研究桌面/终端环境，使用公开披露、市场数据终端、行业研究和替代数据；本技能只做研究与分析，不执行交易。",
+      "exampleEn": "Public, non-sensitive example: evaluate a grid-upgrade and energy-storage theme through the eight phases, validate DRIVER, build a pure-play/significant/enabler/watchlist universe, model 10–20 companies with five years of history plus five to ten years of forecasts, and provide bull/base/bear/stress valuation and thesis killers; log any missing data as an explicit data gap.",
+      "methodEn": "Execute eight sequential phases with gate reviews: validate themes against six DRIVER criteria; triangulate TAM using top-down and bottom-up methods; map the value chain and assess Porter's Five Forces plus regulation; build the thematic universe using revenue exposure, strategic commitment, growth attribution and liquidity; conduct financial, competitive and thematic-leverage deep dives on 10–20 companies; triangulate valuation with scenario-weighted DCF, comparable multiples and sum-of-the-parts; build theme/company risk matrices and thesis killers; and define sizing, staged entry, monitoring and exit rules.",
+      "category": "research",
+      "nameEn": "Thematic Investment Research",
+      "summaryEn": "An eight-phase institutional-quality thematic investment research framework covering theme identification and DRIVER validation, structural analysis, universe construction, company deep dives, valuation, risk, reporting, implementation and monitoring.",
+      "notesEn": "Source-checked, execution-unverified framework; no profit guarantee. Unavailable data must be logged as an explicit data gap, and failed access or absent data must not be treated as no material events or no risk; terminal, industry and alternative data use is subject to actual licenses and access.",
+      "tags": [
+        "主题投资",
+        "股票研究",
+        "价值链分析",
+        "情景估值",
+        "风险管理",
+        "投资组合实施"
+      ],
+      "dependenciesEn": [
+        "repository references/ and assets/ templates",
+        "public regulatory disclosures and company filings",
+        "market data terminals: Bloomberg, FactSet, Capital IQ, Refinitiv, PitchBook",
+        "industry research: Gartner, IDC, IHS Markit, Wood Mackenzie, IQVIA, BloombergNEF",
+        "alternative data: Google Trends, SimilarWeb, Glassdoor, Orbital Insight, Thinknum",
+        "expert networks, academic journals, patent databases, conference proceedings, VC flows and job-posting data"
+      ],
+      "outputs": [
+        "主题初筛与 DRIVER 验证/scoping 文档",
+        "TAM、价值链、竞争与监管结构分析",
+        "主题股票池与筛选结果（含分类和状态）",
+        "公司深度研究、财务模型与情景分析",
+        "概率加权估值与目标区间",
+        "主题/公司风险矩阵、监控指标与 thesis killers",
+        "研究报告与投资组合实施、退出和监控计划"
+      ],
+      "environmentEn": "Research desktop/terminal environment using public disclosures, market data terminals, industry research and alternative data; research and analysis only, with no trade execution.",
+      "name": "主题投资研究",
+      "summary": "提供从主题识别与 DRIVER 验证、结构性分析、股票池构建、公司深挖、估值、风险、报告到实施与监控的八阶段机构级主题投资研究框架。",
+      "example": "公开、非敏感示例：评估“电网升级与储能”主题，按八阶段流程验证 DRIVER，构建纯正/重要/使能与观察标的池，选取 10–20 家公司做 5 年历史加 5–10 年预测模型，给出 bull/base/bear/stress 估值与风险触发条件；若某项数据缺失，明确记录为数据缺口。",
+      "method": "按八阶段顺序推进并在阶段间设置 gate review：用 DRIVER 六项标准验证主题；以自顶向下与自底向上方法三角验证 TAM；绘制价值链并做五力与监管分析；按收入暴露、战略承诺、增长归属和流动性构建主题股票池；对 10–20 家公司做财务、竞争与主题杠杆深挖；用情景加权 DCF、可比倍数和分部加总交叉验证估值；建立主题/公司风险矩阵与 thesis killers；最后制定仓位、分批入场、监控与退出规则。",
+      "tagsEn": [
+        "thematic investing",
+        "equity research",
+        "value chain",
+        "scenario valuation",
+        "risk management",
+        "portfolio implementation"
+      ],
+      "outputsEn": [
+        "Initial theme scoping and DRIVER validation document",
+        "TAM, value-chain, competitive and regulatory structural analysis",
+        "Thematic universe and screening results with classifications and status",
+        "Company deep dives, financial models and scenario analysis",
+        "Probability-weighted valuation and target range",
+        "Theme/company risk matrices, monitoring indicators and thesis killers",
+        "Research report plus portfolio implementation, exit and monitoring plan"
+      ],
+      "inputs": [
+        "研究问题与待验证主题假设",
+        "宏观、行业、监管与采用率数据",
+        "公司财报、分部数据、电话会与治理资料",
+        "价值链、竞争格局与客户/供应商信息",
+        "情景假设、估值参数与投资组合约束",
+        "可用的行业研究、专家与替代数据（若获授权）"
+      ],
+      "notes": "该技能文件为来源已核对、执行未验证的框架；不保证收益。数据不可得时应记录为显式数据缺口，不能将访问失败或缺失数据视为无重大事件或无风险；终端、行业与替代数据的使用须遵守实际授权和数据许可。",
+      "id": "skill-31b917e761005752",
+      "author": "HHFinAi",
+      "originalName": "thematic-investment-research",
+      "repository": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills",
+      "commit": "30286e07965a8036696604c8db0116da53f5d800",
+      "sourcePath": "skills/thematic-investment-research/SKILL.md",
+      "sourceUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/skills/thematic-investment-research/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 251,
+      "skills": 254,
       "repositories": 9,
       "executionTestsRun": 0
     },
@@ -19768,7 +20070,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "62e72275988c9ee7dcf392b87e41ea3b7ab7415c",
+      "commit": "be5ef650cd41a3076b1f5b2c1d4f30bd2014e599",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -19790,8 +20092,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--62e72275988c9ee7dcf392b87e41ea3b7ab7415c.zip",
-      "archiveSha256": "80d53a1b6b3fe5e003d326a5847a43e1a23b7f07384a5eb8065a76bd12dd4660",
+      "archive": "Jeromelll--finskillhub-catalog--be5ef650cd41a3076b1f5b2c1d4f30bd2014e599.zip",
+      "archiveSha256": "10b0738f7f56bc5ce58d204cbd2ca362afa3bf9d5dc301671893c592ec44f116",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
