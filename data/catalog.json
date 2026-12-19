@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5641,9 +5641,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "be5ef650cd41a3076b1f5b2c1d4f30bd2014e599",
+      "commit": "1487f48db107be40a1f41d41b81baeb8521e8718",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/be5ef650cd41a3076b1f5b2c1d4f30bd2014e599/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1487f48db107be40a1f41d41b81baeb8521e8718/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5652,7 +5652,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/be5ef650cd41a3076b1f5b2c1d4f30bd2014e599/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1487f48db107be40a1f41d41b81baeb8521e8718/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5711,9 +5711,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "be5ef650cd41a3076b1f5b2c1d4f30bd2014e599",
+      "commit": "1487f48db107be40a1f41d41b81baeb8521e8718",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/be5ef650cd41a3076b1f5b2c1d4f30bd2014e599/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1487f48db107be40a1f41d41b81baeb8521e8718/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5722,7 +5722,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/be5ef650cd41a3076b1f5b2c1d4f30bd2014e599/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1487f48db107be40a1f41d41b81baeb8521e8718/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5783,9 +5783,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "be5ef650cd41a3076b1f5b2c1d4f30bd2014e599",
+      "commit": "1487f48db107be40a1f41d41b81baeb8521e8718",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/be5ef650cd41a3076b1f5b2c1d4f30bd2014e599/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1487f48db107be40a1f41d41b81baeb8521e8718/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5794,7 +5794,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/be5ef650cd41a3076b1f5b2c1d4f30bd2014e599/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/1487f48db107be40a1f41d41b81baeb8521e8718/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -19839,12 +19839,185 @@
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "exampleEn": "Use a schema-valid public audit JSON (version 1.0, including audit date, currency, warnings, data gaps, provenance and models.lynch.metrics.category) as input; run `python skills/lynch-research/validate.py --input audit.json --output decision.json` to produce one output-schema-compliant decision JSON. Any missing or unverified field remains an explicit data gap rather than an inferred value.",
+      "outputsEn": [
+        "one decision JSON matching schemas/output.schema.json",
+        "one verified primary category plus evidence and gap review",
+        "ranking limited to candidate/watchlist decisions under the same ranking_framework"
+      ],
+      "inputs": [
+        "version 1.0 统一审计结果（audit.json）",
+        "schemas/input.schema.json 输入模式",
+        "审计日期、币种、包版本、警告、数据缺口与 provenance 字段",
+        "可选的、由调用方单独提供并引用的外部研究"
+      ],
+      "inputsEn": [
+        "version 1.0 unified audit result (audit.json)",
+        "schemas/input.schema.json input schema",
+        "audit date, currency, package version, warnings, data gaps and provenance fields",
+        "optional external research supplied and separately cited by the caller"
+      ],
+      "example": "输入为通过输入模式校验的公开审计 JSON（version 1.0，含审计日期、币种、警告、数据缺口、provenance 及 models.lynch.metrics.category）；运行 `python skills/lynch-research/validate.py --input audit.json --output decision.json`，得到符合输出模式的单一决策 JSON。若字段缺失或未验证，应保留为明确数据缺口，而不是填入推测。",
+      "dependenciesEn": [
+        "public package output from trinity_agentic_kit.value_audit.audit_company (version 1.0)",
+        "schemas/input.schema.json",
+        "schemas/output.schema.json",
+        "Python",
+        "skills/lynch-research/validate.py (dependency-free validator)",
+        "optional external research supplied and cited by the caller"
+      ],
+      "name": "林奇式证据审计研究",
+      "notes": "来源已核对，执行未验证：本次未运行 validator、包输出或模式校验。林奇风格是仓库作者框架，并非 Peter Lynch、其遗产、雇主、出版商或相关机构的官方技能，也不表示其背书。输出仅为研究计算与证据整理，不构成投资建议、推荐、保证或目标收益。缺失数据、访问失败或警告必须保留为明确缺口，不能解释为无重大事件或无风险；只有经核实的安静日才可表述为无重大事件。可选的对外研究由调用方提供并单独引用，不得覆盖相冲突的审计 provenance。",
+      "notesEn": "Source-checked and execution-unverified: the validator, package output and schema checks were not run here. The Lynch style is a repository-author framework, not an official skill affiliated with or endorsed by Peter Lynch, his estate, employers, publishers or related organizations. Outputs are research calculations and evidence organization, not investment advice, recommendations, guarantees or target returns. Missing data, failed access or warnings must remain explicit gaps and must not be interpreted as no material events or no risk; only a verified quiet day may be described as having no material events. Optional external research belongs to the caller, must be cited separately and must never overwrite conflicting audit provenance.",
+      "environment": "Python 环境，使用公开 trinity_agentic_kit 包输出及所列输入/输出模式与 validator 文件；无需也不调用 Trinity 服务、SQLite、localhost 服务、私有 MCP 工具、数据库、金融适配器或需凭据的数据提供方。可选的对外研究必须由调用方提供并单独引用，且不得覆盖冲突的审计 provenance。",
+      "method": "1. 确认审计日期、币种、包版本、警告、数据缺口和 provenance。2. 按 schemas/input.schema.json 校验 audit.json。3. 将 models.lynch.metrics.category 作为初步分类而非事实，并确认一个主分类：slow_grower、stalwart、fast_grower、cyclical、asset_play、turnaround 或 unverified。4. 不将金融公司、周期股、资产型标的或困境反转标的放入普通 PEG 排行榜比较。5. 仅将 PEG 和林奇比率作为辅助计算，并审查韧性、矛盾证据、新鲜度和未解决缺口。6. 不虚构业务描述、周期位置、内部人活动、隐藏资产、催化剂或复苏行动。7. 输出符合 schemas/output.schema.json 的单一决策；仅对共享同一 ranking_framework 的 candidate/watchlist 决策排序。8. 运行无第三方依赖的 validator 校验输入输出。",
+      "methodEn": "1. Confirm the audit date, currency, package version, warnings, data gaps and provenance. 2. Validate audit.json against schemas/input.schema.json. 3. Treat models.lynch.metrics.category as a preliminary classification rather than a fact, and verify one primary category: slow_grower, stalwart, fast_grower, cyclical, asset_play, turnaround or unverified. 4. Do not place financial companies, cyclicals, asset plays or turnarounds on an ordinary PEG leaderboard. 5. Treat PEG and the Lynch ratio as supporting calculations only, and review resilience, contradictory evidence, freshness and unresolved gaps. 6. Do not invent business descriptions, cycle position, insider activity, hidden assets, catalysts or recovery actions. 7. Emit one decision matching schemas/output.schema.json, ranking only candidate/watchlist decisions that share the same ranking_framework. 8. Run the dependency-free validator for input and output checks.",
+      "category": "research",
+      "nameEn": "Lynch-Style Evidence-Aware Research",
+      "summaryEn": "Consumes a version 1.0 unified result from the public trinity_agentic_kit.value_audit.audit_company package, validates it against the input schema, checks audit date, currency, package version, warnings, data gaps and provenance, and treats models.lynch.metrics.category as preliminary only. It verifies one primary category among slow_grower, stalwart, fast_grower, cyclical, asset_play, turnaround or unverified. PEG and the Lynch ratio are supporting calculations only; resilience, contradictory evidence, freshness and unresolved gaps must be reviewed before emitting one output-schema-compliant decision. Ranking is limited to candidate/watchlist decisions sharing the same ranking_framework.",
+      "outputs": [
+        "符合 schemas/output.schema.json 的单一决策 JSON",
+        "一个经确认的主分类及证据/缺口审查结果",
+        "仅限相同 ranking_framework 下 candidate/watchlist 决策的排序结果"
+      ],
+      "summary": "消费公开包 trinity_agentic_kit.value_audit.audit_company 生成的 1.0 版统一审计结果，先按输入模式校验，再核对审计日期、币种、包版本、警告、数据缺口与 provenance，并将 models.lynch.metrics.category 仅视为初步分类；在 slow_grower、stalwart、fast_grower、cyclical、asset_play、turnaround 或 unverified 中确认一个主分类。PEG 与林奇比率仅作辅助计算，必须审查韧性、矛盾证据、新鲜度与未解决缺口，最终输出符合输出模式的单一决策，且仅在相同 ranking_framework 下排序。",
+      "dependencies": [
+        "trinity_agentic_kit.value_audit.audit_company 的公开包输出（version 1.0）",
+        "schemas/input.schema.json",
+        "schemas/output.schema.json",
+        "Python",
+        "skills/lynch-research/validate.py（无第三方依赖 validator）",
+        "可选外部研究（由调用方提供并引用）"
+      ],
+      "tagsEn": [
+        "research",
+        "valuation",
+        "evidence-audit",
+        "lynch-framework",
+        "data-gaps",
+        "schema-validation"
+      ],
+      "environmentEn": "Python environment using the public trinity_agentic_kit package output plus the listed input/output schemas and validator files; no Trinity service, SQLite, localhost service, private MCP tool, database, finance adapter or credentialed data provider is required or called. Optional external research must be supplied and cited separately by the caller and must not overwrite conflicting audit provenance.",
+      "evidenceQuotes": [
+        "Use this Skill only with a version `1.0` unified result emitted by",
+        "Do not compare financial companies, cyclicals, asset plays, or turnarounds",
+        "Treat PEG and the Lynch ratio as supporting calculations only."
+      ],
+      "tags": [
+        "研究",
+        "估值",
+        "证据审计",
+        "林奇框架",
+        "数据缺口",
+        "模式校验"
+      ],
+      "id": "skill-4fdeb3548b865327",
+      "author": "cloga",
+      "originalName": "lynch-research",
+      "repository": "https://github.com/cloga/trinity-agentic-kit",
+      "commit": "d09139bee9f0e7b82fe1516e004e2f7349aaa1b8",
+      "sourcePath": "skills/lynch-research/SKILL.md",
+      "sourceUrl": "https://github.com/cloga/trinity-agentic-kit/blob/d09139bee9f0e7b82fe1516e004e2f7349aaa1b8/skills/lynch-research/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/cloga/trinity-agentic-kit/blob/d09139bee9f0e7b82fe1516e004e2f7349aaa1b8/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
+    },
+    {
+      "exampleEn": "Given a claim that a valuation metric must be interpreted with its assumptions and an evidence summary with the matching source_id, produce an explanation package with cited scenes, deterministic QA results, and the disclaimer.",
+      "outputsEn": [
+        "Plain-language value-investing educational explanation package",
+        "Short scenes each citing at least one known source_id",
+        "Provider-neutral visual directions",
+        "Deterministic QA checks and issues list",
+        "Unchanged non-advice and non-affiliation disclaimer"
+      ],
+      "inputs": [
+        "至少一条证据记录",
+        "至少一条带 source_id 引用的主张",
+        "一个版本 1.0 主题候选",
+        "调用方提供的转述、事实摘要或类公共领域转述",
+        "公开 value-audit-core 输出（可选）"
+      ],
+      "inputsEn": [
+        "At least one evidence record",
+        "At least one claim with a source_id citation",
+        "One version 1.0 topic candidate",
+        "Caller-supplied paraphrases, factual summaries, or public-domain-like paraphrases",
+        "Public value-audit-core output (optional)"
+      ],
+      "example": "输入一条“某估值指标需结合假设解读”的主张及对应 source_id 的证据摘要，输出带引用场景、确定性 QA 结果和免责声明的解释包。",
+      "dependenciesEn": [
+        "Python runtime",
+        "validate.py",
+        "Caller-supplied provenance-bound evidence and claims",
+        "Version 1.0 topic candidate",
+        "Public value-audit-core output (optional)"
+      ],
+      "name": "价值投资讲解器",
+      "notes": "本条目为源文件核查后的描述，未执行验证；validate.py 的实际运行结果未验证。缺少证据必须保留为明确的数据缺口，不得推断或补充。失败 QA 不具发布就绪性；本技能不提供个性化建议，也不暗示任何投资者、作者、出版方、遗产管理方、雇主或组织的关联、背书或官方解释。",
+      "notesEn": "Source-checked description; execution-unverified. The actual run of validate.py has not been verified. Missing evidence must remain an explicit data gap and must not be inferred or filled. A failed QA result is not publication-ready. This skill does not provide personalized advice and does not imply affiliation, endorsement, or official interpretation by any investor, author, publisher, estate, employer, or organization.",
+      "environment": "本地 Python 环境以运行 validate.py；技能本身无需网络、模型客户端、凭据、媒体生成、发布、数据库或调度。",
+      "method": "要求至少一条证据记录和一条主张；每条主张按 source_id 引用证据；仅接受调用方提供的转述、事实摘要、类公共领域转述或公开的 value-audit-core 输出；用通俗语言解释并保留不确定性、假设、警告、数据缺口和日期；将叙述拆成每个场景至少引用一个已知 source_id 的短场景，视觉指示保持供应商中立；运行 validate.py 的确定性 QA 并输出全部检查与问题；QA 失败不得视为可发布，并保留非建议与非关联免责声明。",
+      "methodEn": "Require at least one evidence record and one claim; cite evidence by source_id for every claim; accept only caller-supplied paraphrases, factual summaries, public-domain-like paraphrases, or public value-audit-core output; explain in plain language while preserving uncertainty, assumptions, warnings, data gaps, and dates; split narration into short scenes each citing at least one known source_id with provider-neutral visual directions; run deterministic QA via validate.py and emit all checks and issues; treat failed QA as not publication-ready and keep the non-advice and non-affiliation disclaimer unchanged.",
+      "category": "research",
+      "nameEn": "value-investing-explainer",
+      "summaryEn": "Turns a version 1.0 topic candidate and caller-supplied, provenance-bound evidence into a plain-language value-investing educational explanation package; requires every claim to cite evidence by source_id, splits narration into cited scenes, and runs deterministic QA.",
+      "outputs": [
+        "通俗语言的价值投资教育解释包",
+        "每个场景至少引用一个已知 source_id 的短场景",
+        "供应商中立的视觉指示",
+        "确定性 QA 检查与问题清单",
+        "保持不变的非建议与非关联免责声明"
+      ],
+      "summary": "将版本 1.0 的主题候选与调用方提供、带来源约束的证据转化为通俗的价值投资教育解释包；要求逐条主张按 source_id 引用证据，拆分带引用的短场景，并运行确定性 QA。",
+      "dependencies": [
+        "Python 运行环境",
+        "validate.py",
+        "调用方提供且带来源约束的证据与主张",
+        "版本 1.0 主题候选",
+        "公开 value-audit-core 输出（可选）"
+      ],
+      "tagsEn": [
+        "value investing",
+        "investor education",
+        "evidence-bound",
+        "explainability",
+        "deterministic QA",
+        "educational content"
+      ],
+      "environmentEn": "Local Python environment to run validate.py; the skill itself requires no network access, model clients, credentials, media generation, publishing, databases, or schedules.",
+      "evidenceQuotes": [
+        "Use this Skill to turn one version `1.0` topic candidate into an educational\nexplanation package. Validate inputs and outputs with `validate.py`.",
+        "Never add facts that are absent from the supplied evidence. Missing evidence\n  is a data gap, not an invitation to infer."
+      ],
+      "tags": [
+        "价值投资",
+        "投资者教育",
+        "证据约束",
+        "可解释性",
+        "确定性 QA",
+        "教育内容"
+      ],
+      "id": "skill-638f51102716713c",
+      "author": "cloga",
+      "originalName": "value-investing-explainer",
+      "repository": "https://github.com/cloga/trinity-agentic-kit",
+      "commit": "d09139bee9f0e7b82fe1516e004e2f7349aaa1b8",
+      "sourcePath": "skills/value-investing-explainer/SKILL.md",
+      "sourceUrl": "https://github.com/cloga/trinity-agentic-kit/blob/d09139bee9f0e7b82fe1516e004e2f7349aaa1b8/skills/value-investing-explainer/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/cloga/trinity-agentic-kit/blob/d09139bee9f0e7b82fe1516e004e2f7349aaa1b8/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 254,
-      "repositories": 9,
+      "skills": 256,
+      "repositories": 10,
       "executionTestsRun": 0
     },
     "method": "Pinned original files and retained licenses; execution is unverified."
@@ -20070,7 +20243,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "be5ef650cd41a3076b1f5b2c1d4f30bd2014e599",
+      "commit": "1487f48db107be40a1f41d41b81baeb8521e8718",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -20092,8 +20265,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--be5ef650cd41a3076b1f5b2c1d4f30bd2014e599.zip",
-      "archiveSha256": "10b0738f7f56bc5ce58d204cbd2ca362afa3bf9d5dc301671893c592ec44f116",
+      "archive": "Jeromelll--finskillhub-catalog--1487f48db107be40a1f41d41b81baeb8521e8718.zip",
+      "archiveSha256": "0aa58b11ed7a7cad2e3aff6d452ecaf2c34fb9f0efc520bb2dc42588ba933bea",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
@@ -20130,6 +20303,27 @@
       "archiveSha256": "20f250514277f18cd3de831a8547c2932d281e782cebdf91a5d355be264c5339",
       "description": "来自 HHFinAi/Institutional-Growth-Equity-Skills 的金融投研技能，保留原始方法与依赖。",
       "descriptionEn": "Finance and investment research skills from HHFinAi/Institutional-Growth-Equity-Skills, with original methods and dependencies retained."
+    },
+    {
+      "repository": "https://github.com/cloga/trinity-agentic-kit",
+      "commit": "d09139bee9f0e7b82fe1516e004e2f7349aaa1b8",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "licenseFile": "/licenses/cloga--trinity-agentic-kit--LICENSE",
+      "licenseFiles": [
+        {
+          "sourcePath": "LICENSE",
+          "file": "/licenses/cloga--trinity-agentic-kit--LICENSE"
+        },
+        {
+          "sourcePath": "NOTICE.md",
+          "file": "/licenses/cloga--trinity-agentic-kit--NOTICE.md"
+        }
+      ],
+      "archive": "cloga--trinity-agentic-kit--d09139bee9f0e7b82fe1516e004e2f7349aaa1b8.zip",
+      "archiveSha256": "8f094ec966a5569b586ef258242e74f2324e23c35676b334a3c925c533064680",
+      "description": "来自 cloga/trinity-agentic-kit 的金融投研技能，保留原始方法与依赖。",
+      "descriptionEn": "Finance and investment research skills from cloga/trinity-agentic-kit, with original methods and dependencies retained."
     }
   ]
 }
