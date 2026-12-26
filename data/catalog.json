@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-25",
   "skills": [
     {
       "id": "equity-earnings-update",
@@ -5641,9 +5641,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "457f31942e8d87ba4b09f9e05e885d3b3ef6f310",
+      "commit": "3e4676d0d3da9c8785dd0d4e1b5079db3c0ed0cb",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/457f31942e8d87ba4b09f9e05e885d3b3ef6f310/skills/incremental-business-sizing/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/3e4676d0d3da9c8785dd0d4e1b5079db3c0ed0cb/skills/incremental-business-sizing/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "incremental-business-sizing",
@@ -5652,7 +5652,7 @@
       "nameEn": "Incremental business revenue and profit sizing",
       "category": "research",
       "sourcePath": "skills/incremental-business-sizing/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/457f31942e8d87ba4b09f9e05e885d3b3ef6f310/skills/incremental-business-sizing/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/3e4676d0d3da9c8785dd0d4e1b5079db3c0ed0cb/skills/incremental-business-sizing/SKILL.md",
       "summary": "把产能、用户行为、订阅或交易额拆成可复算的收入、利润与 EPS 驱动链，保留缺失参数并用同一模型制作情景和敏感性分析。",
       "summaryEn": "Builds reproducible revenue, profit and EPS drivers from capacity, user activity, subscriptions or transaction volume. Preserves missing inputs and uses one model for scenarios and sensitivities.",
       "method": "先界定收费对象、资源和时间约束，为参数标明单位、期间及来源，再按依赖图计算各情景；两个敏感性轴替换同一模型中的指定输入。",
@@ -5711,9 +5711,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "457f31942e8d87ba4b09f9e05e885d3b3ef6f310",
+      "commit": "3e4676d0d3da9c8785dd0d4e1b5079db3c0ed0cb",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/457f31942e8d87ba4b09f9e05e885d3b3ef6f310/skills/sellside-model-exhibits/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/3e4676d0d3da9c8785dd0d4e1b5079db3c0ed0cb/skills/sellside-model-exhibits/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "sellside-model-exhibits",
@@ -5722,7 +5722,7 @@
       "nameEn": "Financial model exhibits and sensitivity tables",
       "category": "operations",
       "sourcePath": "skills/sellside-model-exhibits/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/457f31942e8d87ba4b09f9e05e885d3b3ef6f310/skills/sellside-model-exhibits/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/3e4676d0d3da9c8785dd0d4e1b5079db3c0ed0cb/skills/sellside-model-exhibits/SKILL.md",
       "summary": "把同一份已完成测算制作成计算桥、情景表和敏感性矩阵，保留单位、年份、来源和未知值，输出文档、图片与公式工作簿。",
       "summaryEn": "Turns one completed model result into a calculation bridge, scenario table and sensitivity matrices. Retains units, periods, sources and unknown values, and exports documents, images and formula workbooks.",
       "method": "读取版本化计算结果，根据角色、表达式和状态排版；各格式共享同一数值来源，公式仅绑定到同一情景中的有效输入。",
@@ -5783,9 +5783,9 @@
     {
       "author": "Jeromelll",
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "457f31942e8d87ba4b09f9e05e885d3b3ef6f310",
+      "commit": "3e4676d0d3da9c8785dd0d4e1b5079db3c0ed0cb",
       "license": "MIT",
-      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/457f31942e8d87ba4b09f9e05e885d3b3ef6f310/skills/pre-trade-quick-brief/LICENSE",
+      "licenseUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/3e4676d0d3da9c8785dd0d4e1b5079db3c0ed0cb/skills/pre-trade-quick-brief/LICENSE",
       "sourceVerified": true,
       "executionVerified": false,
       "id": "pre-trade-quick-brief",
@@ -5794,7 +5794,7 @@
       "nameEn": "Quick initial research for a new stock",
       "category": "research",
       "sourcePath": "skills/pre-trade-quick-brief/SKILL.md",
-      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/457f31942e8d87ba4b09f9e05e885d3b3ef6f310/skills/pre-trade-quick-brief/SKILL.md",
+      "sourceUrl": "https://github.com/Jeromelll/finskillhub-catalog/blob/3e4676d0d3da9c8785dd0d4e1b5079db3c0ed0cb/skills/pre-trade-quick-brief/SKILL.md",
       "summary": "先解释市场叙事与新增经营变量，再拆出受约束的业绩上限、三个盈利时间窗、前瞻估值和下一验证点，保留资料缺口。",
       "summaryEn": "Explains the market narrative and new operating variables, then develops a constrained earnings ceiling, three earnings windows, forward valuation conditions and the next verification point while preserving evidence gaps.",
       "method": "冻结信息时点，建立旧预期到新参数的证据链，核对需求、供给、期间、成本及融资稀释，并把当前价值和远期条件终值分开。",
@@ -20012,12 +20012,104 @@
       "licenseUrl": "https://github.com/cloga/trinity-agentic-kit/blob/d09139bee9f0e7b82fe1516e004e2f7349aaa1b8/LICENSE",
       "sourceVerified": true,
       "executionVerified": false
+    },
+    {
+      "dependenciesEn": [
+        "A capable LLM",
+        "Web browsing tool (recommended for current research)",
+        "Regulatory filing access tool (recommended, e.g., SEC filings)",
+        "Market-data tool (recommended for dated prices)"
+      ],
+      "notesEn": "This entry is source-checked but execution-unverified. The skill is a general research workflow that explicitly disclaims personalized investment advice; a margin-of-safety buy price is not a guaranteed floor. Without real parallel agents, perspectives are sequential simulations in one model, not independent models. The 'Buffett-Style Investment Review' is a repository-author framework, not endorsed by or officially affiliated with the named investor. Missing data must remain an explicit data gap and cannot be cured by a larger haircut; without a dated market price, only intrinsic scenarios may be given and no claim of current cheapness or expensiveness is permitted.",
+      "environmentEn": "Requires a capable LLM; web, filing, or market-data tools are recommended for current research but not required when the user supplies sufficient source data. If the host does not provide real parallel agents, perspectives are simulated sequentially in one model and must be disclosed as not independent executions.",
+      "notes": "本条目基于对源文件的核查收录，未实际执行验证。该技能为通用研究工作流，明确声明不构成个性化投资建议，安全边际买入价不是保证的底价。若宿主无真实并行智能体，各视角为单模型顺序模拟，非独立模型。'巴菲特式投资审视'为仓库作者自建的分析框架，并非巴菲特本人认可或官方发布的技能。缺失数据必须作为明确的数据缺口披露，不得以更大折扣替代；无法获得带日期的市场价格时只能给出内在价值情景，不得宣称当前便宜或昂贵。",
+      "method": "五阶段流程：1) 证据收集与充分性门槛——建立证据台账，按监管文件>官方财报>投资者关系>行业数据>二手研究的来源层级，应用公司质量、估值、价格与失败四道数据门槛；2) 七个视角独立分析——宏观行业（波特五力、TAM）、财务质量（ROIC、现金转化、会计红旗）、估值建模（按企业类型选择FCFF DCF/FCFE/剩余收益/分部加总，含终值规范化、再投资与ROIC一致性、稀释与桥接检查、九因素安全边际折扣带10–20%/20–30%/30–40%）、空头案例、条件化投资执行、巴菲特式长期审视、麦肯锡7S诊断；3) 对抗性复核——空头视角攻击估值影响最大的假设并重算；4) 投资委员会综合——按来源质量与可证伪性加权而非平均投票，给出Buy/Hold/Sell/Watch Only/Not Rated；5) 九节结构化最终输出或两行快速价格模式。所有重大主张标注为已验证事实/分析师估计/建模假设/推测/不可得信息。",
+      "summaryEn": "Produces disciplined, traceable public-equity research through seven research perspectives (macro/industry, financial quality, valuation modeling, bear case, investment execution, Buffett-style review, McKinsey 7S diagnosis) plus an Investment Committee Manager, including FCFF/FCFE DCF, scenario valuation, sensitivity tables, margin-of-safety buy prices, and ratings.",
+      "dependencies": [
+        "能力较强的LLM",
+        "网页检索工具（建议，用于当前研究）",
+        "监管文件访问工具（建议，如SEC文件）",
+        "市场数据工具（建议，用于带日期的价格）"
+      ],
+      "evidenceQuotes": [
+        "Produce disciplined, traceable equity research through seven research perspectives and one Investment Committee Manager. Separate business quality, intrinsic value, market price, expected return, and risk.",
+        "If critical inputs are missing or internally inconsistent, withhold the precise valuation, margin-of-safety price, or rating. Name the missing inputs instead of substituting invented values."
+      ],
+      "tags": [
+        "股票研究",
+        "内在价值估值",
+        "DCF",
+        "安全边际",
+        "空头案例",
+        "麦肯锡7S",
+        "投资委员会",
+        "证据台账"
+      ],
+      "inputs": [
+        "上市公司标识（代码、交易所、证券类别、报告货币、财年惯例）",
+        "监管文件与经审计财务报表（年报、季报、盈利公告）",
+        "带日期与币种的市场价格与稀释股数",
+        "估值假设：现金流基数、预测驱动因素、折现率输入、终值假设、净债务/股权桥接项",
+        "可用的网页、文件或市场数据工具状态（或用户提供的来源数据）"
+      ],
+      "tagsEn": [
+        "equity research",
+        "intrinsic valuation",
+        "DCF",
+        "margin of safety",
+        "bear case",
+        "McKinsey 7S",
+        "investment committee",
+        "evidence ledger"
+      ],
+      "outputs": [
+        "九节结构化研究报告（执行摘要、结构化财务数据、估值与敏感性、七视角评估、分歧与空头案例、7S诊断、执行策略、经理最终裁决、来源与局限）",
+        "熊/基准/牛三情景每股内在价值与可辩护区间",
+        "WACC×终值增长率敏感性表（WACC≤g时标注N/M）",
+        "九因素安全边际折扣评估与条件化买入价（证据不足时明确拒绝给出）",
+        "最终评级：Buy/Hold/Sell/Watch Only/Not Rated，附三大论点与三大风险",
+        "快速价格模式下的两行响应：安全边际买入价与核心假设"
+      ],
+      "name": "多视角股票研究框架",
+      "environment": "需要一个能力较强的LLM；建议配备网页检索、监管文件与市场数据工具以获取当前研究数据，但若用户提供充分来源数据则非必需。若宿主不提供真实并行智能体，则在单一模型中顺序模拟各视角并须声明其非独立执行。",
+      "summary": "通过七个研究视角（宏观行业、财务质量、估值建模、空头风险、投资执行、巴菲特式审视、麦肯锡7S组织诊断）加投资委员会经理，产出可追溯、基于证据的上市公司研究，包括FCFF/FCFE DCF、情景估值、敏感性分析、安全边际买入价与评级。",
+      "methodEn": "Five-stage workflow: 1) Evidence collection and sufficiency gates — build an evidence ledger with a source hierarchy (regulatory filings > official statements > IR > industry data > secondary research) and apply company-quality, valuation, price, and failure data gates; 2) Seven perspectives — macro/industry (Porter, TAM), financial quality (ROIC, cash conversion, accounting red flags), valuation modeling (method selection by business type: FCFF DCF/FCFE/residual income/sum-of-the-parts, with terminal-year normalization, reinvestment-ROIC consistency, dilution and bridge checks, and a nine-factor margin-of-safety haircut band of 10–20%/20–30%/30–40%), bear case, conditional investment execution, Buffett-style long-term review, and McKinsey 7S diagnosis; 3) Adversarial review — the bear-case agent attacks the three highest-valuation-impact assumptions and valuations are recalculated; 4) Investment Committee synthesis — weighting by source quality and falsifiability rather than averaging votes, yielding Buy/Hold/Sell/Watch Only/Not Rated; 5) A nine-section structured report or a two-line Quick Price Mode. All material claims are labeled Verified Fact / Analyst Estimate / Modeling Assumption / Speculation / Unavailable Information.",
+      "category": "research",
+      "exampleEn": "Input: a listed company's latest 10-K/annual report, recent quarterly filings, a dated closing price, and diluted share count. Output: a nine-section research report with Bear/Base/Bull per-share intrinsic values, a WACC × terminal-growth sensitivity table, a nine-factor margin-of-safety haircut assessment and buy price, seven perspective conclusions, a disagreement table, and a final rating (Watch Only or Not Rated when evidence is inadequate); or, in Quick Price Mode, exactly two lines: the margin-of-safety buy price and its core assumption.",
+      "outputsEn": [
+        "Nine-section structured research report (executive summary, structured financial data, valuation and sensitivity, seven-agent assessments, disagreements and bear case, 7S diagnosis, execution strategy, manager final verdict, sources and limitations)",
+        "Bear/Base/Bull per-share intrinsic values and a defensible range",
+        "WACC × terminal-growth sensitivity table (N/M when WACC ≤ g)",
+        "Nine-factor margin-of-safety haircut assessment and conditional buy price (explicitly withheld when evidence is inadequate)",
+        "Final rating: Buy/Hold/Sell/Watch Only/Not Rated, with three central arguments and three major risks",
+        "Two-line Quick Price Mode response: margin-of-safety buy price and core assumption"
+      ],
+      "nameEn": "Equity Research Multi-Perspective Framework",
+      "inputsEn": [
+        "Listed-company identifiers (ticker, exchange, security class, reporting currency, fiscal-year convention)",
+        "Regulatory filings and audited financial statements (annual and interim reports, earnings releases)",
+        "Dated market price with currency, and diluted share count",
+        "Valuation assumptions: cash-flow base, forecast drivers, discount-rate inputs, terminal assumptions, net-debt/equity-bridge items",
+        "Status of available web, filing, or market-data tools (or user-supplied source data)"
+      ],
+      "example": "输入：某上市公司的最新10-K/年报、最近季度财报、带日期的收盘价与稀释股数。输出：九节研究报告，含熊/基准/牛三情景每股内在价值、WACC×终值增长率敏感性表、九因素安全边际折扣评估与买入价、七视角结论、分歧表与最终评级（证据不足时为Watch Only或Not Rated）；或快速价格模式下仅返回两行：安全边际买入价与核心假设。",
+      "id": "skill-0b61b1eabbe42817",
+      "author": "hql7-luo",
+      "originalName": "equity-research",
+      "repository": "https://github.com/hql7-luo/equity-research-agent-framework",
+      "commit": "4f651c2f99af276632de2e064b1643f88ebdf8d7",
+      "sourcePath": ".agents/skills/equity-research/SKILL.md",
+      "sourceUrl": "https://github.com/hql7-luo/equity-research-agent-framework/blob/4f651c2f99af276632de2e064b1643f88ebdf8d7/.agents/skills/equity-research/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/hql7-luo/equity-research-agent-framework/blob/4f651c2f99af276632de2e064b1643f88ebdf8d7/LICENSE",
+      "sourceVerified": true,
+      "executionVerified": false
     }
   ],
   "evidence": {
     "checks": {
-      "skills": 256,
-      "repositories": 10,
+      "skills": 257,
+      "repositories": 11,
       "executionTestsRun": 0
     },
     "method": "Pinned original files and retained licenses; execution is unverified."
@@ -20243,7 +20335,7 @@
     },
     {
       "repository": "https://github.com/Jeromelll/finskillhub-catalog",
-      "commit": "457f31942e8d87ba4b09f9e05e885d3b3ef6f310",
+      "commit": "3e4676d0d3da9c8785dd0d4e1b5079db3c0ed0cb",
       "license": "MIT",
       "licensePath": "LICENSE",
       "licenseFile": "/licenses/alphakit-LICENSE.txt",
@@ -20265,8 +20357,8 @@
           "file": "/licenses/alphakit-sellside-model-exhibits-LICENSE.txt"
         }
       ],
-      "archive": "Jeromelll--finskillhub-catalog--457f31942e8d87ba4b09f9e05e885d3b3ef6f310.zip",
-      "archiveSha256": "9a29969ca35c458f5d4c9f8f7eded9c88a07dea62b2ee59556c11dd5ff307bd7",
+      "archive": "Jeromelll--finskillhub-catalog--3e4676d0d3da9c8785dd0d4e1b5079db3c0ed0cb.zip",
+      "archiveSha256": "7bdc2fca8a1d9919137d87e8b08cf51649775d1dc7fcaf327a055b7a9f7f0f15",
       "description": "FinSkillHub 的三项原创金融研究技能，涵盖增量测算、模型展示表和股票初步研究；案例使用原创合成数据。",
       "descriptionEn": "FinSkillHub original finance research skills for incremental sizing, model exhibits and initial stock research, with original synthetic examples."
     },
@@ -20324,6 +20416,23 @@
       "archiveSha256": "8f094ec966a5569b586ef258242e74f2324e23c35676b334a3c925c533064680",
       "description": "来自 cloga/trinity-agentic-kit 的金融投研技能，保留原始方法与依赖。",
       "descriptionEn": "Finance and investment research skills from cloga/trinity-agentic-kit, with original methods and dependencies retained."
+    },
+    {
+      "repository": "https://github.com/hql7-luo/equity-research-agent-framework",
+      "commit": "4f651c2f99af276632de2e064b1643f88ebdf8d7",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseFile": "/licenses/hql7-luo--equity-research-agent-framework--LICENSE",
+      "licenseFiles": [
+        {
+          "sourcePath": "LICENSE",
+          "file": "/licenses/hql7-luo--equity-research-agent-framework--LICENSE"
+        }
+      ],
+      "archive": "hql7-luo--equity-research-agent-framework--4f651c2f99af276632de2e064b1643f88ebdf8d7.zip",
+      "archiveSha256": "7dc1cb400b19b16dfd7ef09c47efdaa59fa812d8816e300b9c2af3070795be82",
+      "description": "来自 hql7-luo/equity-research-agent-framework 的金融投研技能，保留原始方法与依赖。",
+      "descriptionEn": "Finance and investment research skills from hql7-luo/equity-research-agent-framework, with original methods and dependencies retained."
     }
   ]
 }
