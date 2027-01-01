@@ -71,7 +71,8 @@
         "expectations gap",
         "earnings estimates",
         "source citations"
-      ]
+      ],
+      "slug": "equity-earnings-update"
     },
     {
       "id": "earnings-preview",
@@ -143,7 +144,8 @@
         "scenario analysis",
         "operating metrics",
         "event monitoring"
-      ]
+      ],
+      "slug": "earnings-preview"
     },
     {
       "id": "initiating-coverage",
@@ -215,7 +217,8 @@
         "company research",
         "prerequisite checks",
         "research report"
-      ]
+      ],
+      "slug": "initiating-coverage"
     },
     {
       "id": "catalyst-calendar",
@@ -287,7 +290,8 @@
         "event calendar",
         "earnings dates",
         "research operations"
-      ]
+      ],
+      "slug": "catalyst-calendar"
     },
     {
       "id": "three-statement-model",
@@ -359,7 +363,8 @@
         "financial forecast",
         "formula linkages",
         "model checks"
-      ]
+      ],
+      "slug": "three-statement-model"
     },
     {
       "id": "comps-analysis",
@@ -431,7 +436,10 @@
         "relative valuation",
         "peer benchmarks",
         "market data"
-      ]
+      ],
+      "slug": "comps-analysis",
+      "seoTitle": "Comparable Company Analysis (Comps): Peer Set & Valuation Multiples",
+      "seoDescription": "Comps analysis guide: pick comparable public companies, align metrics, and build a traceable peer table of operating metrics and valuation multiples in Excel."
     },
     {
       "id": "dcf-model",
@@ -503,7 +511,10 @@
         "cash-flow valuation",
         "cost of capital",
         "sensitivity analysis"
-      ]
+      ],
+      "slug": "dcf-model",
+      "seoTitle": "DCF Model: Discounted Cash Flow Valuation, WACC & Sensitivity",
+      "seoDescription": "Build a DCF model: free cash flow forecast, WACC, terminal value, enterprise-to-equity bridge and sensitivity tables in an editable, formula-based Excel model."
     },
     {
       "id": "due-diligence-checklist",
@@ -575,7 +586,8 @@
         "workstream checklist",
         "red flags",
         "data room"
-      ]
+      ],
+      "slug": "due-diligence-checklist"
     },
     {
       "id": "portfolio-monitoring",
@@ -647,7 +659,8 @@
         "performance monitoring",
         "budget variance",
         "covenant risk"
-      ]
+      ],
+      "slug": "portfolio-monitoring"
     },
     {
       "id": "alphaear-deepear-lite",
@@ -713,7 +726,8 @@
         "alphaear deepear lite",
         "quant",
         "Fetch the latest financial signals and transmiss"
-      ]
+      ],
+      "slug": "alphaear-deepear-lite"
     },
     {
       "id": "alphaear-logic-visualizer",
@@ -775,7 +789,8 @@
         "alphaear logic visualizer",
         "research",
         "Create visualize finance logic diagrams (e.g., D"
-      ]
+      ],
+      "slug": "alphaear-logic-visualizer"
     },
     {
       "id": "alphaear-news",
@@ -841,7 +856,8 @@
         "alphaear news",
         "macro",
         "Fetch hot finance news, unified trends, and pred"
-      ]
+      ],
+      "slug": "alphaear-news"
     },
     {
       "id": "alphaear-predictor",
@@ -915,7 +931,8 @@
         "alphaear predictor",
         "quant",
         "Market prediction skill using Kronos. Use when u"
-      ]
+      ],
+      "slug": "alphaear-predictor"
     },
     {
       "id": "alphaear-reporter",
@@ -979,7 +996,8 @@
         "alphaear reporter",
         "operations",
         "Plan, write, and edit professional financial rep"
-      ]
+      ],
+      "slug": "alphaear-reporter"
     },
     {
       "id": "alphaear-search",
@@ -1045,7 +1063,8 @@
         "alphaear search",
         "data",
         "Perform finance web searches and local context s"
-      ]
+      ],
+      "slug": "alphaear-search"
     },
     {
       "id": "alphaear-sentiment",
@@ -1113,7 +1132,8 @@
         "alphaear sentiment",
         "quant",
         "Analyze finance text sentiment using FinBERT or "
-      ]
+      ],
+      "slug": "alphaear-sentiment"
     },
     {
       "id": "alphaear-signal-tracker",
@@ -1179,7 +1199,8 @@
         "alphaear signal tracker",
         "research",
         "Track finance investment signal evolution and up"
-      ]
+      ],
+      "slug": "alphaear-signal-tracker"
     },
     {
       "id": "alphaear-stock",
@@ -1249,7 +1270,8 @@
         "alphaear stock",
         "data",
         "Search A-Share/HK/US finance stock tickers and r"
-      ]
+      ],
+      "slug": "alphaear-stock"
     },
     {
       "id": "finance-sentiment",
@@ -1313,7 +1335,8 @@
         "finance sentiment",
         "quant",
         "Fetch normalized stock sentiment across Reddit, "
-      ]
+      ],
+      "slug": "finance-sentiment"
     },
     {
       "id": "fintel-data",
@@ -1377,7 +1400,8 @@
         "fintel data",
         "data",
         "Query Fintel (fintel.io) institutional market da"
-      ]
+      ],
+      "slug": "fintel-data"
     },
     {
       "id": "hormuz-strait",
@@ -1439,7 +1463,8 @@
         "hormuz strait",
         "macro",
         "Check the live status of the Strait of Hormuz fr"
-      ]
+      ],
+      "slug": "hormuz-strait"
     },
     {
       "id": "hyperliquid-reader",
@@ -1505,7 +1530,8 @@
         "hyperliquid reader",
         "data",
         "Read Hyperliquid (app.hyperliquid.xyz) perp and "
-      ]
+      ],
+      "slug": "hyperliquid-reader"
     },
     {
       "id": "tradingview-mcp",
@@ -1569,7 +1595,8 @@
         "tradingview mcp",
         "data",
         "Query TradingView market data through the bundle"
-      ]
+      ],
+      "slug": "tradingview-mcp"
     },
     {
       "id": "tradingview-reader",
@@ -1637,7 +1664,8 @@
         "tradingview reader",
         "data",
         "Read the user's local TradingView desktop app th"
-      ]
+      ],
+      "slug": "tradingview-reader"
     },
     {
       "id": "company-valuation",
@@ -1703,7 +1731,8 @@
         "company valuation",
         "valuation",
         "Estimate a public company's intrinsic value with"
-      ]
+      ],
+      "slug": "company-valuation"
     },
     {
       "id": "earnings-recap",
@@ -1769,7 +1798,8 @@
         "earnings recap",
         "earnings",
         "Analyze a company's most recent (or a specified "
-      ]
+      ],
+      "slug": "earnings-recap"
     },
     {
       "id": "estimate-analysis",
@@ -1835,7 +1865,8 @@
         "estimate analysis",
         "earnings",
         "Analyze sell-side analyst estimates and how they"
-      ]
+      ],
+      "slug": "estimate-analysis"
     },
     {
       "id": "etf-premium",
@@ -1901,7 +1932,10 @@
         "etf premium",
         "portfolio",
         "Calculate an ETF's premium or discount to NAV fr"
-      ]
+      ],
+      "slug": "etf-premium",
+      "seoTitle": "ETF Premium/Discount to NAV: How to Calculate and Compare",
+      "seoDescription": "Calculate ETF premium or discount to NAV, compare funds, and read what drives premiums and discounts: liquidity, redemption limits and sentiment, using yfinance data."
     },
     {
       "id": "options-payoff",
@@ -1965,7 +1999,8 @@
         "options payoff",
         "quant",
         "Render an interactive options payoff chart — exp"
-      ]
+      ],
+      "slug": "options-payoff"
     },
     {
       "id": "saas-valuation-compression",
@@ -2031,7 +2066,8 @@
         "saas valuation compression",
         "valuation",
         "Analyze how a private SaaS company's ARR valuati"
-      ]
+      ],
+      "slug": "saas-valuation-compression"
     },
     {
       "id": "sepa-strategy",
@@ -2097,7 +2133,8 @@
         "sepa strategy",
         "portfolio",
         "Analyze stocks with Mark Minervini's SEPA (Speci"
-      ]
+      ],
+      "slug": "sepa-strategy"
     },
     {
       "id": "stock-correlation",
@@ -2163,7 +2200,8 @@
         "stock correlation",
         "quant",
         "Analyze how stocks move together using Yahoo Fin"
-      ]
+      ],
+      "slug": "stock-correlation"
     },
     {
       "id": "stock-liquidity",
@@ -2229,7 +2267,8 @@
         "stock liquidity",
         "quant",
         "Analyze how liquid a stock is using Yahoo Financ"
-      ]
+      ],
+      "slug": "stock-liquidity"
     },
     {
       "id": "yfinance-data",
@@ -2295,7 +2334,8 @@
         "yfinance data",
         "data",
         "Fetch financial and market data with the yfinanc"
-      ]
+      ],
+      "slug": "yfinance-data"
     },
     {
       "id": "startup-analysis",
@@ -2357,7 +2397,8 @@
         "startup analysis",
         "deals",
         "Analyze a startup from three perspectives — VC i"
-      ]
+      ],
+      "slug": "startup-analysis"
     },
     {
       "id": "lbo-model",
@@ -2419,7 +2460,10 @@
         "lbo model",
         "valuation",
         "This skill should be used when completing LBO (L"
-      ]
+      ],
+      "slug": "lbo-model",
+      "seoTitle": "LBO Model: Leveraged Buyout Returns, Debt Paydown & IRR/MOIC",
+      "seoDescription": "LBO model guide: sources and uses, debt schedule, cash sweep, exit multiples and IRR/MOIC sensitivity in a formula-based Excel leveraged buyout model."
     },
     {
       "id": "deck-refresh",
@@ -2481,7 +2525,8 @@
         "deck refresh",
         "operations",
         "Updates a presentation with new numbers — quarte"
-      ]
+      ],
+      "slug": "deck-refresh"
     },
     {
       "id": "buyer-list",
@@ -2543,7 +2588,8 @@
         "buyer list",
         "deals",
         "Build and organize a universe of potential acqui"
-      ]
+      ],
+      "slug": "buyer-list"
     },
     {
       "id": "cim-builder",
@@ -2605,7 +2651,8 @@
         "cim builder",
         "deals",
         "Structure and draft a Confidential Information M"
-      ]
+      ],
+      "slug": "cim-builder"
     },
     {
       "id": "datapack-builder",
@@ -2671,7 +2718,8 @@
         "datapack builder",
         "deals",
         "Build professional financial services data packs"
-      ]
+      ],
+      "slug": "datapack-builder"
     },
     {
       "id": "deal-tracker",
@@ -2733,7 +2781,8 @@
         "deal tracker",
         "operations",
         "Track multiple live deals with milestones, deadl"
-      ]
+      ],
+      "slug": "deal-tracker"
     },
     {
       "id": "merger-model",
@@ -2795,7 +2844,10 @@
         "merger model",
         "valuation",
         "Build accretion/dilution analysis for M&A transa"
-      ]
+      ],
+      "slug": "merger-model",
+      "seoTitle": "Merger Model: Accretion/Dilution Analysis & Pro Forma EPS Guide",
+      "seoDescription": "Merger model guide: accretion dilution analysis, pro forma EPS, synergy break-even, purchase price allocation and financing mix, with a formula-based Excel workbook."
     },
     {
       "id": "process-letter",
@@ -2857,7 +2909,8 @@
         "process letter",
         "deals",
         "Draft process letters and bid instructions for s"
-      ]
+      ],
+      "slug": "process-letter"
     },
     {
       "id": "strip-profile",
@@ -2919,7 +2972,8 @@
         "strip profile",
         "deals",
         "|"
-      ]
+      ],
+      "slug": "strip-profile"
     },
     {
       "id": "teaser",
@@ -2981,7 +3035,8 @@
         "teaser",
         "deals",
         "Draft anonymous one-page company teasers for sel"
-      ]
+      ],
+      "slug": "teaser"
     },
     {
       "id": "accrual-schedule",
@@ -3043,7 +3098,8 @@
         "accrual schedule",
         "operations",
         "Build the period-end accrual schedule — for each"
-      ]
+      ],
+      "slug": "accrual-schedule"
     },
     {
       "id": "break-trace",
@@ -3105,7 +3161,8 @@
         "break trace",
         "operations",
         "Root-cause a reconciliation break to its source "
-      ]
+      ],
+      "slug": "break-trace"
     },
     {
       "id": "gl-recon",
@@ -3169,7 +3226,8 @@
         "Reconcile general ledger to subledger for a trad"
       ],
       "seoTitle": "General Ledger Reconciliation: What It Is, Process & Policy",
-      "seoDescription": "What general ledger reconciliation is, how the GL-to-subledger process works, and how to match positions, classify breaks, and keep an audit trail."
+      "seoDescription": "What general ledger reconciliation is, how the GL-to-subledger process works, and how to match positions, classify breaks, and keep an audit trail.",
+      "slug": "gl-recon"
     },
     {
       "id": "nav-tieout",
@@ -3231,7 +3289,8 @@
         "nav tieout",
         "operations",
         "Tie an LP statement to the fund's NAV pack — rec"
-      ]
+      ],
+      "slug": "nav-tieout"
     },
     {
       "id": "roll-forward",
@@ -3293,7 +3352,10 @@
         "roll forward",
         "operations",
         "Build a roll-forward schedule for a balance-shee"
-      ]
+      ],
+      "slug": "roll-forward",
+      "seoTitle": "Roll-Forward Accounting: Balance Sheet Roll-Forward Schedule Explained",
+      "seoDescription": "Balance sheet roll-forward explained: bridge opening balance to closing balance through activity and adjustments, tie to the general ledger and flag unexplained movements."
     },
     {
       "id": "variance-commentary",
@@ -3355,7 +3417,8 @@
         "variance commentary",
         "operations",
         "Write flux commentary for every P&L and balance-"
-      ]
+      ],
+      "slug": "variance-commentary"
     },
     {
       "id": "ai-readiness",
@@ -3417,7 +3480,8 @@
         "ai readiness",
         "deals",
         "Scan the portfolio for the highest-leverage AI o"
-      ]
+      ],
+      "slug": "ai-readiness"
     },
     {
       "id": "deal-screening",
@@ -3479,7 +3543,8 @@
         "deal screening",
         "deals",
         "Quickly screen inbound deal flow — CIMs, teasers"
-      ]
+      ],
+      "slug": "deal-screening"
     },
     {
       "id": "deal-sourcing",
@@ -3545,7 +3610,8 @@
         "deal sourcing",
         "deals",
         "PE deal sourcing workflow — discover target comp"
-      ]
+      ],
+      "slug": "deal-sourcing"
     },
     {
       "id": "ic-memo",
@@ -3608,8 +3674,9 @@
         "deals",
         "Draft a structured investment committee memo for"
       ],
-      "seoTitle": "Private Equity Investment Committee Memo: IC Memo Template & Example",
-      "seoDescription": "Private equity investment committee memo template and example: structure deal terms, diligence findings, returns, risks and a clear IC recommendation."
+      "seoTitle": "Private Equity Investment Committee Memo: IC Memo Template, Example & Structure",
+      "seoDescription": "Private equity IC memo template and example: executive summary, deal terms, diligence findings, returns, risks and mitigants, with a clear recommendation.",
+      "slug": "ic-memo"
     },
     {
       "id": "geek-cn-financial-statement",
@@ -3669,7 +3736,8 @@
         "financial statements",
         "earnings quality",
         "accounting risk"
-      ]
+      ],
+      "slug": "geek-cn-financial-statement"
     },
     {
       "id": "geek-cn-value-screen",
@@ -3729,7 +3797,8 @@
         "value investing",
         "stock screen",
         "adjusted earnings"
-      ]
+      ],
+      "slug": "geek-cn-value-screen"
     },
     {
       "id": "geek-cn-sector-rotation",
@@ -3789,7 +3858,8 @@
         "sector rotation",
         "China macro",
         "policy"
-      ]
+      ],
+      "slug": "geek-cn-sector-rotation"
     },
     {
       "id": "geek-cn-factor-screen",
@@ -3849,7 +3919,8 @@
         "factor investing",
         "industry neutral",
         "factor crowding"
-      ]
+      ],
+      "slug": "geek-cn-factor-screen"
     },
     {
       "id": "geek-cn-dividend",
@@ -3909,7 +3980,8 @@
         "dividend investing",
         "cash payout",
         "dividend sustainability"
-      ]
+      ],
+      "slug": "geek-cn-dividend"
     },
     {
       "id": "geek-cn-smallcap",
@@ -3969,7 +4041,8 @@
         "small caps",
         "growth screening",
         "liquidity risk"
-      ]
+      ],
+      "slug": "geek-cn-smallcap"
     },
     {
       "id": "geek-cn-event-driven",
@@ -4029,7 +4102,8 @@
         "corporate actions",
         "special situations",
         "event risk"
-      ]
+      ],
+      "slug": "geek-cn-event-driven"
     },
     {
       "id": "geek-cn-tech-valuation",
@@ -4089,7 +4163,8 @@
         "technology",
         "valuation",
         "localization"
-      ]
+      ],
+      "slug": "geek-cn-tech-valuation"
     },
     {
       "id": "geek-cn-findata",
@@ -4149,7 +4224,8 @@
         "AKShare",
         "market data",
         "macro data"
-      ]
+      ],
+      "slug": "geek-cn-findata"
     },
     {
       "id": "geek-us-financial-statement",
@@ -4209,7 +4285,8 @@
         "SEC filings",
         "earnings quality",
         "accounting risk"
-      ]
+      ],
+      "slug": "geek-us-financial-statement"
     },
     {
       "id": "geek-us-value-screen",
@@ -4269,7 +4346,8 @@
         "value screening",
         "ROIC",
         "consensus estimates"
-      ]
+      ],
+      "slug": "geek-us-value-screen"
     },
     {
       "id": "geek-us-sector-rotation",
@@ -4329,7 +4407,8 @@
         "GICS",
         "macro",
         "sector rotation"
-      ]
+      ],
+      "slug": "geek-us-sector-rotation"
     },
     {
       "id": "qf-li-lu-value",
@@ -4389,7 +4468,8 @@
         "long-term value",
         "margin of safety",
         "governance"
-      ]
+      ],
+      "slug": "qf-li-lu-value"
     },
     {
       "id": "qf-hindenburg-investigation",
@@ -4449,7 +4529,8 @@
         "short thesis",
         "related parties",
         "evidence chain"
-      ]
+      ],
+      "slug": "qf-hindenburg-investigation"
     },
     {
       "id": "qf-shihanbing-macro",
@@ -4509,7 +4590,8 @@
         "policy incentives",
         "China",
         "scenario analysis"
-      ]
+      ],
+      "slug": "qf-shihanbing-macro"
     },
     {
       "id": "qf-deng-cycle-industry",
@@ -4569,7 +4651,8 @@
         "supply and demand",
         "capacity cycle",
         "leaders"
-      ]
+      ],
+      "slug": "qf-deng-cycle-industry"
     },
     {
       "id": "qf-simons-quant",
@@ -4629,7 +4712,8 @@
         "out-of-sample testing",
         "signal decay",
         "execution costs"
-      ]
+      ],
+      "slug": "qf-simons-quant"
     },
     {
       "id": "qf-gundlach-bonds",
@@ -4689,7 +4773,8 @@
         "duration",
         "yield curve",
         "credit spreads"
-      ]
+      ],
+      "slug": "qf-gundlach-bonds"
     },
     {
       "id": "d1-tech-earnings",
@@ -4749,7 +4834,8 @@
         "earnings analysis",
         "valuation",
         "evidence standards"
-      ]
+      ],
+      "slug": "d1-tech-earnings"
     },
     {
       "id": "d1-us-value",
@@ -4809,7 +4895,8 @@
         "value investing",
         "ROE",
         "economic moat"
-      ]
+      ],
+      "slug": "d1-us-value"
     },
     {
       "id": "d1-us-sentiment",
@@ -4869,7 +4956,8 @@
         "institutional positioning",
         "forward P/E",
         "data availability"
-      ]
+      ],
+      "slug": "d1-us-sentiment"
     },
     {
       "id": "d1-macro-liquidity",
@@ -4929,7 +5017,8 @@
         "SOFR",
         "MOVE index",
         "yen carry"
-      ]
+      ],
+      "slug": "d1-macro-liquidity"
     },
     {
       "nameEn": "Equity Idea Generation Workflow",
@@ -5003,7 +5092,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "idea-generation"
     },
     {
       "nameEn": "Post-Earnings Financial Model Update",
@@ -5079,7 +5169,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "model-update"
     },
     {
       "nameEn": "Morning Note Drafting",
@@ -5165,7 +5256,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "morning-note"
     },
     {
       "notes": "本条目为来源核验（基于所提供的SKILL.md原文），但未经验证执行；实际数据质量取决于使用者接入的市场数据来源。源文件明确要求所有市场规模数据须注明来源、区分TAM炒作与可实现的可达市场，并标注报告日期与可能过时的数据；本目录不保证任何投资收益。",
@@ -5251,7 +5343,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "sector-overview"
     },
     {
       "notes": "本条目经来源核验但未经验证执行：目录编制时核对了技能源文件，未实际运行工作流。无保证盈利含义；论点结论取决于用户提供的数据质量。该技能来自anthropics/financial-services仓库的权益研究插件，属于仓库作者框架。",
@@ -5331,7 +5424,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "thesis-tracker"
     },
     {
       "notes": "此技能描述经来源核对，仅基于所提供的 SKILL.md 文件内容，未实际执行审计验证其效果。缺少数据必须作为明确的数据缺口处理，不能将数据不可得视为无问题。VBA 宏驱动的计算仅凭公式无法审计，须显式标注为局限。不承诺修复后模型必然正确。",
@@ -5402,7 +5496,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "audit-xls"
     },
     {
       "notes": "此条目仅经过源代码检查，执行结果未经验证。演示文稿质量依赖用户/上传的数据；来自上传文件的数字应直接使用而不进行重新计算。在访问失败或缺失数据的情况下，应显示为带有估算标记的明确 N/A，而不是视为无事件或无风险。幻灯片设计规范是演示文稿构建规范，而非金融建议。",
@@ -5482,7 +5577,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "competitive-analysis"
     },
     {
       "notes": "此技能为只读检查，不执行交易或生成投资建议。条目已对源文件做来源核对，但未实际运行验证执行结果；报告依赖 references/ib-terminology.md 与 references/report-format.md 的存在，若缺失则为数据缺口。脚本的类别归一化可能无法覆盖全部指标语义冲突，仍需人工核验。",
@@ -5554,7 +5650,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "ib-check-deck"
     },
     {
       "notes": "仅用于研究与教育目的，非投资建议；yfinance 与 Yahoo Inc. 无隶属关系；Yahoo 共识可能滞后实时数据数小时；预估在报告日前可能变化。此技能为源码检查后收录，执行未经验证——即数据抓取失败时应报告为数据缺口，而非得出无重大事件或无风险的结论。 Codex 等不自动执行 ! 探测命令的宿主，需要在授权范围内显式执行源中的探测；这些命令可能读取密钥是否配置、本机登录状态或联网行情。执行能力未验证。",
@@ -5634,7 +5731,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "earnings-preview-2"
     },
     {
       "author": "Jeromelll",
@@ -5704,7 +5802,8 @@
       "evidenceQuotes": [
         "脚本检查表达式、依赖、范围、缺失值和已报告结果差异。",
         "缺少税率、股数、成本或运行时间时保留未知。"
-      ]
+      ],
+      "slug": "incremental-business-sizing"
     },
     {
       "author": "Jeromelll",
@@ -5776,7 +5875,8 @@
       "evidenceQuotes": [
         "同一份结果生成 HTML、PNG、Excel、审计 XML（exhibits.xml）及可导入飞书的正文片段（feishu.xml）。",
         "缺失值显示 -，说明或诊断解释原因。"
-      ]
+      ],
+      "slug": "sellside-model-exhibits"
     },
     {
       "author": "Jeromelll",
@@ -5848,7 +5948,8 @@
       "evidenceQuotes": [
         "本包不要求私人知识库、内部目录脚本或任何书籍技能。",
         "未来条件终值与今日价值分栏；概率无依据就写未估。"
-      ]
+      ],
+      "slug": "pre-trade-quick-brief"
     },
     {
       "environmentEn": "Requires LibreOffice (soffice) and pdftoppm installed for validation rendering; handles .pptx/.xlsx/.csv file formats.",
@@ -5925,7 +6026,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "pitch-deck"
     },
     {
       "environmentEn": "Requires Node.js >= 20 and the global npm package @jackwener/opencli; Discord Desktop launched with --remote-debugging-port=9232; environment variable OPENCLI_CDP_ENDPOINT=http://127.0.0.1:9232 set. No bot account or token extraction needed.",
@@ -6005,7 +6107,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "discord-reader"
     },
     {
       "environmentEn": "Requires Node.js >= 20, Chrome with the Browser Bridge extension installed, an active linkedin.com login in Chrome, and opencli (npm install -g @jackwener/opencli).",
@@ -6083,7 +6186,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "linkedin-reader"
     },
     {
       "nameEn": "KYC Onboarding Document Parsing",
@@ -6162,7 +6266,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "kyc-doc-parse"
     },
     {
       "nameEn": "KYC Rules Grid Scoring & Disposition Routing",
@@ -6238,7 +6343,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "kyc-rules"
     },
     {
       "nameEn": "Due Diligence Meeting Prep",
@@ -6320,7 +6426,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "dd-meeting-prep"
     },
     {
       "category": "deals",
@@ -6406,7 +6513,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "returns-analysis"
     },
     {
       "category": "deals",
@@ -6484,7 +6592,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "unit-economics"
     },
     {
       "category": "operations",
@@ -6564,7 +6673,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "value-creation-plan"
     },
     {
       "notes": "该技能为分析框架而非投资建议，文件明确声明不构成个人化建议。数据局限需明示：A股ESG披露不均匀、各评级机构一致性低；无法获取的披露或评级数据必须作为数据缺口保留，不得当作无争议或无风险。本目录收录为源文件核验条目，方法与依赖均来自原始文件，未实际执行验证。",
@@ -6653,7 +6763,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/China-market/esg-screener/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "esg-screener"
     },
     {
       "notes": "本技能仅分析依法公开披露的增减持行为，非违法内幕交易。关键甄别：高比例质押股东增持可能为维护质押安全线；监管鼓励的“维稳增持”信号弱于自发增持；信号强度为增持>回购>仅公告增持计划；减持原因多样不应简单视为看空；集群增持优于个体增持。结果为信息参考，不构成投资建议，且为源码已审、执行未验证。",
@@ -6731,7 +6842,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/China-market/insider-trading-analyzer/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "insider-trading-analyzer"
     },
     {
       "notes": "定位为诊断而非从零构建组合（构建请用风险调整收益优化器）。强调情境依赖（100%权益对长期年轻投资者可能合理）、A股无资本利得税、涨跌停对极端流动性影响、分红税持有期、行为敏感性与非个人化声明。若用户数据不完整需追问；引用的实时数据依赖外部数据工具包，本条目为源文件审核结果，未实际执行验证。",
@@ -6827,7 +6939,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/China-market/portfolio-health-check/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "portfolio-health-check"
     },
     {
       "inputsEn": [
@@ -6907,7 +7020,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "opencli-reader"
     },
     {
       "inputsEn": [
@@ -6983,7 +7097,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "telegram-reader"
     },
     {
       "inputsEn": [
@@ -7075,7 +7190,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/China-market/risk-adjusted-return-optimizer/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "risk-adjusted-return-optimizer"
     },
     {
       "name": "YC组合公司数据检索",
@@ -7151,7 +7267,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "yc-reader"
     },
     {
       "name": "市场情绪与基本面偏差分析器",
@@ -7240,7 +7357,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/China-market/sentiment-reality-gap/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "sentiment-reality-gap"
     },
     {
       "name": "投资适当性报告生成器",
@@ -7322,7 +7440,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/China-market/suitability-report-generator/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "suitability-report-generator"
     },
     {
       "example": "用户要求：在标普500股息贵族中按收入优先级排序前10只股票，假设DRIP再投资、10年回看。输出：比较表（收益率、FCF覆盖、派息率）、可持续性评分，以及10万美元投资的10/20/30年收入投影，并标注行业集中度风险。",
@@ -7404,7 +7523,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/US-market/dividend-aristocrat-calculator/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "dividend-aristocrat-calculator"
     },
     {
       "example": "在S&P 500中按Best-in-class方法筛选，排除煤炭开采与争议性武器企业，聚焦治理支柱，输出治理评分前10名公司及其动量与争议监测结果。",
@@ -7492,7 +7612,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/US-market/esg-screener/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "esg-screener-2"
     },
     {
       "example": "用户询问当前的并购套利机会：确认范围为活跃 M&A 事件、保守风险偏好、输出 5 个机会后，逐笔分析宣布待批的交易，量化合并价差年化收益、估计反垄断与股东批准风险，并给出概率加权回报排名。",
@@ -7568,7 +7689,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/US-market/event-driven-detector/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "event-driven-detector"
     },
     {
       "tagsEn": [
@@ -7654,7 +7776,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/US-market/findata-toolkit/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "findata-toolkit"
     },
     {
       "tagsEn": [
@@ -7737,7 +7860,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/US-market/insider-trading-analyzer/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "insider-trading-analyzer-2"
     },
     {
       "tagsEn": [
@@ -7823,7 +7947,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/US-market/portfolio-health-check/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "portfolio-health-check-2"
     },
     {
       "environment": "文本分析环境,可选接入FinData Toolkit技能以获取实时行情、SEC文件与宏观指标,无需API密钥。",
@@ -7908,7 +8033,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/US-market/quant-factor-screener/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "quant-factor-screener"
     },
     {
       "environment": "作为技能说明文件在支持技能加载的助手环境中使用；实时行情数据依赖配套的 FinData Toolkit 技能（无需API密钥）。",
@@ -7992,7 +8118,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/US-market/risk-adjusted-return-optimizer/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "risk-adjusted-return-optimizer-2"
     },
     {
       "environment": "需要具备实时市场数据、SEC文件与筛选工具的FinData Toolkit技能（findata-toolkit-us），无需API密钥；引用的方法论与输出模板存储于技能目录references/子目录中。",
@@ -8076,7 +8203,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/US-market/sentiment-reality-gap/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "sentiment-reality-gap-2"
     },
     {
       "inputsEn": [
@@ -8164,7 +8292,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/US-market/small-cap-growth-identifier/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "small-cap-growth-identifier"
     },
     {
       "inputsEn": [
@@ -8238,7 +8367,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/Geeksfino/finskills/blob/8722415a68db3250516a8c6f9632da29c1554bf1/US-market/suitability-report-generator/LICENSE.txt",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "suitability-report-generator-2"
     },
     {
       "inputsEn": [
@@ -8309,7 +8439,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "a16z-crypto"
     },
     {
       "summaryEn": "Evaluates startups, tech platforms, or tokens through an a16z-style lens: technology shift timing, platform potential, adoption evidence, and separating durable tech power from temporary narrative.",
@@ -8387,7 +8518,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "a16z-techno-optimist"
     },
     {
       "summaryEn": "A repository-author framework modeled on Bill Ackman/Pershing Square-style judgment for building high-conviction concentrated long theses: underwriting business quality, estimating intrinsic value gap, defining catalysts (activism, operations, capital allocation, re-rating), and concentrating only when research depth supports it.",
@@ -8459,7 +8591,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "ackman-concentrated-activism"
     },
     {
       "summaryEn": "A crypto market judgment framework that classifies token ideas (majors, L1 ecosystem, app tokens, memecoins) and combines narrative analysis, relative valuation, liquidity/market-structure confirmation, and attention reflexivity assessment into a trade plan with invalidation and position-sizing discipline.",
@@ -8554,7 +8687,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "ansem-crypto"
     },
     {
       "methodEn": "Four-step process: (1) map dollar liquidity and policy backdrop; (2) check crypto leverage/funding and risk appetite; (3) decide risk-on, neutral, or risk-off posture; (4) express via BTC/ETH/beta with explicit invalidation. Output includes verdict, thesis, evidence, risks, action plan, invalidation, and missing data.",
@@ -8630,7 +8764,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "arthur-hayes-liquidity"
     },
     {
       "methodEn": "A six-step process: judge whether the business is understandable; assess moat durability and reinvestment runway; review management integrity and capital allocation; estimate a conservative intrinsic value range; require a margin of safety before any buy verdict; define thesis invalidation triggers and monitoring metrics. Explicitly forbids equating cheap multiples with value and requires a Too Hard label when the business cannot be understood.",
@@ -8712,7 +8847,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "buffett"
     },
     {
       "methodEn": "Six steps: define the consensus and why it may be wrong; verify with primary documents, not summaries; identify the exact mispricing mechanism; define catalyst, time horizon, carry cost, and path risk; size small enough to survive being early; exit only when facts invalidate the mechanism, not because the trade is unpopular.",
@@ -8790,7 +8926,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "burry-asymmetric-contrarian"
     },
     {
       "tags": [
@@ -8868,7 +9005,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "cathie-wood-innovation"
     },
     {
       "tags": [
@@ -8946,7 +9084,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "chenhao-limit-up"
     },
     {
       "tags": [
@@ -9018,7 +9157,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "cobie-cycle-filter"
     },
     {
       "method": "四步流程：(1) 定义产品、客户与增长引擎；(2) 核算单位经济性与用户留存；(3) 估计增长持续期与竞争护城河；(4) 将估值与多年复利路径比较，最终给出集中成长多头/观望/过贵/增长破坏/放弃等判定，并强制列出风险、失效条件与缺失数据。",
@@ -9090,7 +9230,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "coleman-tiger-growth"
     },
     {
       "method": "四步流程：1) 映射关键水平位；2) 解读市场结构；3) 要求多信号汇合；4) 在确定仓位前先写明入场/止损/失效条件。输出包含裁决（有效/需汇合/等待/无效/放弃）、论点、证据、风险、行动计划、失效条件与缺失数据。",
@@ -9168,7 +9309,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "cryptocred-structure"
     },
     {
       "method": "先映射增长与通胀状态，再判断债务周期阶段与政策约束，随后按风险贡献跨资产配置，并在状态或风险贡献漂移时触发再平衡；区分事实、假设与判断。",
@@ -9248,7 +9390,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "dalio-principles-allweather"
     },
     {
       "inputs": [
@@ -9325,7 +9468,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "danbin-longterm-compounder"
     },
     {
       "inputs": [
@@ -9407,7 +9551,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "darvas-box"
     },
     {
       "inputs": [
@@ -9483,7 +9628,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "delphi-thematic-crypto"
     },
     {
       "name": "德鲁肯米勒宏观判断框架",
@@ -9561,7 +9707,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "druckenmiller"
     },
     {
       "name": "段永平本分价值投资分析",
@@ -9637,7 +9784,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "duanyongping-benfen-value"
     },
     {
       "name": "Einhorn法证式做空分析",
@@ -9707,7 +9855,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "einhorn-forensic-short"
     },
     {
       "environmentEn": "A judgment module inside Questflow-style agent workflows; no mandatory data subscription, but relevant financial, technical, policy, or sentiment data is needed.",
@@ -9787,7 +9936,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "fengliu-reverse-weakhand"
     },
     {
       "environmentEn": "Usable in any research assistant environment that supports Markdown prompt skills; no specific data feeds or tools required.",
@@ -9853,7 +10003,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "founders-fund-contrarian"
     },
     {
       "environmentEn": "Requires an analytical environment with access to target companies' balance sheet and market price data; used as a judgment module within research workflows and decision support.",
@@ -9923,7 +10074,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "graham-net-net"
     },
     {
       "name": "灰度加密行业分类与行业份额估值",
@@ -10021,7 +10173,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "grayscale-crypto-sectors"
     },
     {
       "name": "Greenblatt特殊情况事件驱动分析",
@@ -10097,7 +10250,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "greenblatt-special-situations"
     },
     {
       "name": "霍恩集中优质股评估框架",
@@ -10169,7 +10323,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "hohn-concentrated-quality"
     },
     {
       "evidenceQuotes": [
@@ -10247,7 +10402,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "hsaka-crypto-ta"
     },
     {
       "evidenceQuotes": [
@@ -10325,7 +10481,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "icahn-activist"
     },
     {
       "evidenceQuotes": [
@@ -10403,7 +10560,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "klarman-deep-value"
     },
     {
       "method": "四步流程：1) 识别宏观周期（增长、通胀、政策、流动性）；2) 用价格/趋势验证宏观观点；3) 按信念定仓位——确定时大仓位、不确定时小仓位试探；4) 宏观论点被证伪时果断减仓。输出判定等级（High Conviction / Probe / Reduce / Hedge / Stand Aside）、论点、证据、风险、行动计划与失效条件。",
@@ -10475,7 +10633,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "libei-macro-hedge"
     },
     {
       "method": "流程:(1)判断市场是否存在清晰的最小阻力线;(2)识别关键点或突破位;(3)检查成交量、后续走势与突破是否守住;(4)拒绝过晚、过度延伸、震荡或流动性差的交易;(5)定义入场、止损、首次加仓点、最大加仓次数与失效条件;(6)按风险优先确定仓位;(7)持仓时决定持有、加仓、减仓或退出。禁则:不向下摊平、不在确认前预判突破、前笔未盈利不加仓、不放宽止损、不在无趋势市场强行交易。",
@@ -10563,7 +10722,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "livermore"
     },
     {
       "method": "五步流程：(1) 将公司分类为慢速成长、稳定增长、快速成长、周期、困境反转或资产型；(2) 用一段话陈述简单故事；(3) 用营收、盈利、单位经济、门店/产品扩张与资产负债表验证故事；(4) 用PEG与保守假设比较估值与成长；(5) 定义故事恶化信号。",
@@ -10637,7 +10797,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "lynch-growth"
     },
     {
       "name": "霍华德·马克斯周期判断框架",
@@ -10727,7 +10888,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "marks-cycles"
     },
     {
       "name": "Minervini VCP 波动收缩形态分析",
@@ -10809,7 +10971,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "minervini-vcp"
     },
     {
       "name": "浑水式做空尽调研究",
@@ -10885,7 +11048,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "muddy-waters-forensic"
     },
     {
       "outputsEn": [
@@ -10967,7 +11131,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "multicoin-thesis-vc"
     },
     {
       "outputsEn": [
@@ -11047,7 +11212,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "munger"
     },
     {
       "outputsEn": [
@@ -11129,7 +11295,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "nick-sleep-scale-economies"
     },
     {
       "exampleEn": "User input: a Nasdaq-listed ticker with its last four quarters of EPS and sales growth, 52-week relative strength, cup-with-handle pivot price versus current price, and daily volume. Output: a CAN SLIM checklist (pass/fail per item with evidence), base and pivot assessment, a buy price with a 7-8% stop plan, sell rules, and an explicit missing-data list (e.g., institutional ownership not provided).",
@@ -11221,7 +11388,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "oneil-canslim"
     },
     {
       "exampleEn": "A user requests protocol diligence on an L2 scaling protocol: they supply the token, on-chain and liquidity data, time horizon, and risk constraints. The workflow reads protocol docs, maps sequencer/validator incentives and MEV attack surfaces, assesses data-availability design and ecosystem moat, then outputs a 'Watch' verdict with thesis, risks, action plan, invalidation triggers, and a missing-data list.",
@@ -11295,7 +11463,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "paradigm-crypto-research"
     },
     {
       "nameEn": "PTJ Macro Trend Trading Analysis",
@@ -11373,7 +11542,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "ptj-macro-trend"
     },
     {
       "nameEn": "Qiu Guolu Value-Quality Analysis Framework",
@@ -11453,7 +11623,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "qiuguolu-value-quality"
     },
     {
       "inputs": [
@@ -11527,7 +11698,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "placeholder-token-networks"
     },
     {
       "inputs": [
@@ -11601,7 +11773,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "schloss-cigar-butt"
     },
     {
       "inputs": [
@@ -11673,7 +11846,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "sequoia-founder-market"
     },
     {
       "environment": "适用于具备金融数据检索能力的AI助手环境，需要访问公司申报文件（10-K/10-Q/8-K）、财报、ATM/S-3稀释披露、价格与流动性数据以及公司公告；数据源不可用时必须显式标注为数据缺口。",
@@ -11761,7 +11935,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "serenity"
     },
     {
       "environment": "文本分析环境（如 Claude/Questflow 对话工作流），无需特殊软件；用户提供策略或市场描述后生成结构化 Markdown 评审。",
@@ -11835,7 +12010,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "seykota-systematic-trend"
     },
     {
       "environment": "文本分析环境即可运行；作为宏观判断模块使用，需用户或上游提供价格趋势、持仓、共识叙事、政策背景、经济/流动性数据、催化剂路径与时间视野等信息。",
@@ -11922,7 +12098,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "soros-reflexivity"
     },
     {
       "outputsEn": [
@@ -12006,7 +12183,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "spruce-point-accounting-short"
     },
     {
       "outputsEn": [
@@ -12080,7 +12258,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "tangnengtong-shortterm-ta"
     },
     {
       "outputsEn": [
@@ -12152,7 +12331,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "templeton-max-pessimism"
     },
     {
       "example": "示例（公开非敏感输入）：假设某系统重要性银行股价暴跌60%，其AT1债券跌至面值的70%。应用本框架：识别监管资本事件引发的强制抛售；映射层级（优先债→AT1→普通股）；评估央行流动性工具与存款担保的兜底范围；对比AT1价格与违约情形回收率；以『兜底不覆盖AT1减记』的下行情形控制仓位，输出『试仓』结论并标注催化剂为监管处置方案公布。",
@@ -12234,7 +12414,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "tepper-distressed-macro"
     },
     {
       "example": "示例（公开数据，非敏感）：对某商品期货计算 20 日突破上方触发价与 55 日下行退出价，以近 20 日 ATR 得出 N 值，按账户风险百分比换算每单位手数，设定初始止损于 N 的一半，并按每 0.5N 加仓一单位，同时检查跨市场相关性后确认组合热度未超上限，输出 Enter / Add / Hold / Exit / No Signal 结论。",
@@ -12308,7 +12489,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "turtle-trading"
     },
     {
       "example": "用户以一家上市电商平台的公开财报数据、披露的活跃买家与卖家指标、佣金率及竞品公开信息为输入，请求网络效应防御性评估；技能输出结构化裁决（如Watch）、证据、风险、行动计划与失效条件，并明确列出未获得的内部数据（如单位经济模型）为数据缺口。",
@@ -12383,7 +12565,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "usv-network-effects"
     },
     {
       "category": "portfolio",
@@ -12461,7 +12644,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "watsa-insurance-float"
     },
     {
       "category": "quant",
@@ -12533,7 +12717,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "willy-woo-onchain"
     },
     {
       "category": "deals",
@@ -12611,7 +12796,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "yc-early-pmf"
     },
     {
       "dependencies": [
@@ -12693,7 +12879,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/questflowai/investorskills/blob/2844d7809a73c01e769c8c1c7ae8189788db4d9e/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "zhanglei-longterm-research-value"
     },
     {
       "dependencies": [
@@ -12793,7 +12980,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/star23/Day1Global-Skills/blob/562c14b0c0bc84abff755181ead30ebea613d063/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "btc-bottom-model"
     },
     {
       "dependencies": [
@@ -12871,7 +13059,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "backtrader"
     },
     {
       "summary": "通过 Birdeye API 获取 Solana 全部 DEX（及 13 条其他链）的市场数据：现价与历史价格、OHLCV K 线、成交明细、代币元数据、安全检查（铸币权限、持仓集中度、冻结/转账费等）与交易者/钱包活动，定位为历史数据、研究与回测数据源，而非实时交易通道。",
@@ -12959,7 +13148,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "birdeye-api"
     },
     {
       "summary": "封装 CoinGecko REST API 的加密市场数据技能，覆盖 13,000+ 代币的现价、多年历史 OHLCV、交易所成交量排名、趋势代币、全球总市值与 BTC 占比及分类别市值对比，适合加密宏观分析与长期历史研究。",
@@ -13047,7 +13237,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "coingecko-api"
     },
     {
       "summary": "用于统计套利与配对交易研究的协整分析技能：以 Engle-Granger 两步法、Johansen 检验和 Phillips-Ouliaris 检验识别共享长期均衡关系的资产对，估计对冲比率，检验价差的均值回复性，并通过滚动窗口监控关系稳定性。",
@@ -13129,7 +13320,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "cointegration-analysis"
     },
     {
       "methodEn": "Six-stage pipeline: (1) Discovery via SolanaTracker Top Traders, Birdeye rankings and similar sources; (2) Evaluation with minimum thresholds: >=50 trades in 30d, >=55% win rate, >=1.5 profit factor, active within 7 days, >=10 distinct tokens, max single-trade PnL share <40%, bot probability <30%; (3) Filtering for rolling 7-day win-rate consistency, style/size compatibility, and sybil/wash-trading checks; (4) Monitoring via Yellowstone gRPC (sub-second), Helius WebSocket, or RPC polling every 5-10 seconds; (5) Execution: parse the trade, validate token liquidity and honeypot risk, size proportionally to your own portfolio, execute via Jupiter aggregator, record source attribution; (6) Risk controls: 10-20% max allocation per wallet, 3-5 concurrent copy positions, -15% to -25% per-trade stop loss, -5% daily / -10% weekly loss circuit breakers. Composite score: copy_score is the weighted sum of trade count (15%), win rate (20%), profit factor (25%), consistency (20%), recency (10%), and human probability (10%); 80+ rated excellent, below 39 not copyable. Position sizing options: fixed amount, proportional, or confidence-scaled.",
@@ -13221,7 +13413,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "copy-trading"
     },
     {
       "methodEn": "Compute returns from prices first (the file explicitly forbids computing correlation on prices); calculate pairwise Pearson/Spearman/Kendall correlations; track relationship evolution with 20/60/120-day rolling correlations and EWMA correlation; run eigenvalue decomposition on the multi-asset correlation matrix, using the first eigenvalue's variance share to gauge market-factor dominance; convert the correlation matrix to a distance and apply Ward hierarchical clustering to form asset clusters; estimate lower tail dependence via conditional quantile probability (how often assets fall together in extremes); z-score standardize rolling correlations and flag regime shifts at |z|>2; optionally solve minimum-variance weights from the inverse covariance matrix.",
@@ -13299,7 +13492,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "correlation-analysis"
     },
     {
       "methodEn": "Register each buy as a separate lot; on sells, consume lots per the elected method and compute realized gain: FIFO oldest-first, LIFO newest-first, HIFO highest-cost-first, Specific ID by user-chosen lot IDs, average cost via a portfolio-wide weighted average with proportional reduction of all lots. Airdrops and staking rewards are income at FMV on receipt and open new lots; splits/migrations scale quantity and per-unit cost keeping total basis constant; LP entry/exit is modeled as disposal of component tokens; each hop of a multi-hop swap is a separate taxable event. A five-method comparison table is produced at the end.",
@@ -13373,7 +13567,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "cost-basis-engine"
     },
     {
       "method": "先按交易类型分类：单跳 Jupiter 交换视为发送端处置加接收端取得；多跳路由仅计初始发送与最终接收；LP 存入按公允价值处置、取出按公允价值取得；质押奖励与空投按收到时公允价值计收入；1:1 代币迁移继承原成本基础与持有期；失败交易（状态失败或内部指令错误）不构成应税事件但仍需从导出中排除并记录手续费处理。随后按所选成本基础方法（FIFO 为 IRS 默认）匹配批次，损益 = proceeds − basis + adjustments 填入 Form 8949 第 (h) 列。对账环节以 tx_hash 匹配日志与链上交易，按相对容差（默认 0.001）核对金额，输出 matched、missing_onchain、missing_journal、mismatched 四类清单及汇总计数。",
@@ -13459,7 +13654,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "crypto-tax-export"
     },
     {
       "method": "按公式逐项计算九个指标：NVT=市值/日链上交易量（14或28日平滑为NVT Signal）；MVRV=市值/已实现市值；交易所净流量=充值-提现并按市值归一化；资金费率信号=多交易所成交量加权均值（±0.05%阈值）；未平仓合约动量与持有者动量/加速度按n日变化率计算；流动性评分=订单簿深度、价差与DEX池TVL三项加权（默认0.4/0.3/0.3）；聪明钱流比率=聪明钱包净买入/总成交量（±0.1阈值）；代币速度=日交易量/流通量。各指标给出多头/空头/中性标签，并通过复合评分、背离检测与市场状态调整综合解读。",
@@ -13565,7 +13761,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "custom-indicators"
     },
     {
       "method": "通过 api.llama.fi、coins.llama.fi、stablecoins.llama.fi 与 bridges.llama.fi 的 REST 端点取数：用 /tvl/{slug}、/protocol/{slug}、/v2/historicalChainTvl/{chain} 获取协议与链级 TVL 当前值及历史序列；以 {chain}:{address} 标识符调用 /prices/current、/prices/historical、/chart 批量查询现价、指定时间戳历史价与价格走势；用 /overview/dexs 与 /overview/fees 汇总链级及协议级成交量、费用与收入；用 stablecoins 端点跟踪供应量、市值历史与脱锚价格；用 bridges 端点列出跨链桥及成交量。核心工作流包括按 slug 排序对比协议 TVL、多代币批量价格查询，以及把 YYYY-MM-DD 日期转为 unix 时间戳后重建指定日期的价格快照。",
@@ -13657,7 +13854,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "defillama-api"
     },
     {
       "nameEn": "DEX Execution — Solana Swap via Jupiter",
@@ -13753,7 +13951,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "dex-execution"
     },
     {
       "nameEn": "DEX Pool Analysis: Solana AMM Pool Mechanics & Comparison",
@@ -13839,7 +14038,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "dex-pool-analysis"
     },
     {
       "nameEn": "DexScreener Multi-Chain DEX Market Data",
@@ -13917,7 +14117,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "dexscreener-api"
     },
     {
       "outputsEn": [
@@ -14013,7 +14214,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "exit-strategies"
     },
     {
       "outputsEn": [
@@ -14107,7 +14309,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "feature-engineering"
     },
     {
       "outputsEn": [
@@ -14185,7 +14388,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "fixed-income"
     },
     {
       "dependenciesEn": [
@@ -14273,7 +14477,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "helius-api"
     },
     {
       "dependenciesEn": [
@@ -14357,7 +14562,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "impermanent-loss"
     },
     {
       "dependenciesEn": [
@@ -14443,7 +14649,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "jito-bundles"
     },
     {
       "environmentEn": "Python 3; pip packages httpx and cryptography; Kalshi dashboard-generated API key and RSA private key supplied via environment variables or a secrets manager (never hard-coded); network access to production https://api.elections.kalshi.com/trade-api/v2 (there are no public unauthenticated endpoints; the demo environment has a near-empty book, so use production even for read-only pulls); the bundled offline script scripts/kalshi_orderbook.py is pure stdlib, key-free and runs offline.",
@@ -14527,7 +14734,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "kalshi-api"
     },
     {
       "environmentEn": "Python (normal CDF required, e.g., scipy); Kalshi API for market lists, order book, and settlement results (in-repo kalshi-api skill); underlying price and volatility data: SPX/NDX index option IV, CME/Deribit crypto option IV, or realized volatility series; Kalshi per-market rulebooks to confirm the settlement reference price. In-repo cross-references: prediction-market-strategy, kalshi-weather-markets, and references/brackets-and-settlement.md.",
@@ -14621,7 +14829,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "kalshi-crypto-index-markets"
     },
     {
       "environmentEn": "Python 3, stdlib only (Phi via math.erf; no scipy needed); scripts/weather_brackets.py runs offline. Market data requires Kalshi API access (host/auth/order book, documented in the repository's separate kalshi-api skill) and a forecast source providing ensemble quantiles; settlement verification uses public web sources (NWS CLI, IEM ASOS; optionally Weather Underground / UMA docs).",
@@ -14705,7 +14914,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "kalshi-weather-markets"
     },
     {
       "method": "二元结果下以 f* = (p·b − q)/b 计算全凯利比例(p 为胜率,q = 1−p,b 为平均盈利/平均亏损),优势 edge = p·b − q,edge ≤ 0 时不交易;胜率用 Wilson 95% 置信区间下界做保守估计;按样本量选分数凯利(<30 笔 0.10x、30–100 笔 0.25x、100+ 笔 0.50x,不建议 1.0x);多仓时各仓凯利比例之和不超过 1.0(实践上限 0.6–0.8),并按平均相关性以有效独立仓位数缩减;meme 类代币降至 0.1x–0.25x、单仓 2–5% 硬上限并每周重估优势;连续收益改用 f* = (μ − r)/σ²,并在计算前从优势中扣除费用与滑点。",
@@ -14789,7 +14999,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "kelly-criterion"
     },
     {
       "method": "五步流程：(1) 通过DexScreener按代币铸造地址拉取全部交易池并过滤零流动性池；(2) 提取各池的DEX、美元流动性、24小时成交量、池龄与池地址；(3) 以多个SOL规模查询Jupiter报价API构建经验滑点曲线，以最小测试规模价格为基准计算slippage_bps；(4) 区分CLMM与CPMM池，当CLMM流动性占比超过80%时判定集中度风险为高；(5) 加权计算0-100流动性评分（深度40%、池多样性15%、集中度15%、池龄15%、滑点15%），并检测单一池、总TVL低于1万美元、池龄不足2小时、LP未锁定、成交量/TVL错配（疑似刷量）、跨池价差大于5%、CLMM集中等风险标记；最后按交易类型（scalp/swing/position）以TVL比例法并结合滑点容忍度估算最大仓位。",
@@ -14883,7 +15094,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "liquidity-analysis"
     },
     {
       "method": "核心方法：(1) 恒定乘积不变式 x*y=k 推导交易输出 Δy = y*Δx/(x+Δx)、含费净输出、有效价格与价格冲击 Δx/(x+Δx)，多跳冲击按各腿复合；(2) 集中流动性以 L=sqrt(x*y) 与 1.0001^tick 定价，计算区间资本效率倍数以及价格在区间内/区间下方/区间上方三种情形的仓位价值；(3) LP份额按 sqrt(x*y)（首次存款）与 min(Δx/x, Δy/y)*总份额（后续存款）铸造，赎回按份额比例获得两种代币；(4) 费用APR=(日费用*365)/TVL，CLMM费用按个人流动性占活跃区间流动性的比例分摊；(5) 决策框架：净收益=费用APR−无常损失并与持有对比，附区间选择矩阵与单池仓位上限（≤20%，按波动率下调）。",
@@ -14977,7 +15189,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "lp-math"
     },
     {
       "tagsEn": [
@@ -15091,7 +15304,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "market-microstructure-traditional"
     },
     {
       "tagsEn": [
@@ -15189,7 +15403,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "market-microstructure"
     },
     {
       "tagsEn": [
@@ -15291,7 +15506,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "mev-analysis"
     },
     {
       "nameEn": "OHLCV Processing — Market Data Preparation",
@@ -15387,7 +15603,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "ohlcv-processing"
     },
     {
       "nameEn": "options-pricing",
@@ -15475,7 +15692,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "options-pricing"
     },
     {
       "nameEn": "pandas-ta Technical Indicator Computation for Crypto Markets",
@@ -15553,7 +15771,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "pandas-ta"
     },
     {
       "category": "data",
@@ -15642,7 +15861,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "polymarket-api"
     },
     {
       "category": "portfolio",
@@ -15740,7 +15960,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "portfolio-analytics"
     },
     {
       "category": "portfolio",
@@ -15832,7 +16053,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "position-sizing"
     },
     {
       "environmentEn": "Python 3 (standard library only). scripts/sizing.py provides kalshi_fee, net_edge, theta_for_account, limit_price_cents, kelly_contracts, and slippage_ok, and runs offline. Live and backtest data depend on Kalshi/Polymarket quotes, order books, result fields, and close_time (the source assigns API mechanics to companion skills in the same repository: kalshi-api / polymarket-api / kalshi-weather-markets / kalshi-crypto-index-markets); a calibrated probability model is an external prerequisite.",
@@ -15940,7 +16162,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "prediction-market-strategy"
     },
     {
       "environmentEn": "Python (in-skill scripts scripts/curve_calculator.py and scripts/parse_events.py); parsing live PumpFun events requires access to Solana on-chain transaction and account data (RPC or event feed; the source does not specify a particular data provider); reference documents live in the references/ directory.",
@@ -16022,7 +16245,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "pumpfun-mechanics"
     },
     {
       "environmentEn": "Self-hosted Raptor Rust binary with the signature file in the same directory; RPC_URL and YELLOWSTONE_ENDPOINT are required environment variables, YELLOWSTONE_TOKEN if the provider requires it; default listen address 0.0.0.0:8080; example scripts use Python httpx, solders, and websockets.",
@@ -16110,7 +16334,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "raptor-dex"
     },
     {
       "notes": "本条目仅基于仓库文件文本核对（source-checked），未实际运行代码（execution-unverified）；指标阈值、参数与结果需用户自行验证。文件引用的 methodology/strategy_adaptation 参考文档与两个脚本未提供，内容不可核验，属明确数据缺口；数据馈送来源未指定，数据缺失不可解读为市场无风险。加密与 PumpFun 微盘部分属高风险场景描述，非投资建议，不保证盈利；策略适配表为仓库作者框架，非任何投资者背书的官方技能。",
@@ -16202,7 +16427,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "regime-detection"
     },
     {
       "notes": "本条目仅依据仓库 SKILL.md 文本做来源核对,未执行任何脚本,功能属执行未验证;阈值与框架为仓库作者的研究框架,非任何机构或投资者背书。指标计算需自备权益曲线与收益率数据,--demo 使用合成数据;滚动相关性、波动率跟踪需另行提供市场数据,数据缺失时相应指标无法计算,应视为数据缺口而非无风险。加密特有内容(Solana/PumpFun 预算、MEV/滑点 1-3% 预算)及对 position-sizing、exit-strategies、portfolio-analytics、liquidity-analysis、slippage-modeling、token-holder-analysis 等技能的引用均按仓库原文保留,被引用文件内容未随本文件提供。",
@@ -16288,7 +16514,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "risk-management"
     },
     {
       "notes": "本条目仅经来源核验，未实际执行任何脚本。文件自述局限：模拟与真实市场存在差距（未涵盖排队位置、对抗性流、MEV）；市场微观结构非平稳，单一 regime 训练的模型可能失效；链上执行为块级粒度（Solana 约 400ms）且含 gas/优先费；训练需要历史订单簿或逐笔成交数据——使用者若缺少此类数据，模拟器校准即为明确的数据缺口，不能视为已解决。文件另引用 slippage-modeling、position-sizing、liquidity-analysis、volatility-modeling、jupiter-swap 等配套技能及 references/ 下两份文档，均未随本文件提供，其集成效果未经核验；实际链上执行不在所提供脚本范围内。原文件声明仅供教育与研究用途，不构成投资建议，模拟结果不保证真实表现。",
@@ -16370,7 +16597,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "rl-execution"
     },
     {
       "evidenceQuotes": [
@@ -16452,7 +16680,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "shredstream"
     },
     {
       "evidenceQuotes": [
@@ -16552,7 +16781,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "signal-classification"
     },
     {
       "evidenceQuotes": [
@@ -16636,7 +16866,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "slippage-modeling"
     },
     {
       "outputsEn": [
@@ -16712,7 +16943,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "solana-rpc"
     },
     {
       "outputsEn": [
@@ -16806,7 +17038,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "solana-tx-building"
     },
     {
       "outputsEn": [
@@ -16897,7 +17130,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "solanatracker-api"
     },
     {
       "exampleEn": "Using public data: feed BTC/USDT 1H OHLCV and compute EMA12/26, ATR(14), ADX, and a 20-bar volume SMA; enter when EMA12 crosses above EMA26 with a rising 26-EMA, volume above 1.5x its SMA, and ADX>20; stop at 2x ATR(14), take profit at 3x risk, chandelier trailing stop, 2% risk per trade, maximum 5 concurrent positions. The backtest reports out-of-sample Sharpe, profit factor, win rate, and max drawdown, compared against trend-following thresholds (Sharpe>1.0, PF>1.5, MDD<20%, win rate>35%) for a GO/REVIEW/NO-GO verdict.",
@@ -16983,7 +17217,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "strategy-framework"
     },
     {
       "exampleEn": "For any public token mint address: take the top 30 holders, trace each wallet's SOL funding sources via Helius parsed transactions and cluster by common funder; fetch early buy events, detect co-buy groups within the first 3 slots and the bundled-buy ratio; find reciprocal wash-trade pairs in the holder transfer graph; then compute the composite score from metrics (max cluster size, co-trade share, bundle ratio, unique funder ratio, transfer density, wash pair count), producing output like 'Sybil Risk: HIGH (72/100)' with component breakdown.",
@@ -17077,7 +17312,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "sybil-detection"
     },
     {
       "exampleEn": "Using public/synthetic data (e.g., public DexScreener quotes or 100 randomly generated bars): convert open/high/low/close/volume to float64 arrays, compute RSI(14), MACD(12,26,9), BBANDS(20,2,2) and ATR(14), then loop over the 61 pattern functions in talib.get_function_groups()['Pattern Recognition'] to count bullish (+100) and bearish (-100) pattern detections.",
@@ -17159,7 +17395,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "ta-lib"
     },
     {
       "nameEn": "Tax Liability Tracking",
@@ -17243,7 +17480,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "tax-liability-tracking"
     },
     {
       "nameEn": "Tax-Loss Harvesting (TLH) Analysis",
@@ -17330,7 +17568,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "tax-loss-harvesting"
     },
     {
       "nameEn": "Token Economics",
@@ -17428,7 +17667,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "token-economics"
     },
     {
       "category": "quant",
@@ -17522,7 +17762,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "token-holder-analysis"
     },
     {
       "category": "operations",
@@ -17616,7 +17857,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "trade-accounting"
     },
     {
       "category": "portfolio",
@@ -17694,7 +17936,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "trade-journal"
     },
     {
       "tagsEn": [
@@ -17794,7 +18037,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "trading-visualization"
     },
     {
       "tagsEn": [
@@ -17870,7 +18114,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "vectorbt"
     },
     {
       "tagsEn": [
@@ -17960,7 +18205,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "volatility-modeling"
     },
     {
       "summaryEn": "A time-series-aware validation framework for trading strategies and ML models covering rolling/expanding windows, purging and embargo, combinatorial purged cross-validation (CPCV), and overfit detection metrics (DSR, PBO).",
@@ -18042,7 +18288,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "walk-forward-validation"
     },
     {
       "summaryEn": "Behavioral classification (hold time, trade size, bot/human, focus area), performance metric computation (win rate, profit factor, drawdown, Sharpe-like ratio), and risk-scored copy-trade evaluation for Solana wallets.",
@@ -18134,7 +18381,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "wallet-profiling"
     },
     {
       "summaryEn": "Monitors on-chain behavior of large Solana wallets to detect accumulation, distribution, and smart money movements, producing composite whale signals as one input to broader analysis.",
@@ -18226,7 +18474,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "whale-tracking"
     },
     {
       "summaryEn": "Subscribe to push streams of Solana transactions, account updates, slots and blocks via the Yellowstone gRPC Geyser plugin, replacing REST polling for low-latency on-chain data collection and trading monitoring.",
@@ -18316,7 +18565,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "yellowstone-grpc"
     },
     {
       "summaryEn": "Decomposes nominal DeFi APY into fee APR, token emissions, lending interest and staking rewards, then computes real yield net of impermanent loss, gas, rebalancing costs and emission-token depreciation, with sustainability metrics and a risk-adjusted comparison framework.",
@@ -18414,7 +18664,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/LICENSE.md",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "yield-analysis"
     },
     {
       "environment": "Python 脚本环境，依赖目录中声明的计算与解读脚本；输入支持 CSV、JSON、纯文本和 Excel 形式的财务报表数据；脚本是否实际存在及可执行未经本目录验证。",
@@ -18519,7 +18770,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "analyzing-financial-statements"
     },
     {
       "environment": "需具备生成 PowerPoint 幻灯片的演示文稿工具（文中指定 pptx skill）和 Word/Markdown 文档撰写环境；需联网检索能力（web_search）补充公开信息；需可读取仓库内 references/analysis_framework.md 作为完整方法论文档。评分与风险结论以可获得的公开文件与数据为基础，信息不完整时须标注为数据缺口。",
@@ -18615,7 +18867,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "competitive-analysis-2"
     },
     {
       "environment": "Python 环境；claude.ai 内联 show_widget/Visualizer 工具或本地文件渲染；需安装 pandas、loguru、pyecharts。",
@@ -18705,7 +18958,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "complex-logic-visualizer"
     },
     {
       "tags": [
@@ -18792,7 +19046,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "corporate-network-analysis"
     },
     {
       "tags": [
@@ -18890,7 +19145,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "creating-financial-models"
     },
     {
       "tags": [
@@ -18996,7 +19252,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "dcf-valuation"
     },
     {
       "tagsEn": [
@@ -19088,7 +19345,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "earnings-analysis"
     },
     {
       "tagsEn": [
@@ -19172,7 +19430,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "financial-analysis"
     },
     {
       "tagsEn": [
@@ -19276,7 +19535,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "growth-stock-analysis"
     },
     {
       "environment": "本地 Python 环境：PyPI 安装 matplotlib、pillow、numpy；需加载仓库内的 scripts/generate_infographic.py，references/ 下的图表示例、配色、字体和网格文档为可选参考。无网络或数据源依赖，也没有数据校验环节。",
@@ -19364,7 +19624,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "ib-infographic"
     },
     {
       "environment": "Node.js环境，需安装docx包（npm install -g docx）；用于生成Word文档。",
@@ -19444,7 +19705,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "ib-report-formatting"
     },
     {
       "environment": "本地或上下文 PDF 环境。本地 PDF 使用 pdfinfo、pdftotext、pdfimages、pdfplumber、pdftoppm 与 view 工具；以 document 块传入的 PDF 已含可视层，可跳过栅格化但仍可用工具抽取表格。",
@@ -19540,7 +19802,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "investment-report-reader"
     },
     {
       "inputsEn": [
@@ -19634,7 +19897,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "semi-dcf-modeler"
     },
     {
       "inputsEn": [
@@ -19740,7 +20004,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "supply-chain-pass-through"
     },
     {
       "inputsEn": [
@@ -19836,7 +20101,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/HHFinAi/Institutional-Growth-Equity-Skills/blob/30286e07965a8036696604c8db0116da53f5d800/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "thematic-investment-research"
     },
     {
       "exampleEn": "Use a schema-valid public audit JSON (version 1.0, including audit date, currency, warnings, data gaps, provenance and models.lynch.metrics.category) as input; run `python skills/lynch-research/validate.py --input audit.json --output decision.json` to produce one output-schema-compliant decision JSON. Any missing or unverified field remains an explicit data gap rather than an inferred value.",
@@ -19921,7 +20187,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/cloga/trinity-agentic-kit/blob/d09139bee9f0e7b82fe1516e004e2f7349aaa1b8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "lynch-research"
     },
     {
       "exampleEn": "Given a claim that a valuation metric must be interpreted with its assumptions and an evidence summary with the matching source_id, produce an explanation package with cited scenes, deterministic QA results, and the disclaimer.",
@@ -20009,7 +20276,8 @@
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/cloga/trinity-agentic-kit/blob/d09139bee9f0e7b82fe1516e004e2f7349aaa1b8/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "value-investing-explainer"
     },
     {
       "dependenciesEn": [
@@ -20101,7 +20369,8 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/hql7-luo/equity-research-agent-framework/blob/4f651c2f99af276632de2e064b1643f88ebdf8d7/LICENSE",
       "sourceVerified": true,
-      "executionVerified": false
+      "executionVerified": false,
+      "slug": "equity-research"
     }
   ],
   "evidence": {
